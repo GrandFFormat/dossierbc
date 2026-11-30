@@ -16,6 +16,17 @@ const echapper = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const propre = (s, max) => String(s ?? '').trim().slice(0, max);
 
+// Plafond contre les robots (29 nov. 2026, revue de Denis) : 3 demandes par adresse IP et 20 en tout
+// par heure, par instance du serveur. Ce formulaire n'écrit dans aucune table : le compte reste en mémoire.
+const RECENTES = [];
+function tropDeDemandes(ip) {
+  const maintenant = Date.now();
+  while (RECENTES.length && maintenant - RECENTES[0].t > 3600e3) RECENTES.shift();
+  if (RECENTES.length >= 20 || RECENTES.filter((r) => r.ip === ip).length >= 3) return true;
+  RECENTES.push({ t: maintenant, ip });
+  return false;
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ ok: false });
   const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {};
@@ -29,6 +40,8 @@ export default async function handler(req, res) {
     message: propre(b.message, 2000),
   };
   if (!m.ville || !m.nom || !COURRIEL.test(m.courriel)) return res.status(400).json({ ok: false });
+  const ip = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  if (tropDeDemandes(ip)) return res.status(429).json({ ok: false, erreur: 'trop de demandes' });
 
   const { RESEND_API_KEY, DIGEST_FROM, MESSAGES_A } = process.env;
   if (!RESEND_API_KEY || !DIGEST_FROM || !MESSAGES_A) return res.status(503).json({ ok: false });
