@@ -1,7 +1,7 @@
 {
   "source": "https://api.lims.leg.bc.ca/graphql",
   "repertoire": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-  "scrapedAt": "2026-11-29T22:05:42.297Z",
+  "scrapedAt": "2026-12-01T05:38:58.007Z",
   "legislature": 43,
   "legislatureEnCours": 44,
   "legislatureEnCoursDebut": "2026-10-26",
@@ -744,7 +744,7 @@
         }
       ],
       "email": "Tamara.Davidson.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
