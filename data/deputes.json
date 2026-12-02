@@ -1,7 +1,7 @@
 {
   "source": "https://api.lims.leg.bc.ca/graphql",
   "repertoire": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-  "scrapedAt": "2026-12-01T05:38:58.007Z",
+  "scrapedAt": "2026-12-02T13:01:28.877Z",
   "legislature": 43,
   "legislatureEnCours": 44,
   "legislatureEnCoursDebut": "2026-10-26",
@@ -948,7 +948,7 @@
         }
       ],
       "email": "David.Eby.MLA@leg.bc.ca",
-      "electionYears": "2013, 2017, 2020, 2024",
+      "electionYears": "2013, 2017, 2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1157,7 +1157,7 @@
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "trevor.halford.MLA@leg.bc.ca",
+      "email": "Trevor.Halford.MLA@leg.bc.ca",
       "electionYears": "2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
@@ -2418,7 +2418,7 @@
       "titres": [],
       "roles": [],
       "email": "David.Williams.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
