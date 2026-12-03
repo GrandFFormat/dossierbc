@@ -4,21 +4,28 @@
 // d'avant le chantier du référencement du 21 septembre.
 //
 //   node scripts/indexnow.js            envoie toutes les adresses du sitemap
+//   node scripts/indexnow.js --du-jour  seulement celles dont le <lastmod> est aujourd'hui (le robot quotidien)
 //   node scripts/indexnow.js --essai    affiche ce qui partirait, sans rien envoyer
 //
 // La clé n'est PAS un secret : IndexNow la veut publique, dans un fichier à la racine du site
-// (<clé>.txt, qui contient la clé), pour prouver qu'on parle bien au nom de dossierbc.ca. CE FICHIER
-// N'EST PAS ENCORE À LA RACINE DU SITE (9 nov. 2026) et aucun workflow ne lance ce script : tant
-// que les deux manquent, IndexNow refuse la clé et rien n'est signalé à Bing.
-// Lancé par .github/workflows/indexnow.yml.
+// (<clé>.txt, qui contient la clé), pour prouver qu'on parle bien au nom de dossierbc.ca.
+// Lancé par .github/workflows/indexnow.yml (après chaque poussée qui touche les pages, et une fois par jour).
 
 import { readFileSync } from 'node:fs';
 
 const HOTE = 'dossierbc.ca';
-const CLE = '11c9d53816cf182c6f38b2604d6d8444';
+const CLE = '25fc972528a504aca5a4534fc173388d';   // clé propre au site (3 déc. 2026), fichier 25fc972528a504aca5a4534fc173388d.txt à la racine
 
-const adresses = [...readFileSync('sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
-if (!adresses.length) throw new Error('sitemap.xml ne contient aucune adresse');
+const sitemap = readFileSync('sitemap.xml', 'utf8');
+if (!/<loc>/.test(sitemap)) throw new Error('sitemap.xml ne contient aucune adresse');
+// Le <lastmod> n'avance que pour une page dont le HTML a vraiment changé (build-section-pages.js) :
+// avec --du-jour, on n'annonce que celles-là.
+const aujourdhui = new Date().toISOString().slice(0, 10);
+const adresses = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+  .map((m) => ({ loc: (m[1].match(/<loc>([^<]+)<\/loc>/) || [])[1]?.trim(), lastmod: (m[1].match(/<lastmod>([^<]+)<\/lastmod>/) || [])[1]?.trim() }))
+  .filter((u) => u.loc && (!process.argv.includes('--du-jour') || (u.lastmod || '').startsWith(aujourdhui)))
+  .map((u) => u.loc);
+if (!adresses.length) { console.log('IndexNow : aucune page changée aujourd’hui, rien à annoncer.'); process.exit(0); }
 
 const corps = { host: HOTE, key: CLE, keyLocation: `https://${HOTE}/${CLE}.txt`, urlList: adresses };
 if (process.argv.includes('--essai')) {
