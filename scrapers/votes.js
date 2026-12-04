@@ -40,7 +40,7 @@
 //      billNum vaut alors null, et le sujet dit de quoi il s'agissait.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { lire, lireJson, graphql, legislatures, cleSession, plierNom, rang, API, HOTE } from './bc-commun.js';
+import { lire, lireJson, graphql, legislatures, cleSession, plierNom, rang, API, HOTE, deputesDe } from './bc-commun.js';
 
 const OUT_PATH = 'data/votes.json';
 
@@ -231,15 +231,9 @@ async function main() {
   console.log(`${membres.length} personnes ont siégé dans la ${leg.numero}e législature (${enPoste} en poste à la fin)`);
 
   // Le parti du jour vient de notre relevé (deputes.json) ; l'API réécrit celui des ancien·ne·s.
-  const partiDuJour = new Map();
-  if (existsSync('data/deputes.json')) {
-    for (const d of JSON.parse(readFileSync('data/deputes.json', 'utf-8')).deputes ?? []) {
-      partiDuJour.set(Number(d.assnatId), d.party);
-    }
-  }
-  const sieges = existsSync('data/deputes.json')
-    ? JSON.parse(readFileSync('data/deputes.json', 'utf-8')).sieges ?? null
-    : null;
+  const listeLeg = deputesDe(leg.numero);
+  const partiDuJour = new Map(listeLeg.deputes.map((d) => [Number(d.assnatId), d.party]));
+  const sieges = listeLeg.sieges;
 
   const votes = [];
   const problemes = [];

@@ -10,7 +10,7 @@
   },
   "7": {
    "name": "Bruce Banman",
-   "party": "IND"
+   "party": "CON"
   },
   "8": {
    "name": "Lisa Beare",
@@ -94,7 +94,7 @@
   },
   "52": {
    "name": "Peter Milobar",
-   "party": "IND"
+   "party": "CON"
   },
   "56": {
    "name": "Josie Osborne",
@@ -106,7 +106,7 @@
   },
   "59": {
    "name": "Ian Paton",
-   "party": "IND"
+   "party": "CON"
   },
   "61": {
    "name": "Lana Popham",
@@ -134,7 +134,7 @@
   },
   "85": {
    "name": "Teresa Wat",
-   "party": "IND"
+   "party": "CON"
   },
   "86": {
    "name": "Jennifer Whiteside",
@@ -154,7 +154,7 @@
   },
   "358": {
    "name": "Donegal Wilson",
-   "party": "IND"
+   "party": "CON"
   },
   "359": {
    "name": "Sharon Hartwell",
@@ -174,7 +174,7 @@
   },
   "363": {
    "name": "Á'a:líya Warbus",
-   "party": "IND"
+   "party": "CON"
   },
   "364": {
    "name": "Scott McInnis",
@@ -286,7 +286,7 @@
   },
   "393": {
    "name": "Rosalyn Bird",
-   "party": "IND"
+   "party": "CON"
   },
   "394": {
    "name": "Hon Chan",
@@ -362,6 +362,146 @@
   },
   "412": {
    "name": "Kristina Loewen",
+   "party": "CON"
+  },
+  "484": {
+   "name": "Darryl Kropp",
+   "party": "CON"
+  },
+  "491": {
+   "name": "Joshua Domnich",
+   "party": "CON"
+  },
+  "492": {
+   "name": "Emily Lowan",
+   "party": "VERT"
+  },
+  "493": {
+   "name": "Amanda Burrows",
+   "party": "NDP"
+  },
+  "494": {
+   "name": "Simon Chandler",
+   "party": "CON"
+  },
+  "495": {
+   "name": "Lara Honrado",
+   "party": "NDP"
+  },
+  "496": {
+   "name": "David Xie",
+   "party": "CON"
+  },
+  "497": {
+   "name": "Ryan Peterson",
+   "party": "CON"
+  },
+  "498": {
+   "name": "Matt Liang",
+   "party": "CON"
+  },
+  "499": {
+   "name": "Bert Chen",
+   "party": "CON"
+  },
+  "500": {
+   "name": "Monica Mohan",
+   "party": "CON"
+  },
+  "501": {
+   "name": "Mike Hicks",
+   "party": "CON"
+  },
+  "502": {
+   "name": "Kevin Acton",
+   "party": "CON"
+  },
+  "503": {
+   "name": "Carson Binda",
+   "party": "CON"
+  },
+  "504": {
+   "name": "Diane Black",
+   "party": "CON"
+  },
+  "506": {
+   "name": "Gordon Zhang",
+   "party": "CON"
+  },
+  "507": {
+   "name": "Nicholas Cartmell",
+   "party": "CON"
+  },
+  "508": {
+   "name": "Curtis Whitford",
+   "party": "CON"
+  },
+  "510": {
+   "name": "Will Cole-Hamilton",
+   "party": "NDP"
+  },
+  "511": {
+   "name": "Harj Dhaliwal",
+   "party": "CON"
+  },
+  "512": {
+   "name": "Garry Thind",
+   "party": "CON"
+  },
+  "513": {
+   "name": "Margareta Dovgal",
+   "party": "CON"
+  },
+  "514": {
+   "name": "Jaime Stein",
+   "party": "CON"
+  },
+  "515": {
+   "name": "Caroline Elliott",
+   "party": "CON"
+  },
+  "516": {
+   "name": "Megan Knight",
+   "party": "CON"
+  },
+  "517": {
+   "name": "Tracy St. Claire",
+   "party": "CON"
+  },
+  "518": {
+   "name": "Pavneet Singh",
+   "party": "CON"
+  },
+  "519": {
+   "name": "John McEwen",
+   "party": "CON"
+  },
+  "520": {
+   "name": "Deep Sandhu",
+   "party": "CON"
+  },
+  "521": {
+   "name": "Doug Morneau",
+   "party": "CON"
+  },
+  "522": {
+   "name": "Jessy Sahota",
+   "party": "CON"
+  },
+  "523": {
+   "name": "Garry Purewal",
+   "party": "CON"
+  },
+  "524": {
+   "name": "Cathie Ounsted",
+   "party": "CON"
+  },
+  "525": {
+   "name": "Sacha Peter",
+   "party": "CON"
+  },
+  "582": {
+   "name": "Zeeshan Wahla",
    "party": "CON"
   }
  }

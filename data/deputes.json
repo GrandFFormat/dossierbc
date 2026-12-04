@@ -1,22 +1,43 @@
 {
   "source": "https://api.lims.leg.bc.ca/graphql",
   "repertoire": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-  "scrapedAt": "2026-12-03T17:08:14.234Z",
-  "legislature": 43,
+  "scrapedAt": "2026-12-04T13:09:42.408Z",
+  "legislature": 44,
   "legislatureEnCours": 44,
   "legislatureEnCoursDebut": "2026-10-26",
   "legislatureEnCoursMembres": 93,
   "sieges": 93,
-  "vacants": 2,
+  "vacants": 0,
   "composition": {
-    "BC NDP": 47,
-    "Independent": 13,
-    "Conservative Party of BC": 29,
+    "Conservative Party of BC": 64,
+    "BC NDP": 27,
     "BC Green Party": 2
   },
   "avis": "Les étiquettes de parti sont celles de l'Assemblée, qui ne reconnaît que quatre partis : les député·e·s passés à un autre parti y figurent comme indépendant·e·s. L'Assemblée ne publie pas d'historique : cette liste est l'état du jour.",
-  "count": 91,
+  "count": 93,
   "deputes": [
+    {
+      "name": "Kevin Acton",
+      "officiel": "Acton, Kevin",
+      "prenom": "Kevin",
+      "nomFamille": "Acton",
+      "riding": "Vernon-Lumby",
+      "ridingEn": "Vernon-Lumby",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 502,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Kevin.Acton.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
     {
       "name": "Brittny Anderson",
       "officiel": "Anderson, Brittny",
@@ -31,27 +52,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 2,
-      "honorable": true,
-      "titres": [
-        "Minister of State for Local Government and Rural Communities",
-        "Minister of State for Local Governments and Rural Communities"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of State for Local Government and Rural Communities",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": null
-        },
-        {
-          "titre": "Minister of State for Local Governments and Rural Communities",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Brittny.Anderson.MLA@leg.bc.ca",
       "electionYears": "2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -80,28 +83,6 @@
       "photo": null
     },
     {
-      "name": "Tara Armstrong",
-      "officiel": "Armstrong, Tara",
-      "prenom": "Tara",
-      "nomFamille": "Armstrong",
-      "riding": "Kelowna-Lake Country-Coldstream",
-      "ridingEn": "Kelowna-Lake Country-Coldstream",
-      "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
-      "assnatId": 374,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Tara.Armstrong.MLA@leg.bc.ca",
-      "electionYears": "2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
       "name": "Rohini Arora",
       "officiel": "Arora, Rohini",
       "prenom": "Rohini",
@@ -124,46 +105,6 @@
       "photo": null
     },
     {
-      "name": "Brenda Bailey",
-      "officiel": "Bailey, Brenda",
-      "prenom": "Brenda",
-      "nomFamille": "Bailey",
-      "riding": "Vancouver-South Granville",
-      "ridingEn": "Vancouver-South Granville",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 5,
-      "honorable": true,
-      "titres": [
-        "Minister of Finance",
-        "Minister of Jobs and Economic Growth"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Finance",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": null
-        },
-        {
-          "titre": "Minister of Jobs and Economic Growth",
-          "type": 1,
-          "actif": true,
-          "debut": "2026-08-14",
-          "fin": null
-        }
-      ],
-      "email": "Brenda.Bailey.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
       "name": "Bruce Banman",
       "officiel": "Banman, Bruce",
       "prenom": "Bruce",
@@ -171,89 +112,27 @@
       "riding": "Abbotsford South",
       "ridingEn": "Abbotsford South",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 7,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Bruce.Banman.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024, 2026",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Lisa Beare",
-      "officiel": "Beare, Lisa",
-      "prenom": "Lisa",
-      "nomFamille": "Beare",
-      "riding": "Maple Ridge-Pitt Meadows",
-      "ridingEn": "Maple Ridge-Pitt Meadows",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 8,
       "honorable": true,
       "titres": [
-        "Minister of Education and Child Care"
+        "Minister of Citizens' Services and Technology"
       ],
       "roles": [
         {
-          "titre": "Minister of Education and Child Care",
+          "titre": "Minister of Citizens' Services and Technology",
           "type": 1,
           "actif": true,
-          "debut": "2024-11-18",
+          "debut": "2026-11-20",
           "fin": null
         }
       ],
-      "email": "Lisa.Beare.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Garry Begg",
-      "officiel": "Begg, Garry",
-      "prenom": "Garry",
-      "nomFamille": "Begg",
-      "riding": "Surrey-Guildford",
-      "ridingEn": "Surrey-Guildford",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 9,
-      "honorable": false,
-      "titres": [
-        "Minister of Public Safety",
-        "Solicitor General"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Public Safety",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Solicitor General",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        }
-      ],
-      "email": "Garry.Begg.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
+      "email": "Bruce.Banman.MLA@leg.bc.ca",
+      "electionYears": "2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -271,11 +150,53 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 379,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of State for Labour"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of State for Labour",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Harman.Bhangu.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Carson Binda",
+      "officiel": "Binda, Carson",
+      "prenom": "Carson",
+      "nomFamille": "Binda",
+      "riding": "Vancouver-Quilchena",
+      "ridingEn": "Vancouver-Quilchena",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 503,
+      "honorable": true,
+      "titres": [
+        "Minister of State for Red Tape Reduction"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of State for Red Tape Reduction",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Carson.Binda.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -287,11 +208,11 @@
       "riding": "Prince George-Valemount",
       "ridingEn": "Prince George-Valemount",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 393,
       "honorable": false,
       "titres": [],
@@ -302,24 +223,24 @@
       "photo": null
     },
     {
-      "name": "Jennifer Blatherwick",
-      "officiel": "Blatherwick, Jennifer",
-      "prenom": "Jennifer",
-      "nomFamille": "Blatherwick",
-      "riding": "Coquitlam-Maillardville",
-      "ridingEn": "Coquitlam-Maillardville",
+      "name": "Diane Black",
+      "officiel": "Black, Diane",
+      "prenom": "Diane",
+      "nomFamille": "Black",
+      "riding": "Nechako Lakes",
+      "ridingEn": "Nechako Lakes",
       "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 366,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 504,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Jennifer.Blatherwick.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Diane.Black.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -328,8 +249,8 @@
       "officiel": "Block, Lynne",
       "prenom": "Lynne",
       "nomFamille": "Block",
-      "riding": "West Vancouver-Capilano",
-      "ridingEn": "West Vancouver-Capilano",
+      "riding": "North Vancouver-Seymour",
+      "ridingEn": "North Vancouver-Seymour",
       "region": null,
       "party": "CON",
       "partyFull": "Conservative Party of BC",
@@ -337,65 +258,21 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 411,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Lynne.Block.MLA@leg.bc.ca",
-      "electionYears": "2024, 2026",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Rob Botterell",
-      "officiel": "Botterell, Rob",
-      "prenom": "Rob",
-      "nomFamille": "Botterell",
-      "riding": "Saanich North and the Islands",
-      "ridingEn": "Saanich North and the Islands",
-      "region": null,
-      "party": "VERT",
-      "partyFull": "BC Green Party",
-      "partyFullFr": "Parti vert de la Colombie-Britannique",
-      "partyFullEn": "BC Green Party",
-      "partiAssemblee": "BC Green Party",
-      "assnatId": 396,
-      "honorable": false,
+      "honorable": true,
       "titres": [
-        "Leader of the Third Party"
+        "Minister of Education and Child Care"
       ],
       "roles": [
         {
-          "titre": "Leader of the Third Party",
-          "type": 2,
-          "actif": false,
-          "debut": null,
+          "titre": "Minister of Education and Child Care",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
           "fin": null
         }
       ],
-      "email": "Rob.Botterell.MLA@leg.bc.ca",
-      "electionYears": "2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Amelia Boultbee",
-      "officiel": "Boultbee, Amelia",
-      "prenom": "Amelia",
-      "nomFamille": "Boultbee",
-      "riding": "Penticton-Summerland",
-      "ridingEn": "Penticton-Summerland",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 389,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Amelia.Boultbee.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Lynne.Block.MLA@leg.bc.ca",
+      "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -413,105 +290,77 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 406,
-      "honorable": true,
-      "titres": [
-        "Minister of Indigenous Relations and Reconciliation",
-        "Minister of Housing and Municipal Affairs"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Indigenous Relations and Reconciliation",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Minister of Housing and Municipal Affairs",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Christine.Boyle.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Jagrup Brar",
-      "officiel": "Brar, Jagrup",
-      "prenom": "Jagrup",
-      "nomFamille": "Brar",
-      "riding": "Surrey-Fleetwood",
-      "ridingEn": "Surrey-Fleetwood",
+      "name": "Amanda Burrows",
+      "officiel": "Burrows, Amanda",
+      "prenom": "Amanda",
+      "nomFamille": "Burrows",
+      "riding": "Vancouver-Strathcona",
+      "ridingEn": "Vancouver-Strathcona",
       "region": null,
       "party": "NDP",
       "partyFull": "BC NDP",
       "partyFullFr": "NPD de la Colombie-Britannique",
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
-      "assnatId": 12,
-      "honorable": true,
-      "titres": [
-        "Minister of Mining and Critical Minerals"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Mining and Critical Minerals",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
-      "email": "Jagrup.Brar.MLA@leg.bc.ca",
-      "electionYears": "2004, 2005, 2009, 2017, 2020, 2024",
+      "assnatId": 493,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Amanda.Burrows.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Dallas Brodie",
-      "officiel": "Brodie, Dallas",
-      "prenom": "Dallas",
-      "nomFamille": "Brodie",
-      "riding": "Vancouver-Quilchena",
-      "ridingEn": "Vancouver-Quilchena",
+      "name": "Nicholas Cartmell",
+      "officiel": "Cartmell, Nicholas",
+      "prenom": "Nicholas",
+      "nomFamille": "Cartmell",
+      "riding": "Surrey-Cloverdale",
+      "ridingEn": "Surrey-Cloverdale",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
-      "assnatId": 407,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 507,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Dallas.Brodie.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Nicholas.Cartmell.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Hon Chan",
-      "officiel": "Chan, Hon",
-      "prenom": "Hon",
-      "nomFamille": "Chan",
-      "riding": "Richmond Centre",
-      "ridingEn": "Richmond Centre",
+      "name": "Simon Chandler",
+      "officiel": "Chandler, Simon",
+      "prenom": "Simon",
+      "nomFamille": "Chandler",
+      "riding": "Burnaby North",
+      "ridingEn": "Burnaby North",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
-      "assnatId": 394,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 494,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Hon.Chan.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Simon.Chandler.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -529,95 +378,33 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 13,
-      "honorable": true,
-      "titres": [
-        "Minister of Tourism, Arts, Culture and Sport",
-        "Minister of Indigenous Relations and Reconciliation"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Tourism, Arts, Culture and Sport",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Minister of Indigenous Relations and Reconciliation",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "S.ChandraHerbert.MLA@leg.bc.ca",
       "electionYears": "2008, 2009, 2013, 2017, 2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Susie Chant",
-      "officiel": "Chant, Susie",
-      "prenom": "Susie",
-      "nomFamille": "Chant",
-      "riding": "North Vancouver-Seymour",
-      "ridingEn": "North Vancouver-Seymour",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 14,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Susie.Chant.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Brent Chapman",
-      "officiel": "Chapman, Brent",
-      "prenom": "Brent",
-      "nomFamille": "Chapman",
-      "riding": "Surrey South",
-      "ridingEn": "Surrey South",
+      "name": "Bert Chen",
+      "officiel": "Chen, Bert",
+      "prenom": "Bert",
+      "nomFamille": "Chen",
+      "riding": "Cowichan Valley",
+      "ridingEn": "Cowichan Valley",
       "region": null,
       "party": "CON",
       "partyFull": "Conservative Party of BC",
       "partyFullFr": "Parti conservateur de la Colombie-Britannique",
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
-      "assnatId": 401,
+      "assnatId": 499,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Brent.Chapman.MLA@leg.bc.ca",
-      "electionYears": "2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Paul Choi",
-      "officiel": "Choi, Paul",
-      "prenom": "Paul",
-      "nomFamille": "Choi",
-      "riding": "Burnaby South-Metrotown",
-      "ridingEn": "Burnaby South-Metrotown",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 361,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Paul.Choi.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Bert.Chen.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -635,62 +422,11 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 16,
-      "honorable": true,
-      "role": "speaker",
-      "titres": [
-        "Speaker of the House",
-        "Speaker of the Legislative Assembly"
-      ],
-      "roles": [
-        {
-          "titre": "Speaker of the House",
-          "type": 2,
-          "actif": false,
-          "debut": "2025-02-18",
-          "fin": null
-        },
-        {
-          "titre": "Speaker of the Legislative Assembly",
-          "type": 2,
-          "actif": true,
-          "debut": null,
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Raj.Chouhan.MLA@leg.bc.ca",
       "electionYears": "2005, 2009, 2013, 2017, 2020, 2024, 2026",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "George Chow",
-      "officiel": "Chow, George",
-      "prenom": "George",
-      "nomFamille": "Chow",
-      "riding": "Vancouver-Fraserview",
-      "ridingEn": "Vancouver-Fraserview",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 17,
-      "honorable": false,
-      "titres": [
-        "Minister of Citizens' Services"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Citizens' Services",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        }
-      ],
-      "email": "George.Chow.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -717,6 +453,28 @@
       "photo": null
     },
     {
+      "name": "Will Cole-Hamilton",
+      "officiel": "Cole-Hamilton, Will",
+      "prenom": "Will",
+      "nomFamille": "Cole-Hamilton",
+      "riding": "Courtenay-Comox",
+      "ridingEn": "Courtenay-Comox",
+      "region": null,
+      "party": "NDP",
+      "partyFull": "BC NDP",
+      "partyFullFr": "NPD de la Colombie-Britannique",
+      "partyFullEn": "BC NDP",
+      "partiAssemblee": "BC NDP",
+      "assnatId": 510,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Will.Cole-Hamilton.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
       "name": "Laanas - Tamara Davidson",
       "officiel": "Davidson, Laanas - Tamara",
       "prenom": "Laanas - Tamara",
@@ -730,19 +488,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 384,
-      "honorable": true,
-      "titres": [
-        "Minister of Environment and Parks"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Environment and Parks",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Tamara.Davidson.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -762,33 +510,21 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 377,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of State for Mining"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of State for Mining",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Pete.Davis.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Brennan Day",
-      "officiel": "Day, Brennan",
-      "prenom": "Brennan",
-      "nomFamille": "Day",
-      "riding": "Courtenay-Comox",
-      "ridingEn": "Courtenay-Comox",
-      "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
-      "assnatId": 367,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Brennan.Day.MLA@leg.bc.ca",
-      "electionYears": "2024",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -806,11 +542,43 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 375,
+      "honorable": true,
+      "titres": [
+        "Minister of Economic Development and Tourism"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Economic Development and Tourism",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Gavin.Dew.MLA@leg.bc.ca",
+      "electionYears": "2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Harj Dhaliwal",
+      "officiel": "Dhaliwal, Harj",
+      "prenom": "Harj",
+      "nomFamille": "Dhaliwal",
+      "riding": "Surrey-Newton",
+      "ridingEn": "Surrey-Newton",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 511,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Gavin.Dew.MLA@leg.bc.ca",
-      "electionYears": "2024, 2026",
+      "email": "Harj.Dhaliwal.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -837,28 +605,6 @@
       "photo": null
     },
     {
-      "name": "Sunita Dhir",
-      "officiel": "Dhir, Sunita",
-      "prenom": "Sunita",
-      "nomFamille": "Dhir",
-      "riding": "Vancouver-Langara",
-      "ridingEn": "Vancouver-Langara",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 405,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Sunita.Dhir.MLA@leg.bc.ca",
-      "electionYears": "2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
       "name": "Adrian Dix",
       "officiel": "Dix, Adrian",
       "prenom": "Adrian",
@@ -872,19 +618,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 26,
-      "honorable": true,
-      "titres": [
-        "Minister of Energy and Climate Solutions"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Energy and Climate Solutions",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Adrian.Dix.MLA@leg.bc.ca",
       "electionYears": "2005, 2009, 2013, 2017, 2020, 2024",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -904,11 +640,65 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 27,
+      "honorable": true,
+      "titres": [
+        "Premier and President of Executive Council"
+      ],
+      "roles": [
+        {
+          "titre": "Premier and President of Executive Council",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Lorne.Doerkson.MLA@leg.bc.ca",
+      "electionYears": "2020, 2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Joshua Domnich",
+      "officiel": "Domnich, Joshua",
+      "prenom": "Joshua",
+      "nomFamille": "Domnich",
+      "riding": "Burnaby Centre",
+      "ridingEn": "Burnaby Centre",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 491,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Lorne.Doerkson.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024, 2026",
+      "email": "Joshua.Domnich.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Margareta Dovgal",
+      "officiel": "Dovgal, Margareta",
+      "prenom": "Margareta",
+      "nomFamille": "Dovgal",
+      "riding": "Vancouver-Yaletown",
+      "ridingEn": "Vancouver-Yaletown",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 513,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Margareta.Dovgal.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -926,29 +716,43 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 30,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "David.Eby.MLA@leg.bc.ca",
+      "electionYears": "2013, 2017, 2020, 2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Caroline Elliott",
+      "officiel": "Elliott, Caroline",
+      "prenom": "Caroline",
+      "nomFamille": "Elliott",
+      "riding": "West Vancouver-Capilano",
+      "ridingEn": "West Vancouver-Capilano",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 515,
       "honorable": true,
       "titres": [
-        "Premier and President of Executive Council",
-        "Premier and President of the Executive Council"
+        "Attorney General"
       ],
       "roles": [
         {
-          "titre": "Premier and President of Executive Council",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": null
-        },
-        {
-          "titre": "Premier and President of the Executive Council",
+          "titre": "Attorney General",
           "type": 1,
           "actif": true,
-          "debut": "2024-11-18",
+          "debut": "2026-11-20",
           "fin": null
         }
       ],
-      "email": "David.Eby.MLA@leg.bc.ca",
-      "electionYears": "2013, 2017, 2020, 2024, 2026",
+      "email": "Caroline.Elliott.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -988,19 +792,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 33,
-      "honorable": true,
-      "titres": [
-        "Minister of Transportation and Transit"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Transportation and Transit",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Mike.Farnworth.MLA@leg.bc.ca",
       "electionYears": "1991, 1996, 2005, 2009, 2013, 2017, 2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1020,27 +814,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 386,
-      "honorable": true,
-      "titres": [
-        "Minister of Jobs, Economic Development and Innovation",
-        "Minister of Citizens' Services"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Jobs, Economic Development and Innovation",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Minister of Citizens' Services",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Diana.Gibson.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1060,83 +836,21 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 391,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Forests"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Forests",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Kiel.Giddens.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Rick Glumac",
-      "officiel": "Glumac, Rick",
-      "prenom": "Rick",
-      "nomFamille": "Glumac",
-      "riding": "Port Moody-Burquitlam",
-      "ridingEn": "Port Moody-Burquitlam",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 36,
-      "honorable": true,
-      "titres": [
-        "Minister of State for Trade",
-        "Minister of State for Artificial Intelligence and New Technologies"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of State for Trade",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Minister of State for Artificial Intelligence and New Technologies",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
-      "email": "Rick.Glumac.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Kelly Greene",
-      "officiel": "Greene, Kelly",
-      "prenom": "Kelly",
-      "nomFamille": "Greene",
-      "riding": "Richmond-Steveston",
-      "ridingEn": "Richmond-Steveston",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 37,
-      "honorable": true,
-      "titres": [
-        "Minister of Emergency Management and Climate Readiness"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Emergency Management and Climate Readiness",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
-      "email": "Kelly.Greene.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1154,9 +868,19 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 38,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Transportation and Infrastructure"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Transportation and Infrastructure",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Trevor.Halford.MLA@leg.bc.ca",
       "electionYears": "2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1185,24 +909,24 @@
       "photo": null
     },
     {
-      "name": "Linda Hepner",
-      "officiel": "Hepner, Linda",
-      "prenom": "Linda",
-      "nomFamille": "Hepner",
-      "riding": "Surrey-Serpentine River",
-      "ridingEn": "Surrey-Serpentine River",
+      "name": "Mike Hicks",
+      "officiel": "Hicks, Mike",
+      "prenom": "Mike",
+      "nomFamille": "Hicks",
+      "riding": "Juan de Fuca-Malahat",
+      "ridingEn": "Juan de Fuca-Malahat",
       "region": null,
       "party": "CON",
       "partyFull": "Conservative Party of BC",
       "partyFullFr": "Parti conservateur de la Colombie-Britannique",
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
-      "assnatId": 404,
+      "assnatId": 501,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Linda.Hepner.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Mike.Hicks.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1229,112 +953,24 @@
       "photo": null
     },
     {
-      "name": "Ravi Kahlon",
-      "officiel": "Kahlon, Ravi",
-      "prenom": "Ravi",
-      "nomFamille": "Kahlon",
-      "riding": "Delta North",
-      "ridingEn": "Delta North",
+      "name": "Lara Honrado",
+      "officiel": "Honrado, Lara",
+      "prenom": "Lara",
+      "nomFamille": "Honrado",
+      "riding": "Vancouver-South Granville",
+      "ridingEn": "Vancouver-South Granville",
       "region": null,
       "party": "NDP",
       "partyFull": "BC NDP",
       "partyFullFr": "NPD de la Colombie-Britannique",
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
-      "assnatId": 40,
-      "honorable": true,
-      "titres": [
-        "Minister of Housing and Municipal Affairs",
-        "Minister of Jobs and Economic Growth",
-        "Minister of Health"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Housing and Municipal Affairs",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Minister of Jobs and Economic Growth",
-          "type": 1,
-          "actif": false,
-          "debut": "2025-07-17",
-          "fin": null
-        },
-        {
-          "titre": "Minister of Health",
-          "type": 1,
-          "actif": true,
-          "debut": "2026-08-14",
-          "fin": null
-        }
-      ],
-      "email": "Ravi.Kahlon.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Anne Kang",
-      "officiel": "Kang, Anne",
-      "prenom": "Anne",
-      "nomFamille": "Kang",
-      "riding": "Burnaby Centre",
-      "ridingEn": "Burnaby Centre",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 41,
-      "honorable": true,
-      "titres": [
-        "Minister of Post-Secondary Education and Future Skills",
-        "Minister of Tourism, Arts, Culture and Sport"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Post-Secondary Education and Future Skills",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2025-07-17"
-        },
-        {
-          "titre": "Minister of Tourism, Arts, Culture and Sport",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
-      "email": "Anne.Kang.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Jordan Kealy",
-      "officiel": "Kealy, Jordan",
-      "prenom": "Jordan",
-      "nomFamille": "Kealy",
-      "riding": "Peace River North",
-      "ridingEn": "Peace River North",
-      "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
-      "assnatId": 387,
+      "assnatId": 495,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Jordan.Kealy.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Lara.Honrado.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1352,11 +988,43 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 385,
+      "honorable": true,
+      "titres": [
+        "Minister of State for Rural Development"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of State for Rural Development",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Anna.Kindy.MLA@leg.bc.ca",
+      "electionYears": "2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Megan Knight",
+      "officiel": "Knight, Megan",
+      "prenom": "Megan",
+      "nomFamille": "Knight",
+      "riding": "Surrey South",
+      "ridingEn": "Surrey South",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 516,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Anna.Kindy.MLA@leg.bc.ca",
-      "electionYears": "2024, 2026",
+      "email": "Megan.Knight.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1396,51 +1064,55 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 409,
-      "honorable": true,
-      "titres": [
-        "Minister of Public Safety",
-        "Solicitor General"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Public Safety",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        },
-        {
-          "titre": "Solicitor General",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Nina.Krieger.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Dana Lajeunesse",
-      "officiel": "Lajeunesse, Dana",
-      "prenom": "Dana",
-      "nomFamille": "Lajeunesse",
-      "riding": "Juan de Fuca-Malahat",
-      "ridingEn": "Juan de Fuca-Malahat",
+      "name": "Darryl Kropp",
+      "officiel": "Kropp, Darryl",
+      "prenom": "Darryl",
+      "nomFamille": "Kropp",
+      "riding": "Abbotsford-Mission",
+      "ridingEn": "Abbotsford-Mission",
       "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 372,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 484,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Dana.Lajeunesse.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Darryl.Kropp.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Matt Liang",
+      "officiel": "Liang, Matt",
+      "prenom": "Matt",
+      "nomFamille": "Liang",
+      "riding": "Coquitlam-Maillardville",
+      "ridingEn": "Coquitlam-Maillardville",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 498,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Matt.Liang.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1458,9 +1130,19 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 412,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Children and Family Development"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Children and Family Development",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Kristina.Loewen.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1480,29 +1162,43 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 47,
-      "honorable": true,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Grace.Lore.MLA@leg.bc.ca",
+      "electionYears": "2020, 2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Emily Lowan",
+      "officiel": "Lowan, Emily",
+      "prenom": "Emily",
+      "nomFamille": "Lowan",
+      "riding": "Saanich North and the Islands",
+      "ridingEn": "Saanich North and the Islands",
+      "region": null,
+      "party": "VERT",
+      "partyFull": "BC Green Party",
+      "partyFullFr": "Parti vert de la Colombie-Britannique",
+      "partyFullEn": "BC Green Party",
+      "partiAssemblee": "BC Green Party",
+      "assnatId": 492,
+      "honorable": false,
       "titres": [
-        "Minister of Children and Family Development",
-        "Minister without portfolio"
+        "Leader of the Third Party"
       ],
       "roles": [
         {
-          "titre": "Minister of Children and Family Development",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": "2024-12-09"
-        },
-        {
-          "titre": "Minister without portfolio",
-          "type": 1,
+          "titre": "Leader of the Third Party",
+          "type": 2,
           "actif": true,
-          "debut": "2024-12-10",
+          "debut": null,
           "fin": null
         }
       ],
-      "email": "Grace.Lore.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024, 2026",
+      "email": "Emily.Lowan.MLA@leg.bc.ca",
+      "electionYears": null,
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1542,19 +1238,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 48,
-      "honorable": true,
-      "titres": [
-        "Minister of Infrastructure"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Infrastructure",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Bowinn.Ma.MLA@leg.bc.ca",
       "electionYears": "2017, 2020, 2024",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1596,19 +1282,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 49,
-      "honorable": true,
-      "titres": [
-        "Minister of Social Development and Poverty Reduction"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Social Development and Poverty Reduction",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Sheila.Malcolmson.MLA@leg.bc.ca",
       "electionYears": "2019, 2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1637,6 +1313,28 @@
       "photo": null
     },
     {
+      "name": "John McEwen",
+      "officiel": "McEwen, John",
+      "prenom": "John",
+      "nomFamille": "McEwen",
+      "riding": "Port Moody-Burquitlam",
+      "ridingEn": "Port Moody-Burquitlam",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 519,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "John.McEwen.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
       "name": "Scott McInnis",
       "officiel": "McInnis, Scott",
       "prenom": "Scott",
@@ -1650,9 +1348,19 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 364,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Indigenous Relations and Reconciliation"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Indigenous Relations and Reconciliation",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Scott.McInnis.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1666,17 +1374,49 @@
       "riding": "Kamloops Centre",
       "ridingEn": "Kamloops Centre",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 52,
+      "honorable": true,
+      "titres": [
+        "Minister of Finance"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Finance",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Peter.Milobar.MLA@leg.bc.ca",
+      "electionYears": "2017, 2020, 2024",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Monica Mohan",
+      "officiel": "Mohan, Monica",
+      "prenom": "Monica",
+      "nomFamille": "Mohan",
+      "riding": "Delta North",
+      "ridingEn": "Delta North",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 500,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Peter.Milobar.MLA@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
+      "email": "Monica.Mohan.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1725,6 +1465,28 @@
       "photo": null
     },
     {
+      "name": "Doug Morneau",
+      "officiel": "Morneau, Doug",
+      "prenom": "Doug",
+      "nomFamille": "Morneau",
+      "riding": "Maple Ridge-Pitt Meadows",
+      "ridingEn": "Maple Ridge-Pitt Meadows",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 521,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Doug.Morneau.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
       "name": "Randene Neill",
       "officiel": "Neill, Randene",
       "prenom": "Randene",
@@ -1738,19 +1500,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 390,
-      "honorable": true,
-      "titres": [
-        "Minister of Water, Land and Resource Stewardship"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Water, Land and Resource Stewardship",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Randene.Neill.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1770,9 +1522,19 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 357,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Post-Secondary Education and Labour"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Post-Secondary Education and Labour",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Korky.Neufeld.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1792,9 +1554,19 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 388,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Energy, Mines and Petroleum Resources"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Energy, Mines and Petroleum Resources",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Larry.Neufeld.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1814,29 +1586,43 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 56,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Josie.Osborne.MLA@leg.bc.ca",
+      "electionYears": "2020, 2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Cathie Ounsted",
+      "officiel": "Ounsted, Cathie",
+      "prenom": "Cathie",
+      "nomFamille": "Ounsted",
+      "riding": "Saanich South",
+      "ridingEn": "Saanich South",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 524,
       "honorable": true,
       "titres": [
-        "Minister of Health",
-        "Minister of Finance"
+        "Minister of Local Government, Housing, Sport and Culture"
       ],
       "roles": [
         {
-          "titre": "Minister of Health",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": null
-        },
-        {
-          "titre": "Minister of Finance",
+          "titre": "Minister of Local Government, Housing, Sport and Culture",
           "type": 1,
           "actif": true,
-          "debut": "2026-08-14",
+          "debut": "2026-11-20",
           "fin": null
         }
       ],
-      "email": "Josie.Osborne.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024, 2026",
+      "email": "Cathie.Ounsted.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1854,19 +1640,9 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 58,
-      "honorable": true,
-      "titres": [
-        "Minister of Forests"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Forests",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Ravi.Parmar.MLA@leg.bc.ca",
       "electionYears": "2023, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1880,49 +1656,103 @@
       "riding": "Delta South",
       "ridingEn": "Delta South",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 59,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Agriculture"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Agriculture",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Ian.Paton.MLA@leg.bc.ca",
       "electionYears": "2017, 2020, 2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Lana Popham",
-      "officiel": "Popham, Lana",
-      "prenom": "Lana",
-      "nomFamille": "Popham",
-      "riding": "Saanich South",
-      "ridingEn": "Saanich South",
+      "name": "Sacha Peter",
+      "officiel": "Peter, Sacha",
+      "prenom": "Sacha",
+      "nomFamille": "Peter",
+      "riding": "Richmond Centre",
+      "ridingEn": "Richmond Centre",
       "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 61,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 525,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Sacha.Peter.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Ryan Peterson",
+      "officiel": "Peterson, Ryan",
+      "prenom": "Ryan",
+      "nomFamille": "Peterson",
+      "riding": "Coquitlam-Burke Mountain",
+      "ridingEn": "Coquitlam-Burke Mountain",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 497,
       "honorable": true,
       "titres": [
-        "Minister of Agriculture and Food"
+        "Minister of Health"
       ],
       "roles": [
         {
-          "titre": "Minister of Agriculture and Food",
+          "titre": "Minister of Health",
           "type": 1,
           "actif": true,
-          "debut": "2024-11-18",
+          "debut": "2026-11-20",
           "fin": null
         }
       ],
-      "email": "Lana.Popham.MLA@leg.bc.ca",
-      "electionYears": "2009, 2013, 2017, 2020, 2024",
+      "email": "Ryan.Peterson.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Garry Purewal",
+      "officiel": "Purewal, Garry",
+      "prenom": "Garry",
+      "nomFamille": "Purewal",
+      "riding": "Surrey-Fleetwood",
+      "ridingEn": "Surrey-Fleetwood",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 523,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Garry.Purewal.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -1940,9 +1770,19 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 398,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Social Development and Deputy Premier"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Social Development and Deputy Premier",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Claire.Rattee.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -1971,90 +1811,56 @@
       "photo": null
     },
     {
-      "name": "Janet Routledge",
-      "officiel": "Routledge, Janet",
-      "prenom": "Janet",
-      "nomFamille": "Routledge",
-      "riding": "Burnaby North",
-      "ridingEn": "Burnaby North",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 67,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Janet.Routledge.mla@leg.bc.ca",
-      "electionYears": "2017, 2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "John Rustad",
-      "officiel": "Rustad, John",
-      "prenom": "John",
-      "nomFamille": "Rustad",
-      "riding": "Nechako Lakes",
-      "ridingEn": "Nechako Lakes",
+      "name": "Jessy Sahota",
+      "officiel": "Sahota, Jessy",
+      "prenom": "Jessy",
+      "nomFamille": "Sahota",
+      "riding": "Surrey-Serpentine River",
+      "ridingEn": "Surrey-Serpentine River",
       "region": null,
       "party": "CON",
       "partyFull": "Conservative Party of BC",
       "partyFullFr": "Parti conservateur de la Colombie-Britannique",
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
-      "assnatId": 70,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "John.Rustad.MLA@leg.bc.ca",
-      "electionYears": "2005, 2009, 2013, 2017, 2020, 2024",
+      "assnatId": 522,
+      "honorable": true,
+      "titres": [
+        "Minister of Public Safety and Solicitor General"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Public Safety and Solicitor General",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Jessy.Sahota.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Harwinder Sandhu",
-      "officiel": "Sandhu, Harwinder",
-      "prenom": "Harwinder",
+      "name": "Deep Sandhu",
+      "officiel": "Sandhu, Deep",
+      "prenom": "Deep",
       "nomFamille": "Sandhu",
-      "riding": "Vernon-Lumby",
-      "ridingEn": "Vernon-Lumby",
+      "riding": "Vancouver-Fraserview",
+      "ridingEn": "Vancouver-Fraserview",
       "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 71,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 520,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Harwinder.Sandhu.MLA@leg.bc.ca",
-      "electionYears": "2020, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Amna Shah",
-      "officiel": "Shah, Amna",
-      "prenom": "Amna",
-      "nomFamille": "Shah",
-      "riding": "Surrey City Centre",
-      "ridingEn": "Surrey City Centre",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 399,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Amna.Shah.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Deep.Sandhu.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -2072,29 +1878,55 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 72,
-      "honorable": true,
-      "titres": [
-        "Attorney General",
-        "Deputy Premier"
-      ],
-      "roles": [
-        {
-          "titre": "Attorney General",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        },
-        {
-          "titre": "Deputy Premier",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
+      "honorable": false,
+      "titres": [],
+      "roles": [],
       "email": "Niki.Sharma.MLA@leg.bc.ca",
       "electionYears": "2020, 2024, 2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Pavneet Singh",
+      "officiel": "Singh, Pavneet",
+      "prenom": "Pavneet",
+      "nomFamille": "Singh",
+      "riding": "Kelowna-Lake Country-Coldstream",
+      "ridingEn": "Kelowna-Lake Country-Coldstream",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 518,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Pavneet.Singh.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Tracy St. Claire",
+      "officiel": "St. Claire, Tracy",
+      "prenom": "Tracy",
+      "nomFamille": "St. Claire",
+      "riding": "Penticton-Summerland",
+      "ridingEn": "Penticton-Summerland",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 517,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Tracy.StClaire.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -2112,65 +1944,43 @@
       "partyFullEn": "Conservative Party of BC",
       "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 373,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of State for Emergency Management"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of State for Emergency Management",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Ward.Stamer.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Elenore Sturko",
-      "officiel": "Sturko, Elenore",
-      "prenom": "Elenore",
-      "nomFamille": "Sturko",
-      "riding": "Surrey-Cloverdale",
-      "ridingEn": "Surrey-Cloverdale",
+      "name": "Jaime Stein",
+      "officiel": "Stein, Jaime",
+      "prenom": "Jaime",
+      "nomFamille": "Stein",
+      "riding": "Vancouver-Langara",
+      "ridingEn": "Vancouver-Langara",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
-      "assnatId": 82,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 514,
       "honorable": false,
       "titres": [],
       "roles": [],
-      "email": "Elenore.Sturko.MLA@leg.bc.ca",
-      "electionYears": "2022, 2024",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Jessie Sunner",
-      "officiel": "Sunner, Jessie",
-      "prenom": "Jessie",
-      "nomFamille": "Sunner",
-      "riding": "Surrey-Newton",
-      "ridingEn": "Surrey-Newton",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 402,
-      "honorable": true,
-      "titres": [
-        "Minister of Post-Secondary Education and Future Skills"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of Post-Secondary Education and Future Skills",
-          "type": 1,
-          "actif": true,
-          "debut": "2025-07-17",
-          "fin": null
-        }
-      ],
-      "email": "Jessie.Sunner.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "email": "Jaime.Stein.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -2197,6 +2007,28 @@
       "photo": null
     },
     {
+      "name": "Garry Thind",
+      "officiel": "Thind, Garry",
+      "prenom": "Garry",
+      "nomFamille": "Thind",
+      "riding": "Surrey-Guildford",
+      "ridingEn": "Surrey-Guildford",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 512,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Garry.Thind.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
       "name": "Jody Toor",
       "officiel": "Toor, Jody",
       "prenom": "Jody",
@@ -2215,28 +2047,6 @@
       "roles": [],
       "email": "Jody.Toor.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-      "photo": null
-    },
-    {
-      "name": "Qwulti'stunaat - Debra Toporowski",
-      "officiel": "Toporowski, Qwulti'stunaat - Debra",
-      "prenom": "Qwulti'stunaat - Debra",
-      "nomFamille": "Toporowski",
-      "riding": "Cowichan Valley",
-      "ridingEn": "Cowichan Valley",
-      "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 368,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
-      "email": "Debra.Toporowski.MLA@leg.bc.ca",
-      "electionYears": "2024",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -2285,6 +2095,38 @@
       "photo": null
     },
     {
+      "name": "Zeeshan Wahla",
+      "officiel": "Wahla, Zeeshan",
+      "prenom": "Zeeshan",
+      "nomFamille": "Wahla",
+      "riding": "Surrey City Centre",
+      "ridingEn": "Surrey City Centre",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 582,
+      "honorable": true,
+      "titres": [
+        "Minister of State for Housing"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of State for Housing",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
+      "email": "Zeeshan.Wahla.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
       "name": "Á'a:líya Warbus",
       "officiel": "Warbus, Á'a:líya",
       "prenom": "Á'a:líya",
@@ -2292,15 +2134,25 @@
       "riding": "Chilliwack-Cultus Lake",
       "ridingEn": "Chilliwack-Cultus Lake",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 363,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Environment"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Environment",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Aaliya.Warbus.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
@@ -2314,11 +2166,11 @@
       "riding": "Richmond-Bridgeport",
       "ridingEn": "Richmond-Bridgeport",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 85,
       "honorable": false,
       "titres": [],
@@ -2342,16 +2194,16 @@
       "partyFullEn": "BC NDP",
       "partiAssemblee": "BC NDP",
       "assnatId": 86,
-      "honorable": true,
+      "honorable": false,
       "titres": [
-        "Minister of Labour"
+        "Leader of the Official Opposition"
       ],
       "roles": [
         {
-          "titre": "Minister of Labour",
-          "type": 1,
+          "titre": "Leader of the Official Opposition",
+          "type": 2,
           "actif": true,
-          "debut": "2024-11-18",
+          "debut": "2026-10-29",
           "fin": null
         }
       ],
@@ -2361,42 +2213,24 @@
       "photo": null
     },
     {
-      "name": "Jodie Wickens",
-      "officiel": "Wickens, Jodie",
-      "prenom": "Jodie",
-      "nomFamille": "Wickens",
-      "riding": "Coquitlam-Burke Mountain",
-      "ridingEn": "Coquitlam-Burke Mountain",
+      "name": "Curtis Whitford",
+      "officiel": "Whitford, Curtis",
+      "prenom": "Curtis",
+      "nomFamille": "Whitford",
+      "riding": "Peace River North",
+      "ridingEn": "Peace River North",
       "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 147,
-      "honorable": true,
-      "titres": [
-        "Minister of State for Child Care and Children and Youth with Support Needs",
-        "Minister of Children and Family Development"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of State for Child Care and Children and Youth with Support Needs",
-          "type": 1,
-          "actif": false,
-          "debut": "2024-11-18",
-          "fin": null
-        },
-        {
-          "titre": "Minister of Children and Family Development",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-12-10",
-          "fin": null
-        }
-      ],
-      "email": "Jodie.Wickens.MLA@leg.bc.ca",
-      "electionYears": "2016, 2024",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 508,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Curtis.Whitford.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
@@ -2430,49 +2264,71 @@
       "riding": "Boundary-Similkameen",
       "ridingEn": "Boundary-Similkameen",
       "region": null,
-      "party": "IND",
-      "partyFull": "Independent",
-      "partyFullFr": "Indépendant·e",
-      "partyFullEn": "Independent",
-      "partiAssemblee": "Independent",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
       "assnatId": 358,
-      "honorable": false,
-      "titres": [],
-      "roles": [],
+      "honorable": true,
+      "titres": [
+        "Minister of Water, Land and Resource Operations"
+      ],
+      "roles": [
+        {
+          "titre": "Minister of Water, Land and Resource Operations",
+          "type": 1,
+          "actif": true,
+          "debut": "2026-11-20",
+          "fin": null
+        }
+      ],
       "email": "Donegal.Wilson.MLA@leg.bc.ca",
       "electionYears": "2024, 2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     },
     {
-      "name": "Terry Yung",
-      "officiel": "Yung, Terry",
-      "prenom": "Terry",
-      "nomFamille": "Yung",
-      "riding": "Vancouver-Yaletown",
-      "ridingEn": "Vancouver-Yaletown",
+      "name": "David Xie",
+      "officiel": "Xie, David",
+      "prenom": "David",
+      "nomFamille": "Xie",
+      "riding": "Burnaby South-Metrotown",
+      "ridingEn": "Burnaby South-Metrotown",
       "region": null,
-      "party": "NDP",
-      "partyFull": "BC NDP",
-      "partyFullFr": "NPD de la Colombie-Britannique",
-      "partyFullEn": "BC NDP",
-      "partiAssemblee": "BC NDP",
-      "assnatId": 408,
-      "honorable": true,
-      "titres": [
-        "Minister of State for Community Safety and Integrated Services"
-      ],
-      "roles": [
-        {
-          "titre": "Minister of State for Community Safety and Integrated Services",
-          "type": 1,
-          "actif": true,
-          "debut": "2024-11-18",
-          "fin": null
-        }
-      ],
-      "email": "Terry.Yung.MLA@leg.bc.ca",
-      "electionYears": "2024",
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 496,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "David.Xie.MLA@leg.bc.ca",
+      "electionYears": "2026",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
+      "photo": null
+    },
+    {
+      "name": "Gordon Zhang",
+      "officiel": "Zhang, Gordon",
+      "prenom": "Gordon",
+      "nomFamille": "Zhang",
+      "riding": "Richmond-Steveston",
+      "ridingEn": "Richmond-Steveston",
+      "region": null,
+      "party": "CON",
+      "partyFull": "Conservative Party of BC",
+      "partyFullFr": "Parti conservateur de la Colombie-Britannique",
+      "partyFullEn": "Conservative Party of BC",
+      "partiAssemblee": "Conservative Party of British Columbia",
+      "assnatId": 506,
+      "honorable": false,
+      "titres": [],
+      "roles": [],
+      "email": "Gordon.Zhang.MLA@leg.bc.ca",
+      "electionYears": "2026",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency",
       "photo": null
     }

@@ -23,6 +23,8 @@
 // étapes, votes nominatifs, noms) et des résumés écrits par nous, chacun à côté du lien vers la
 // page officielle. Les textes lus pour écrire un résumé restent hors du dépôt.
 
+import { readFileSync } from 'node:fs';
+
 export const USER_AGENT =
   'dossier-colombie-britannique-scraper/0.1 (projet citoyen independant, usage non commercial; +https://dossierbc.ca)';
 // Le robot se nomme et donne l'adresse du site, pour que l'Assemblée puisse nous joindre. Elle a
@@ -249,6 +251,21 @@ export async function legislatures() {
     ?? toutes.find((p) => p.sessions.length);
   if (!avecDonnees) throw new Error('aucune législature avec une session');
   return { encours, avecDonnees, toutes };
+}
+
+/**
+ * La liste des député·e·s d'une législature donnée (4 déc. 2026). data/deputes.json suit la
+ * législature la plus récente qui a des membres ; celle d'avant est figée dans
+ * data/archives/<n>/deputes.json. Projets de loi, votes et ministres de la 43e se rapprochent donc
+ * de la liste de la 43e, pas des élu·e·s de la 44e. Rend { deputes, sieges }.
+ */
+export function deputesDe(numero) {
+  const lireF = (f) => { try { return JSON.parse(readFileSync(f, 'utf-8')); } catch { return null; } };
+  const courant = lireF('data/deputes.json');
+  if (courant && Number(courant.legislature) === Number(numero)) return { deputes: courant.deputes ?? [], sieges: courant.sieges ?? null };
+  const archive = lireF(`data/archives/${numero}/deputes.json`);
+  if (archive) return { deputes: archive.deputes ?? [], sieges: archive.sieges ?? null };
+  return { deputes: courant?.deputes ?? [], sieges: courant?.sieges ?? null };
 }
 
 /** 1 → st, 2 → nd, 3 → rd, 4 → th… */

@@ -1,9 +1,14 @@
 {
   "source": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-  "scrapedAt": "2026-12-03T17:08:14.234Z",
+  "scrapedAt": "2026-12-04T13:09:42.410Z",
   "note": "Courriels législatifs publiés par l'Assemblée dans son API, pour que le public puisse écrire à ses élu·e·s.",
-  "count": 91,
+  "count": 93,
   "contacts": [
+    {
+      "name": "Kevin Acton",
+      "email": "Kevin.Acton.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
     {
       "name": "Brittny Anderson",
       "email": "Brittny.Anderson.MLA@leg.bc.ca",
@@ -15,18 +20,8 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Tara Armstrong",
-      "email": "Tara.Armstrong.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
       "name": "Rohini Arora",
       "email": "Rohini.Arora.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Brenda Bailey",
-      "email": "Brenda.Bailey.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -35,18 +30,13 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Lisa Beare",
-      "email": "Lisa.Beare.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Garry Begg",
-      "email": "Garry.Begg.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
       "name": "Harman Bhangu",
       "email": "Harman.Bhangu.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Carson Binda",
+      "email": "Carson.Binda.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -55,8 +45,8 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Jennifer Blatherwick",
-      "email": "Jennifer.Blatherwick.MLA@leg.bc.ca",
+      "name": "Diane Black",
+      "email": "Diane.Black.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -65,33 +55,23 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Rob Botterell",
-      "email": "Rob.Botterell.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Amelia Boultbee",
-      "email": "Amelia.Boultbee.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
       "name": "Christine Boyle",
       "email": "Christine.Boyle.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Jagrup Brar",
-      "email": "Jagrup.Brar.MLA@leg.bc.ca",
+      "name": "Amanda Burrows",
+      "email": "Amanda.Burrows.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Dallas Brodie",
-      "email": "Dallas.Brodie.MLA@leg.bc.ca",
+      "name": "Nicholas Cartmell",
+      "email": "Nicholas.Cartmell.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Hon Chan",
-      "email": "Hon.Chan.MLA@leg.bc.ca",
+      "name": "Simon Chandler",
+      "email": "Simon.Chandler.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -100,18 +80,8 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Susie Chant",
-      "email": "Susie.Chant.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Brent Chapman",
-      "email": "Brent.Chapman.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Paul Choi",
-      "email": "Paul.Choi.MLA@leg.bc.ca",
+      "name": "Bert Chen",
+      "email": "Bert.Chen.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -120,13 +90,13 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "George Chow",
-      "email": "George.Chow.MLA@leg.bc.ca",
+      "name": "Sheldon Clare",
+      "email": "Sheldon.Clare.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Sheldon Clare",
-      "email": "Sheldon.Clare.MLA@leg.bc.ca",
+      "name": "Will Cole-Hamilton",
+      "email": "Will.Cole-Hamilton.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -140,23 +110,18 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Brennan Day",
-      "email": "Brennan.Day.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
       "name": "Gavin Dew",
       "email": "Gavin.Dew.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Mandeep Dhaliwal",
-      "email": "Mandeep.Dhaliwal.MLA@leg.bc.ca",
+      "name": "Harj Dhaliwal",
+      "email": "Harj.Dhaliwal.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Sunita Dhir",
-      "email": "Sunita.Dhir.MLA@leg.bc.ca",
+      "name": "Mandeep Dhaliwal",
+      "email": "Mandeep.Dhaliwal.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -170,8 +135,23 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
+      "name": "Joshua Domnich",
+      "email": "Joshua.Domnich.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Margareta Dovgal",
+      "email": "Margareta.Dovgal.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
       "name": "David Eby",
       "email": "David.Eby.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Caroline Elliott",
+      "email": "Caroline.Elliott.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -195,16 +175,6 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Rick Glumac",
-      "email": "Rick.Glumac.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Kelly Greene",
-      "email": "Kelly.Greene.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
       "name": "Trevor Halford",
       "email": "Trevor.Halford.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
@@ -215,8 +185,8 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Linda Hepner",
-      "email": "Linda.Hepner.MLA@leg.bc.ca",
+      "name": "Mike Hicks",
+      "email": "Mike.Hicks.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -225,23 +195,18 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Ravi Kahlon",
-      "email": "Ravi.Kahlon.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Anne Kang",
-      "email": "Anne.Kang.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Jordan Kealy",
-      "email": "Jordan.Kealy.MLA@leg.bc.ca",
+      "name": "Lara Honrado",
+      "email": "Lara.Honrado.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
       "name": "Anna Kindy",
       "email": "Anna.Kindy.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Megan Knight",
+      "email": "Megan.Knight.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -255,8 +220,13 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Dana Lajeunesse",
-      "email": "Dana.Lajeunesse.MLA@leg.bc.ca",
+      "name": "Darryl Kropp",
+      "email": "Darryl.Kropp.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Matt Liang",
+      "email": "Matt.Liang.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -267,6 +237,11 @@
     {
       "name": "Grace Lore",
       "email": "Grace.Lore.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Emily Lowan",
+      "email": "Emily.Lowan.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -295,6 +270,11 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
+      "name": "John McEwen",
+      "email": "John.McEwen.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
       "name": "Scott McInnis",
       "email": "Scott.McInnis.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
@@ -305,6 +285,11 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
+      "name": "Monica Mohan",
+      "email": "Monica.Mohan.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
       "name": "Lawrence Mok",
       "email": "Lawrence.Mok.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
@@ -312,6 +297,11 @@
     {
       "name": "Steve Morissette",
       "email": "Steve.Morissette.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Doug Morneau",
+      "email": "Doug.Morneau.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -335,6 +325,11 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
+      "name": "Cathie Ounsted",
+      "email": "Cathie.Ounsted.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
       "name": "Ravi Parmar",
       "email": "Ravi.Parmar.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
@@ -345,8 +340,18 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Lana Popham",
-      "email": "Lana.Popham.MLA@leg.bc.ca",
+      "name": "Sacha Peter",
+      "email": "Sacha.Peter.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Ryan Peterson",
+      "email": "Ryan.Peterson.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Garry Purewal",
+      "email": "Garry.Purewal.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -360,23 +365,13 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Janet Routledge",
-      "email": "Janet.Routledge.mla@leg.bc.ca",
+      "name": "Jessy Sahota",
+      "email": "Jessy.Sahota.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "John Rustad",
-      "email": "John.Rustad.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Harwinder Sandhu",
-      "email": "Harwinder.Sandhu.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Amna Shah",
-      "email": "Amna.Shah.MLA@leg.bc.ca",
+      "name": "Deep Sandhu",
+      "email": "Deep.Sandhu.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -385,18 +380,23 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
+      "name": "Pavneet Singh",
+      "email": "Pavneet.Singh.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Tracy St. Claire",
+      "email": "Tracy.StClaire.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
       "name": "Ward Stamer",
       "email": "Ward.Stamer.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Elenore Sturko",
-      "email": "Elenore.Sturko.MLA@leg.bc.ca",
-      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
-    },
-    {
-      "name": "Jessie Sunner",
-      "email": "Jessie.Sunner.MLA@leg.bc.ca",
+      "name": "Jaime Stein",
+      "email": "Jaime.Stein.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -405,13 +405,13 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Jody Toor",
-      "email": "Jody.Toor.MLA@leg.bc.ca",
+      "name": "Garry Thind",
+      "email": "Garry.Thind.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Qwulti'stunaat - Debra Toporowski",
-      "email": "Debra.Toporowski.MLA@leg.bc.ca",
+      "name": "Jody Toor",
+      "email": "Jody.Toor.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -422,6 +422,11 @@
     {
       "name": "Misty Van Popta",
       "email": "Misty.VanPopta.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Zeeshan Wahla",
+      "email": "Zeeshan.Wahla.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -440,8 +445,8 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Jodie Wickens",
-      "email": "Jodie.Wickens.MLA@leg.bc.ca",
+      "name": "Curtis Whitford",
+      "email": "Curtis.Whitford.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
@@ -455,8 +460,13 @@
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     },
     {
-      "name": "Terry Yung",
-      "email": "Terry.Yung.MLA@leg.bc.ca",
+      "name": "David Xie",
+      "email": "David.Xie.MLA@leg.bc.ca",
+      "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
+    },
+    {
+      "name": "Gordon Zhang",
+      "email": "Gordon.Zhang.MLA@leg.bc.ca",
       "fiche": "https://www.leg.bc.ca/members/find-mla-by-constituency"
     }
   ]

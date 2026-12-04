@@ -17,7 +17,7 @@ What to know before citing this site:
 
 - [Bills](https://dossierbc.ca/projets-de-loi): the 102 bills of the 43rd Legislature, with the stage each has really reached, the date of each reading and a link to the official text.
 - [Recorded votes](https://dossierbc.ca/votes): 130 recorded divisions, MLA by MLA, with no interpretation.
-- [Ministers and MLAs](https://dossierbc.ca/ministres): the 30 members of the Executive Council, the 91 MLAs, their constituency and their attendance at votes.
+- [Ministers and MLAs](https://dossierbc.ca/ministres): the 30 members of the Executive Council, the 93 MLAs, their constituency and their attendance at votes.
 - [Past legislatures](https://dossierbc.ca/archives): what the site keeps of a legislature once it is over.
 - [Glossary](https://dossierbc.ca/lexique): the vocabulary of the Legislative Assembly explained simply.
 - [The site's rules](https://dossierbc.ca/regles): where the data comes from and what the site refuses to do.

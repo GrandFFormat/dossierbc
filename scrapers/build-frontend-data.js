@@ -249,6 +249,9 @@ function main() {
     enCours: data.legislatureEnCours ?? null,
     enCoursDebut: data.legislatureEnCoursDebut ?? null,
     sessions: Array.isArray(data.sessions) ? data.sessions : [],
+    // La législature des député·e·s affiché·e·s (data/deputes.json) : depuis le 4 déc. 2026, la
+    // liste passe à la nouvelle dès que l'Assemblée en publie les membres, avant toute session.
+    membres: (() => { try { return JSON.parse(readFileSync('data/deputes.json', 'utf-8')).legislature ?? null; } catch { return null; } })(),
   };
 
   const block = `${START_MARKER} — généré automatiquement par scrapers/build-frontend-data.js à partir de\n   data/bills.json (voir scrapers/bills.js et scrapers/bill-summaries.js). Ne pas éditer ce bloc\n   à la main : relancer \`node scrapers/build-frontend-data.js\` à la place.\n   Les résumés ne sont PAS ici : ils vivent dans data/bills-resumes-{fr,en}.json et se chargent\n   au premier dépliement de carte ou à la première recherche.\n   Généré le ${new Date().toISOString()} */\nconst legislatureEtat = ${JSON.stringify(etat)};\nconst bills = ${JSON.stringify(allege, null, 2)};\n`;

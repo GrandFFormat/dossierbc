@@ -1160,13 +1160,18 @@ function etatLegislature(){
   if(typeof renderTicker === 'function') renderTicker();   // il lit cal.status
 
   const resultat = blocResultat(isEn);
+  // 4 déc. 2026 : la liste des député·e·s peut déjà être celle de la nouvelle législature.
+  const nouveauxMembres = Boolean(e.membres && e.membres === e.enCours);
+  const nbMembres = typeof deputesRaw !== 'undefined' ? deputesRaw.length : '';
   const texte = isEn
     ? '<b>This is the record of the ' + rang(e.montree) + ' Parliament.</b> A general election has been held since'
       + (ouverture ? ', and the ' + rang(e.enCours) + ' Parliament has been open since ' + ouverture : '')
       + (certifie
         ? '. The Assembly is waiting for the certified results, which it expects on ' + date(certifie)
           + ', before publishing the Members of the ' + rang(e.enCours) + ' — and it has announced no sitting date. '
-        : ', but the Legislative Assembly has not yet published its Members, its cabinet or a sitting date — so there is nothing yet to show for it. ')
+        : nouveauxMembres
+          ? '. The Legislative Assembly has published its ' + nbMembres + ' Members, shown in the list of MLAs. It has not yet published a new cabinet or a sitting date. Bills, recorded divisions and attendance on this site are from the ' + rang(e.montree) + ' Parliament. '
+          : ', but the Legislative Assembly has not yet published its Members, its cabinet or a sitting date — so there is nothing yet to show for it. ')
       + 'Every bill that had not received Royal Assent died when the ' + rang(e.montree) + ' ended; they would have to start over.'
       + (resultat ? '' : ' For the election results, see <a href="https://elections.bc.ca" target="_blank" rel="noopener">Elections BC</a>: we do not reproduce them, because its robots.txt does not allow us to read them.')
     : '<b>Ce que vous voyez est le bilan de la ' + rang(e.montree) + ' législature.</b> Une élection générale a eu lieu depuis'
@@ -1174,7 +1179,9 @@ function etatLegislature(){
       + (certifie
         ? '. L\'Assemblée attend les résultats certifiés, qu\'elle annonce pour le ' + date(certifie)
           + ', avant de publier les député·e·s de la ' + rang(e.enCours) + ' — et elle n\'annonce aucune date de séance. '
-        : ', mais l\'Assemblée législative n\'a encore publié ni ses député·e·s, ni son conseil des ministres, ni de date de séance — il n\'y a donc rien à en montrer. ')
+        : nouveauxMembres
+          ? '. L\'Assemblée législative a publié ses ' + nbMembres + ' député·e·s, affiché·e·s dans la liste des député·e·s. Elle n\'a encore publié ni nouveau conseil des ministres ni date de séance. Les projets de loi, les votes et la présence du site sont ceux de la ' + rang(e.montree) + ' législature. '
+          : ', mais l\'Assemblée législative n\'a encore publié ni ses député·e·s, ni son conseil des ministres, ni de date de séance — il n\'y a donc rien à en montrer. ')
       + 'Tout projet de loi qui n\'avait pas reçu la sanction royale est mort avec la ' + rang(e.montree) + ' : il faudrait le redéposer.'
       + (resultat ? '' : ' Pour les résultats du scrutin, voir <a href="https://elections.bc.ca" target="_blank" rel="noopener">Elections BC</a> : nous ne les reproduisons pas, son robots.txt nous interdisant de les lire.');
 
@@ -1185,11 +1192,14 @@ function etatLegislature(){
     el.hidden = false;
   }
   const t = document.querySelector('#deputesTitle h2');
-  if(t) t.textContent = isEn ? 'The ' + rang(e.montree) + ' Parliament' : 'La ' + rang(e.montree) + ' législature';
+  const legMembres = nouveauxMembres ? e.enCours : e.montree;
+  if(t) t.textContent = isEn ? 'The ' + rang(legMembres) + ' Parliament' : 'La ' + rang(legMembres) + ' législature';
   const note = document.querySelector('#deputesTitle .head-note');
-  if(note) note.textContent = isEn
-    ? 'Members at the end of the ' + rang(e.montree) + ' Parliament'
-    : 'Les député·e·s à la fin de la ' + rang(e.montree) + ' législature';
+  if(note) note.textContent = nouveauxMembres
+    ? (isEn ? 'Members elected on October 24, 2026. The attendance shown is from the ' + rang(e.montree) + ' Parliament. New Members have none yet.'
+            : 'Les député·e·s élu·e·s le 24 octobre 2026. La présence affichée est celle de la ' + rang(e.montree) + ' législature. Les nouvelles personnes élues n\'en ont pas encore.')
+    : (isEn ? 'Members at the end of the ' + rang(e.montree) + ' Parliament'
+            : 'Les député·e·s à la fin de la ' + rang(e.montree) + ' législature');
 }
 
 

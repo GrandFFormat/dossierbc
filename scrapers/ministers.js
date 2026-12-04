@@ -18,7 +18,7 @@
 //      signale, plutôt que d'inventer un rapprochement.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { graphql, legislatures, PARTIS, API } from './bc-commun.js';
+import { graphql, legislatures, PARTIS, API, deputesDe } from './bc-commun.js';
 
 const OUT_PATH = 'data/ministers.json';
 
@@ -56,9 +56,7 @@ async function main() {
     return;
   }
 
-  const deputes = existsSync('data/deputes.json')
-    ? JSON.parse(readFileSync('data/deputes.json', 'utf-8')).deputes ?? []
-    : [];
+  const deputes = deputesDe(leg.numero).deputes;
   const deputeParId = new Map(deputes.map((d) => [Number(d.assnatId), d]));
 
   const inconnus = [...new Set(noeuds.map((n) => n.partyByPartyId?.abbreviation).filter((p) => p && !PARTIS[p]))];

@@ -74,7 +74,12 @@ function roleDe(roles) {
 
 async function main() {
   const { encours, avecDonnees } = await legislatures();
-  const leg = avecDonnees;
+  // 4 déc. 2026 (Martin : « si on a l'information, publie ») : la liste des membres n'attend plus la
+  // première session. Dès que l'API publie des membres pour la nouvelle législature, ce sont eux
+  // qu'on montre ; projets de loi et votes, eux, restent sur la dernière législature qui en a.
+  // La liste de la précédente est figée dans data/archives/<n>/deputes.json (faite à la main pour
+  // la 43e le 4 déc. 2026, avant la bascule).
+  const leg = encours.membres > 0 ? encours : avecDonnees;
   if (encours.numero !== leg.numero) {
     console.log(`la ${encours.numero}e législature est ouverte depuis le ${encours.debut} mais l'Assemblée n'a encore publié aucun membre — on garde la ${leg.numero}e`);
   }

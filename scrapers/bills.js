@@ -39,7 +39,7 @@
 //                        irrecevable quand l'Assemblée le dit.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { lireJson, legislatures, rang, cleSession, HOTE, API } from './bc-commun.js';
+import { lireJson, legislatures, rang, cleSession, HOTE, API, deputesDe } from './bc-commun.js';
 
 const OUT_PATH = 'data/bills.json';
 
@@ -147,9 +147,7 @@ async function main() {
   const sessions = [...leg.sessions].sort((a, b) => a.numero - b.numero);
   console.log(`${leg.numero}e législature, sessions ${sessions.map((s) => s.numero).join(', ')}`);
 
-  const deputes = existsSync('data/deputes.json')
-    ? JSON.parse(readFileSync('data/deputes.json', 'utf-8')).deputes ?? []
-    : [];
+  const deputes = deputesDe(leg.numero).deputes;
   const deputeParId = new Map(deputes.map((d) => [Number(d.assnatId), d]));
 
   // Les résumés déjà écrits (bill-summaries.js), gardés d'un passage à l'autre.
