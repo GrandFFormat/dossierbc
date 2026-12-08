@@ -1,5 +1,66 @@
 {
   "resumes": {
+    "3681": {
+      "en": [
+        "The committee reviewed the Auditor General's report on provincial support for the Village of Lytton's recovery after the June 2021 wildfire, which destroyed about 90 percent of the village's homes and buildings.",
+        "The Auditor General found three challenges: the village's complex needs and low capacity, partnership with Nlaka'pamux governing bodies, and oversight of over $60 million in provincial recovery funding.",
+        "The Ministry of Emergency Management and Climate Readiness accepted all five considerations. It cited the new Emergency and Disaster Management Act, a recovery funding framework, recovery teams and capacity assessments.",
+        "Members asked about timelines, archaeology delays, contaminated debris, one-ministry coordination and communication with local responders. Officials said they would look into the debris question and share more information if needed.",
+        "Officials said the remaining Lytton funds were mostly spent. Regulations for local emergency management are expected in January 2027, and a statutory review of the Act is set for 2028. The committee then adjourned."
+      ],
+      "fr": [
+        "Le comité a examiné le rapport de la vérificatrice générale sur le soutien provincial au Village de Lytton après l'incendie de juin 2021, qui a détruit environ 90 % des maisons et des bâtiments.",
+        "La vérificatrice générale a relevé trois difficultés : les besoins complexes et la faible capacité du village, le partenariat avec les instances Nlaka'pamux et la surveillance de plus de 60 millions de dollars en fonds provinciaux.",
+        "Le ministère de la Gestion des urgences et de la Préparation aux changements climatiques accepte les cinq considérations. Il cite la nouvelle Emergency and Disaster Management Act (loi sur la gestion des urgences), un cadre de financement, des équipes de rétablissement et l'évaluation des capacités.",
+        "Les membres ont posé des questions sur les échéances, l'archéologie, les débris contaminés, la coordination par un seul ministère et la communication avec les intervenants locaux. Les responsables vérifieront la question des débris et fourniront d'autres renseignements au besoin.",
+        "Les responsables ont dit que les fonds restants pour Lytton sont en grande partie dépensés. Des règlements sur la gestion des urgences locales sont prévus en janvier 2027 et un examen de la loi est prévu en 2028. Le comité a ensuite levé la séance."
+      ],
+      "huisClos": false,
+      "source": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/pac/20260520am-PublicAccounts-Victoria-n11.html",
+      "faitLe": "2026-12-08T04:13:31.467Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
+    },
+    "3690": {
+      "en": [
+        "The committee met to continue deliberating on how the 43rd provincial general election was run and on recommendations to improve future elections.",
+        "The Chair said the committee received the follow-up information it asked Elections B.C. for. That document is posted publicly on the committee's website.",
+        "Nearly all of the sitting, from 8:31 a.m. to 9:10 a.m., was held in camera (closed to the public).",
+        "Back in public session, the Deputy Chair moved to adjourn. The motion was approved and the meeting ended at 9:10 a.m."
+      ],
+      "fr": [
+        "Le comité s'est réuni pour poursuivre ses délibérations sur le déroulement de la 43e élection générale provinciale et sur des recommandations pour améliorer les prochaines élections.",
+        "La présidente a indiqué que le comité a reçu les renseignements complémentaires demandés à Elections B.C., l'organisme électoral de la province. Le document est affiché publiquement sur le site du comité.",
+        "La quasi-totalité de la séance, de 8 h 31 à 9 h 10, s'est tenue à huis clos.",
+        "De retour en séance publique, le vice-président a proposé l'ajournement. La motion a été adoptée et la séance a pris fin à 9 h 10."
+      ],
+      "huisClos": true,
+      "source": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/dem/20260501am-DemElecReform-VirtualMeeting-n31.html",
+      "faitLe": "2026-12-08T04:13:40.972Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
+    },
+    "3691": {
+      "en": [
+        "The committee met to continue work on its report on how the 2024 provincial general election was run, with recommendations to improve future elections.",
+        "Most of the sitting, from 10:17 to 10:34 a.m., was held in camera (closed to the public). The public part lasted about a minute.",
+        "The committee adopted its report, Review of the 2024 Provincial General Election, as amended that day.",
+        "The Chair and Deputy Chair were authorized to work with staff on final editorial changes to the supporting text.",
+        "The report is to be deposited with the Clerk by May 14, 2026. The Chair will then present it to the Legislative Assembly at the earliest opportunity."
+      ],
+      "fr": [
+        "Le comité s'est réuni pour poursuivre son rapport sur le déroulement de l'élection générale provinciale de 2024 et des recommandations pour améliorer les prochaines élections.",
+        "Presque toute la séance, de 10 h 17 à 10 h 34, s'est tenue à huis clos. La partie publique a duré environ une minute.",
+        "Le comité a adopté son rapport, Review of the 2024 Provincial General Election, tel que modifié ce jour-là.",
+        "La présidente et le vice-président peuvent travailler avec le personnel du comité pour terminer les changements de forme du texte d'appui.",
+        "Le rapport doit être déposé auprès du greffier d'ici le 14 mai 2026. La présidente le présentera ensuite à l'Assemblée législative dès que possible."
+      ],
+      "huisClos": true,
+      "source": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/dem/20260506am-DemElecReform-Victoria-n32.html",
+      "faitLe": "2026-12-08T04:13:37.174Z",
+      "tronque": false,
+      "modele": "claude-sonnet-5-5"
+    },
     "3745": {
       "en": [
         "The committee was to start clause-by-clause review of Bill M226, Motor Vehicle Amendment Act, 2025.",
