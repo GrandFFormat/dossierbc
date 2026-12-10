@@ -1,7 +1,7 @@
 {
   "source": "https://www.leg.bc.ca/parliamentary-business/committees/committee-meetings",
-  "lu": "2026-12-09T01:17:10.279Z",
-  "comites": 16,
+  "lu": "2026-12-10T05:40:06.058Z",
+  "comites": 18,
   "seances": [
     {
       "id": 3783,
@@ -54,6 +54,17 @@
         "Des personnes blessées, Julia Kwan et Kim Lockwood, ont décrit leur dossier. Mme Lockwood propose une option volontaire de somme forfaitaire pour les personnes handicapées en permanence. ICBC et le procureur général comparaissent jeudi."
       ],
       "huisClos": false
+    },
+    {
+      "id": 3780,
+      "comite": "Select Standing Committee on Private Bills and Private Members' Bills",
+      "comiteCourt": "Private Bills and Private Members' Bills",
+      "debut": "2026-09-10T13:30:00",
+      "fin": "2026-09-10T16:30:00",
+      "lieu": "Douglas Fir Committee Room (Room 226), Parliament Buildings",
+      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-pbpmb",
+      "transcription": null,
+      "transcriptionTexte": null
     },
     {
       "id": 3791,
@@ -236,80 +247,56 @@
       "huisClos": true
     },
     {
-      "id": 3681,
-      "comite": "Select Standing Committee on Public Accounts",
-      "comiteCourt": "Public Accounts",
-      "debut": "2026-05-20T08:30:00",
-      "fin": "2026-05-20T09:30:00",
+      "id": 3745,
+      "comite": "Select Standing Committee on Private Bills and Private Members' Bills",
+      "comiteCourt": "Private Bills and Private Members' Bills",
+      "debut": "2026-05-27T09:00:00",
+      "fin": "2026-05-27T11:30:00",
       "lieu": "Douglas Fir Committee Room (Room 226), Parliament Buildings",
-      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-2ndsession-pac",
-      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/pac/20260520am-PublicAccounts-Victoria-n11.html",
-      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/pac/20260520am-PublicAccounts-Victoria-n11.html",
+      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-pbpmb",
+      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/pbpmb/20260527am-PrivateBills-Victoria-n25.html",
+      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/pbpmb/20260527am-PrivateBills-Victoria-n25.html",
       "resumeEn": [
-        "The committee reviewed the Auditor General's report on provincial support for the Village of Lytton's recovery after the June 2021 wildfire, which destroyed about 90 percent of the village's homes and buildings.",
-        "The Auditor General found three challenges: the village's complex needs and low capacity, partnership with Nlaka'pamux governing bodies, and oversight of over $60 million in provincial recovery funding.",
-        "The Ministry of Emergency Management and Climate Readiness accepted all five considerations. It cited the new Emergency and Disaster Management Act, a recovery funding framework, recovery teams and capacity assessments.",
-        "Members asked about timelines, archaeology delays, contaminated debris, one-ministry coordination and communication with local responders. Officials said they would look into the debris question and share more information if needed.",
-        "Officials said the remaining Lytton funds were mostly spent. Regulations for local emergency management are expected in January 2027, and a statutory review of the Act is set for 2028. The committee then adjourned."
+        "The committee was to start clause-by-clause review of Bill M226, Motor Vehicle Amendment Act, 2025.",
+        "It went in camera (closed to the public) from 9:09 to 9:40 a.m. to discuss items before starting. That was most of the sitting.",
+        "After returning, the committee agreed to move clause-by-clause consideration of Bill M226 to its next scheduled meeting.",
+        "The Deputy Chair thanked MLA Rotchford for preparing potential amendments and said he would review them with his caucus.",
+        "Bill M232, Long Term Care Access and Transparency Act, will continue at a future meeting. The committee then adjourned."
       ],
       "resumeFr": [
-        "Le comité a examiné le rapport de la vérificatrice générale sur le soutien provincial au Village de Lytton après l'incendie de juin 2021, qui a détruit environ 90 % des maisons et des bâtiments.",
-        "La vérificatrice générale a relevé trois difficultés : les besoins complexes et la faible capacité du village, le partenariat avec les instances Nlaka'pamux et la surveillance de plus de 60 millions de dollars en fonds provinciaux.",
-        "Le ministère de la Gestion des urgences et de la Préparation aux changements climatiques accepte les cinq considérations. Il cite la nouvelle Emergency and Disaster Management Act (loi sur la gestion des urgences), un cadre de financement, des équipes de rétablissement et l'évaluation des capacités.",
-        "Les membres ont posé des questions sur les échéances, l'archéologie, les débris contaminés, la coordination par un seul ministère et la communication avec les intervenants locaux. Les responsables vérifieront la question des débris et fourniront d'autres renseignements au besoin.",
-        "Les responsables ont dit que les fonds restants pour Lytton sont en grande partie dépensés. Des règlements sur la gestion des urgences locales sont prévus en janvier 2027 et un examen de la loi est prévu en 2028. Le comité a ensuite levé la séance."
+        "Le comité devait commencer l'étude article par article du projet de loi M226, Motor Vehicle Amendment Act, 2025 (loi sur les véhicules automobiles).",
+        "Il a siégé à huis clos de 9 h 09 à 9 h 40 pour discuter de points préalables. Cela a couvert presque toute la séance.",
+        "Au retour, le comité a convenu de reporter l'étude article par article du projet de loi M226 à sa prochaine réunion prévue.",
+        "Le vice-président a remercié la députée Rotchford d'avoir préparé des amendements possibles et dit qu'il les examinerait avec son caucus.",
+        "L'étude du projet de loi M232, Long Term Care Access and Transparency Act (soins de longue durée), se poursuivra à une réunion ultérieure. Le comité a ensuite levé la séance."
+      ],
+      "huisClos": true
+    },
+    {
+      "id": 3660,
+      "comite": "Select Standing Committee on Private Bills and Private Members' Bills",
+      "comiteCourt": "Private Bills and Private Members' Bills",
+      "debut": "2026-05-20T11:00:00",
+      "fin": "2026-05-20T12:00:00",
+      "lieu": "Douglas Fir Committee Room (Room 226), Parliament Buildings",
+      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-pbpmb",
+      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/pbpmb/20260520am-PrivateBills-Victoria-n24.html",
+      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/pbpmb/20260520am-PrivateBills-Victoria-n24.html",
+      "resumeEn": [
+        "The committee heard the Canadian Bar Association, B.C. Branch on Bill M226, the Motor Vehicle Amendment Act (No. 2), 2025, which would let police issue 30-day roadside driving prohibitions for reckless driving.",
+        "The association supports road safety but said the bill has no appeal or review, makes the officer's written report optional, and sets a low evidence standard based on \"reasonable grounds.\"",
+        "It recommended amendments: a right of appeal, documented sworn evidence and clear evidence safeguards. It suggested a quick written review by the Superintendent of Motor Vehicles while the prohibition stays in effect.",
+        "Members asked about a narrower definition of reckless driving, how other provinces handle this, and whether existing tools were used. The association said the Superintendent's existing powers are underused by police.",
+        "The committee then met in camera for about four minutes, returned to public session and adjourned. No decisions were reported."
+      ],
+      "resumeFr": [
+        "Le comité a entendu la Canadian Bar Association, section de la C.-B., sur le projet de loi M226, le Motor Vehicle Amendment Act (No. 2), 2025, qui permettrait à la police d'imposer des interdictions de conduire de 30 jours pour conduite imprudente.",
+        "L'association appuie la sécurité routière, mais note l'absence d'appel ou de révision, un rapport d'agent facultatif et une norme de preuve peu exigeante fondée sur des « motifs raisonnables ».",
+        "Elle recommande des modifications : un droit d'appel, une preuve documentée sous serment et des garanties claires. Elle propose une révision écrite rapide par le surintendant des véhicules automobiles pendant l'interdiction.",
+        "Les membres ont posé des questions sur une définition plus précise de la conduite imprudente, sur les autres provinces et sur les outils existants. L'association juge que la police sous-utilise les pouvoirs actuels du surintendant.",
+        "Le comité a ensuite siégé à huis clos environ quatre minutes, puis est revenu en séance publique et a levé la séance. Aucune décision n'a été rapportée."
       ],
       "huisClos": false
-    },
-    {
-      "id": 3691,
-      "comite": "Special Committee on Democratic and Electoral Reform",
-      "comiteCourt": "Democratic and Electoral Reform",
-      "debut": "2026-05-06T10:15:00",
-      "fin": "2026-05-06T11:00:00",
-      "lieu": "Birch Committee Room (Room 339), Parliament Buildings",
-      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-2ndsession-dem",
-      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/dem/20260506am-DemElecReform-Victoria-n32.html",
-      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/dem/20260506am-DemElecReform-Victoria-n32.html",
-      "resumeEn": [
-        "The committee met to continue work on its report on how the 2024 provincial general election was run, with recommendations to improve future elections.",
-        "Most of the sitting, from 10:17 to 10:34 a.m., was held in camera (closed to the public). The public part lasted about a minute.",
-        "The committee adopted its report, Review of the 2024 Provincial General Election, as amended that day.",
-        "The Chair and Deputy Chair were authorized to work with staff on final editorial changes to the supporting text.",
-        "The report is to be deposited with the Clerk by May 14, 2026. The Chair will then present it to the Legislative Assembly at the earliest opportunity."
-      ],
-      "resumeFr": [
-        "Le comité s'est réuni pour poursuivre son rapport sur le déroulement de l'élection générale provinciale de 2024 et des recommandations pour améliorer les prochaines élections.",
-        "Presque toute la séance, de 10 h 17 à 10 h 34, s'est tenue à huis clos. La partie publique a duré environ une minute.",
-        "Le comité a adopté son rapport, Review of the 2024 Provincial General Election, tel que modifié ce jour-là.",
-        "La présidente et le vice-président peuvent travailler avec le personnel du comité pour terminer les changements de forme du texte d'appui.",
-        "Le rapport doit être déposé auprès du greffier d'ici le 14 mai 2026. La présidente le présentera ensuite à l'Assemblée législative dès que possible."
-      ],
-      "huisClos": true
-    },
-    {
-      "id": 3690,
-      "comite": "Special Committee on Democratic and Electoral Reform",
-      "comiteCourt": "Democratic and Electoral Reform",
-      "debut": "2026-05-01T08:30:00",
-      "fin": "2026-05-01T12:30:00",
-      "lieu": "Virtual (Zoom)",
-      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-2ndsession-dem",
-      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/dem/20260501am-DemElecReform-VirtualMeeting-n31.html",
-      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/dem/20260501am-DemElecReform-VirtualMeeting-n31.html",
-      "resumeEn": [
-        "The committee met to continue deliberating on how the 43rd provincial general election was run and on recommendations to improve future elections.",
-        "The Chair said the committee received the follow-up information it asked Elections B.C. for. That document is posted publicly on the committee's website.",
-        "Nearly all of the sitting, from 8:31 a.m. to 9:10 a.m., was held in camera (closed to the public).",
-        "Back in public session, the Deputy Chair moved to adjourn. The motion was approved and the meeting ended at 9:10 a.m."
-      ],
-      "resumeFr": [
-        "Le comité s'est réuni pour poursuivre ses délibérations sur le déroulement de la 43e élection générale provinciale et sur des recommandations pour améliorer les prochaines élections.",
-        "La présidente a indiqué que le comité a reçu les renseignements complémentaires demandés à Elections B.C., l'organisme électoral de la province. Le document est affiché publiquement sur le site du comité.",
-        "La quasi-totalité de la séance, de 8 h 31 à 9 h 10, s'est tenue à huis clos.",
-        "De retour en séance publique, le vice-président a proposé l'ajournement. La motion a été adoptée et la séance a pris fin à 9 h 10."
-      ],
-      "huisClos": true
     }
   ]
 }
