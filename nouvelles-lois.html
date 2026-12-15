@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google tag (gtag.js) — propriété « Dossierbc.ca » du compte Analytics « dossier », créée le
+     9 nov. 2026. Elle est À PART de celle du Nouveau-Brunswick (G-6CZX26581K) : chaque site de la
+     famille a la sienne, sinon les deux trafics se mélangent et aucun chiffre ne veut rien dire.
+     Fuseau Vancouver, devise canadienne. Le bloc de consentement ci-dessus s'exécute AVANT :
+     tant que personne n'a accepté, analytics_storage vaut « denied » et aucun témoin n'est posé. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JVMNKLDBCQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JVMNKLDBCQ', { content_group: 'Assembly' });
+</script>
+<script src="/commun/consentement.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=fr » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   Le site est ANGLOPHONE : l'anglais est écrit dans le HTML et s'affiche tout de suite. C'est
+   le français qui attend sa traduction, et la page reste cachée le temps que dq.js la fasse :
+   1,5 s au plus, même s'il échoue. lang="fr" n'est posé qu'au moment de traduire (dq.js).
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'fr') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-fr');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>New laws in British Columbia, month by month — DossierBC</title>
+<meta name="description" content="Every British Columbia law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come.">
+<link rel="canonical" href="https://dossierbc.ca/nouvelles-lois">
+<!-- Le flux RSS est PUBLIC sur DossierBC (9 nov. 2026) : pas d'abonnement ici, donc pas d'adresse
+     personnelle à protéger. /feed.xml est un fichier statique refait par scrapers/build-news-data.js. -->
+<link rel="alternate" type="application/rss+xml" title="DossierBC — What's new" href="https://dossierbc.ca/feed.xml">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierBC">
+<!-- Le HTML servi est ANGLAIS (html lang="en") : la carte de partage doit le dire. Le français vit
+     dans translations.fr (commun/dq.js) et n'a pas d'adresse à lui, donc pas de og:locale:alternate :
+     il n'y a aucune page française distincte à annoncer. -->
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="New laws in British Columbia, month by month — DossierBC">
+<meta property="og:description" content="Every British Columbia law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come.">
+<meta property="og:url" content="https://dossierbc.ca/nouvelles-lois">
+<meta property="og:image" content="https://dossierbc.ca/dossierbc-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierBC — veille citoyenne de l'Assemblée législative de la Colombie-Britannique">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="New laws in British Columbia, month by month — DossierBC">
+<meta name="twitter:description" content="Every British Columbia law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come.">
+<meta name="twitter:image" content="https://dossierbc.ca/dossierbc-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/bc.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/bc-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/bc-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/commun/bc-180.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://dossierbc.ca/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "New laws",
+      "item": "https://dossierbc.ca/nouvelles-lois"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/commun/dq.css">
+<!-- Le design de la Colombie-Britannique, posé par-dessus dq.css. Il apporte ses polices (Barlow
+     et Barlow Condensed, servies par le site depuis commun/polices/) : plus rien n'est chargé
+     chez Google Fonts, et le cahier de design est suivi à la lettre. -->
+<link rel="stylesheet" href="/commun/bc.css">
+</head>
+<body data-page="nouvelles-lois" data-donnees="stats,legislatureEtat">
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierBC — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierBC — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title"><span class="bc-marque" aria-hidden="true"></span>Dossier<span class="brand-blue">BC</span><span class="brand-ca">.ca</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0"
+       title="Aller au site fédéral — DossierCanada"
+       aria-label="Aller au site fédéral — DossierCanada"
+       onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>
+    </a>
+    <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
+         7 novembre. Deux raisons de la ramener ici : ce menu ne mène pas à une section du site
+         mais à d'AUTRES sites, et dans la barre il vivait à l'intérieur d'un conteneur qui défile
+         (nav.tabs, overflow-x:auto), qui découpait son panneau et faisait apparaître une barre de
+         défilement en travers des onglets. Hors de la barre, le conflit n'existe pas. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Cities</span>
+      </summary>
+      <ul>
+        <li><a href="/vancouver/">Vancouver <small>DossierVancouver · paused</small></a></li>
+        <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
+      </ul>
+    </details>
+
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Close</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a href="/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Overview</span></a>
+    <a href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministers</span></a>
+    <a href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Bills</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- Archives : remis dans la barre le 9 novembre 2026 (Martin). La 43e législature est
+         terminée ; ses ministres et ses député·e·s basculeront ici dès que la 44e aura publié les
+         siens. Pas de page Promesses tant que la Colombie-Britannique n'en a pas. -->
+    <a class="active" aria-current="page" href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Law +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">My file</span></a>
+    <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
+         pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
+  </nav>
+  <div class="header-ctrls">
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">English</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-nouvelles-lois">
+    <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><span aria-current="page" data-i18n="fil.nouvelleslois">New laws</span></nav>
+    <div class="view-hero">
+      <h1 class="hero-h1 hero-h1-md">
+        <span class="hero-sujet" data-i18n="sujet.nouvelleslois">British Columbia's new laws</span>
+        <span data-i18n="nlhero.l1">What changed,</span>
+        <span class="hero-outline" data-i18n="nlhero.l2">month by month.</span>
+      </h1>
+      <p class="view-hero-sub" data-i18n="nlhero.sub"><b>Every British Columbia law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.</p>
+    </div>
+    <p class="nl-compte"><span class="nl-vert"><b>10</b> <span class="fr-txt" lang="fr">en vigueur</span><span class="en-txt">in force</span></span><span class="nl-jaune"><b>6</b> <span class="fr-txt" lang="fr">en vigueur en partie</span><span class="en-txt">partly in force</span></span><span class="nl-reglement"><b>4</b> <span class="fr-txt" lang="fr">date fixée par règlement</span><span class="en-txt">date set by regulation</span></span></p>
+    <nav class="nl-mois" aria-label="Months"><a href="#may-2026"><span class="fr-txt" lang="fr">Mai 2026</span><span class="en-txt">May 2026</span> <small>7</small></a><a href="#april-2026"><span class="fr-txt" lang="fr">Avril 2026</span><span class="en-txt">April 2026</span> <small>9</small></a><a href="#march-2026"><span class="fr-txt" lang="fr">Mars 2026</span><span class="en-txt">March 2026</span> <small>4</small></a></nav>
+    <h2 class="nl-titre" id="may-2026"><span class="fr-txt" lang="fr">Mai 2026</span><span class="en-txt">May 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-reglement" id="loi-217">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par règlement</span><span class="en-txt">Date set by regulation</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Camions lourds : une caméra de tableau de bord deviendra obligatoire</span><span class="en-txt">Heavy trucks: dashboard cameras will become mandatory</span></h3>
+        <p><span class="fr-txt" lang="fr">Le propriétaire d’un véhicule commercial dont le poids nominal brut dépasse 11 793 kg devra y installer et entretenir une caméra de tableau de bord. Si le véhicule est loué, cette obligation revient au locataire. La caméra devra conserver au moins 72 heures d’enregistrement, filmer en 1080p ou mieux et avoir une vision de nuit. Le conducteur devra s’assurer qu’elle enregistre en tout temps quand le véhicule roule, sous réserve des règlements.</span><span class="en-txt">The owner of a commercial vehicle with a gross vehicle weight rating over 11,793 kg will have to install and maintain a dashboard camera. If the vehicle is leased, the lessee carries that duty instead. The camera will have to keep at least 72 hours of recording, record in at least 1080p and have night vision. The operator will have to make sure it records at all times while the vehicle is operated, subject to the regulations.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Toute la loi, à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: The entire Act, on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/217-43-2"><span class="fr-txt" lang="fr">Projet de loi 217 →</span><span class="en-txt">Bill 217 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/m217-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 28 mai 2026 · SBC 2026, c. 17</span><span class="en-txt">Royal Assent on May 28, 2026 · SBC 2026, c. 17</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-22">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Budget 2026-2027 : les crédits de l’année sont votés</span><span class="en-txt">2026-2027 budget: the year’s spending is voted</span></h3>
+        <p><span class="fr-txt" lang="fr">Il s’agit des crédits votés pour l’exercice qui se termine le 31 mars 2027. La loi autorise 84 357 487 000 $ de dépenses, y compris la somme déjà accordée par la Supply Act (No. 1), 2026. Elle autorise aussi 1 451 413 000 $ pour des dépenses en capital, des prêts et des placements. Les plus gros crédits vont au ministère de la Santé (35 968 875 000 $) et au ministère de l’Éducation et de la Garde d’enfants (10 029 589 000 $).</span><span class="en-txt">These are the voted appropriations for the fiscal year ending March 31, 2027. The Act authorizes $84,357,487,000 in expenses, including the amount already granted by the Supply Act (No. 1), 2026. It also authorizes $1,451,413,000 for capital expenditures, loans and investments. The largest votes go to the Ministry of Health ($35,968,875,000) and the Ministry of Education and Child Care ($10,029,589,000).</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 28 mai 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since May 28, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/22-43-2"><span class="fr-txt" lang="fr">Projet de loi 22 →</span><span class="en-txt">Bill 22 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov22-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 28 mai 2026 · SBC 2026, c. 20</span><span class="en-txt">Royal Assent on May 28, 2026 · SBC 2026, c. 20</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-20">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Traité K’ómoks : la Nation deviendra propriétaire de ses terres</span><span class="en-txt">K’ómoks Treaty: the Nation will own its lands</span></h3>
+        <p><span class="fr-txt" lang="fr">Le traité entre la Nation K’ómoks, le Canada et la Colombie-Britannique aura force de loi et l’emportera sur les lois provinciales en cas d’incompatibilité. À la date d’effet du traité, la Nation K’ómoks sera propriétaire en fief simple des terres K’ómoks, sauf certaines terres privées appartenant à d’autres. Ces terres sortiront alors de la réserve de terres agricoles. Les chapitres du traité sur l’admissibilité, l’inscription et la ratification sont réputés en vigueur depuis le 22 juillet 2024.</span><span class="en-txt">The treaty among K’ómoks, Canada and British Columbia will have the force of law and will prevail over provincial laws where they conflict. On the treaty’s effective date, K’ómoks will own K’ómoks Lands in fee simple, except some private lands owned by others. Those lands will then be removed from the Agricultural Land Reserve. The treaty chapters on eligibility, enrolment and ratification are deemed in force since July 22, 2024.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 22 juillet 2024</b> : Chapitres 23 (admissibilité et inscription) et 24 (ratification) du traité, avec effet rétroactif (art. 24 de la loi)</span><span class="en-txt"><b>Since July 22, 2024</b>: Chapters 23 (Eligibility and Enrolment) and 24 (Ratification) of the Treaty, retroactively (section 24 of the Act)</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 28 mai 2026</b> : Articles 1, 4, 12 (3), 22 à 24 et 27 à 36, dès la sanction</span><span class="en-txt"><b>Since May 28, 2026</b>: Sections 1, 4, 12 (3), 22 to 24 and 27 to 36, on royal assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Articles 2, 3, 5 à 11, 12 (1), (2) et (4), 13 à 21, 25, 26 et 37 (dont l’approbation du traité et la propriété des terres), à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: Sections 2, 3, 5 to 11, 12 (1), (2) and (4), 13 to 21, 25, 26 and 37 (including approval of the treaty and ownership of lands), on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/20-43-2"><span class="fr-txt" lang="fr">Projet de loi 20 →</span><span class="en-txt">Bill 20 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov20-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 28 mai 2026 · SBC 2026, c. 18</span><span class="en-txt">Royal Assent on May 28, 2026 · SBC 2026, c. 18</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-9">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Accès à l’information : une demande peut être écartée si le demandeur est abusif</span><span class="en-txt">Freedom of information: requests from abusive applicants can be disregarded</span></h3>
+        <p><span class="fr-txt" lang="fr">Le commissaire à l’information et à la protection de la vie privée peut désormais autoriser un organisme public à écarter une demande si le comportement du demandeur est abusif ou malveillant, en plus des motifs reformulés de demande excessivement large ou répétitive. Un organisme public peut refuser de révéler la teneur d’une communication d’un juge, d’un juge associé ou d’un juge de paix sur une politique, un programme ou une loi, existants ou projetés. Le ministre peut désigner un organisme public comme « fournisseur de services connectés » pour offrir une plateforme en ligne commune et échanger des renseignements personnels entre organismes. Plus tard, une demande devra être assez précise pour qu’un employé expérimenté trouve le document avec un effort raisonnable et dans un délai raisonnable.</span><span class="en-txt">The Information and Privacy Commissioner can now authorize a public body to disregard a request if the applicant’s behaviour is abusive or malicious, in addition to the reworded grounds of excessively broad or repetitious requests. A public body may refuse to reveal the substance of a communication from a judge, associate judge or justice of the peace about a proposed or existing policy, program or enactment. The minister may designate a public body as a “connected services provider” to run a shared online platform and share personal information between public bodies. Later, a request will have to give enough detail for an experienced employee to find the record with a reasonable effort and in a reasonable amount of time.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 28 mai 2026</b> : Toute la loi sauf les articles 2, 3, 5 et 25, dès la sanction</span><span class="en-txt"><b>Since May 28, 2026</b>: The entire Act except sections 2, 3, 5 and 25, on royal assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Articles 2, 3, 5 et 25 (précision exigée dans une demande et prolongation des délais), à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: Sections 2, 3, 5 and 25 (detail required in a request and time extensions), on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/9-43-2"><span class="fr-txt" lang="fr">Projet de loi 9 →</span><span class="en-txt">Bill 9 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov09-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/1st_read/gov09-1.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Les notes explicatives du projet ↗</span><span class="en-txt">The bill’s explanatory notes ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 28 mai 2026 · SBC 2026, c. 19</span><span class="en-txt">Royal Assent on May 28, 2026 · SBC 2026, c. 19</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-231">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Novembre devient le Mois des vétérans et des premiers répondants</span><span class="en-txt">November becomes Veterans and First Responders Month</span></h3>
+        <p><span class="fr-txt" lang="fr">Le mois de novembre est désormais le « Mois des vétérans et des premiers répondants » partout en Colombie-Britannique. Le préambule vise les vétérans des Forces armées canadiennes ainsi que les policiers, pompiers, paramédics, équipes de recherche et sauvetage, répartiteurs d’urgence et autres travailleurs des services d’urgence. La loi ne crée ni congé ni obligation.</span><span class="en-txt">The month of November is now “Veterans and First Responders Month” throughout British Columbia. The preamble names veterans of the Canadian Armed Forces as well as police officers, firefighters, paramedics, search and rescue personnel, emergency dispatchers and other emergency service workers. The Act creates no holiday or obligation.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 21 mai 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since May 21, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/231-43-2"><span class="fr-txt" lang="fr">Projet de loi 231 →</span><span class="en-txt">Bill 231 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/m231-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 21 mai 2026 · SBC 2026, c. 16</span><span class="en-txt">Royal Assent on May 21, 2026 · SBC 2026, c. 16</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-16">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Véhicules zéro émission : l’interdiction de vente est abrogée et la cible passe à 75 %</span><span class="en-txt">Zero-emission vehicles: the sales ban is repealed and the target drops to 75%</span></h3>
+        <p><span class="fr-txt" lang="fr">L’interdiction de vendre à un consommateur, à compter du 1er janvier 2035, un véhicule léger neuf qui n’est pas zéro émission est abrogée. La cible de 2035 pour les ventes de véhicules légers neufs zéro émission passe de 100 % à 75 % et les cibles intermédiaires de 2026 et de 2030 sont abrogées. Un ministre ou le secrétaire du Cabinet peut certifier par écrit qu’une information est un secret du Conseil exécutif et nul ne peut alors être contraint de la divulguer dans une demande de contrôle judiciaire. Plus tard, les agents d’application des règlements des University Endowment Lands pourront remettre des contraventions et agir comme poursuivants.</span><span class="en-txt">The ban on consumer sales, starting January 1, 2035, of new light-duty vehicles that are not zero-emission is repealed. The 2035 target for sales of new zero-emission light-duty vehicles drops from 100% to 75% and the 2026 and 2030 interim targets are repealed. A minister or the cabinet secretary may certify in writing that information is a confidence of the Executive Council and no one can then be compelled to disclose it in an application for judicial review. Later, bylaw enforcement officers in the University Endowment Lands will be able to issue tickets and act as prosecutors.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 8 avril 2024</b> : Articles 13 et 15 (terme « dispute resolution proceeding » dans les lois sur la location), avec effet rétroactif</span><span class="en-txt"><b>Since April 8, 2024</b>: Sections 13 and 15 (term “dispute resolution proceeding” in the tenancy Acts), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 21 mai 2026</b> : Le reste de la loi, dès la sanction (dont la cible de 75 % et les secrets du Cabinet)</span><span class="en-txt"><b>Since May 21, 2026</b>: The rest of the Act, on royal assent (including the 75% target and cabinet confidences)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Articles 17 à 24 (University Endowment Lands) et 28 à 32 (Correction Act), à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: Sections 17 to 24 (University Endowment Lands) and 28 to 32 (Correction Act), on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/16-43-2"><span class="fr-txt" lang="fr">Projet de loi 16 →</span><span class="en-txt">Bill 16 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov16-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/41st4th/3rd_read/gov28-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">La loi de 2019 sur les véhicules zéro émission ↗</span><span class="en-txt">The 2019 Zero-Emission Vehicles Act ↗</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/42nd4th/3rd_read/gov39-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Sa modification de 2023 ↗</span><span class="en-txt">Its 2023 amendment ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 21 mai 2026 · SBC 2026, c. 15</span><span class="en-txt">Royal Assent on May 21, 2026 · SBC 2026, c. 15</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-14">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Forêts : BC Timber Sales peut confier la coupe à des entrepreneurs</span><span class="en-txt">Forests: BC Timber Sales can hire contractors to log Crown timber</span></h3>
+        <p><span class="fr-txt" lang="fr">Un gestionnaire des ventes de bois peut délivrer une autorisation de coupe sous contrat à une personne engagée par BC Timber Sales pour récolter du bois de la Couronne. Cette autorisation ne donne aucun droit sur le bois récolté. Les permis et autorisations peuvent imposer des exigences plus strictes que la loi, notamment des normes d’organismes de normalisation, que le titulaire doit respecter. Au plus tard le 31 décembre de chaque année, le gestionnaire doit publier sur un site du ministère les secteurs visés l’année suivante.</span><span class="en-txt">A timber sales manager may issue a contract logging authorization to a person contracted by BC Timber Sales to harvest Crown timber. The authorization grants no rights to the timber harvested. Licences and authorizations may set requirements stricter than the law, including standards from standard-making bodies, which holders must comply with. By December 31 each year, the manager must publish on a ministry website the areas planned for the next year.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 21 mai 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since May 21, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/14-43-2"><span class="fr-txt" lang="fr">Projet de loi 14 →</span><span class="en-txt">Bill 14 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov14-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 21 mai 2026 · SBC 2026, c. 14</span><span class="en-txt">Royal Assent on May 21, 2026 · SBC 2026, c. 14</span></p>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="april-2026"><span class="fr-txt" lang="fr">Avril 2026</span><span class="en-txt">April 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="loi-214">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Pompiers : la province doit préparer un plan de dépistage de santé</span><span class="en-txt">Firefighters: the province must prepare a health screening plan</span></h3>
+        <p><span class="fr-txt" lang="fr">Le ministre de la Santé doit, dans les 12 mois suivant l’entrée en vigueur de la loi, élaborer un plan de dépistage complet de la santé des pompiers, puis le déposer à l’Assemblée législative dès que possible. Le plan doit prévoir le dépistage précoce du cancer, des examens physiques réguliers avec une évaluation de la santé mentale et des analyses de laboratoire. Sont visés les pompiers rémunérés à temps plein ou sur appel, les pompiers volontaires qui cumulent au moins 10 ans de service et les pompiers forestiers qui cumulent au moins 5 ans de service. Dans le même délai, le ministre doit revoir la liste des maladies présumées professionnelles chez les pompiers et préparer un rapport, à déposer dès que possible.</span><span class="en-txt">Within 12 months after the Act comes into force, the Minister of Health must develop a plan for the comprehensive health screening of firefighters, then table it in the Legislative Assembly as soon as practicable. The plan must provide for early detection cancer screening, regular physical examinations including a mental health assessment and laboratory tests. It covers paid full-time and paid on-call firefighters, volunteer firefighters with at least 10 years of cumulative service and forest firefighters with at least 5 years of cumulative service. Within the same period, the minister must review the list of presumed occupational diseases for firefighters and prepare a report, to be tabled as soon as practicable.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since April 16, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/214-43-2"><span class="fr-txt" lang="fr">Projet de loi 214 →</span><span class="en-txt">Bill 214 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/m214-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 11</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 11</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-15">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Évaluation environnementale : les tribus des États-Unis n’y participent plus</span><span class="en-txt">Environmental assessment: United States tribes no longer take part</span></h3>
+        <p><span class="fr-txt" lang="fr">Une tribu reconnue par le gouvernement fédéral des États-Unis ne peut plus se déclarer nation autochtone participante à une évaluation environnementale en Colombie-Britannique. Les avis déjà donnés par ces tribus n’ont plus d’effet et leurs démarches de facilitation en cours prennent fin. Une nation autochtone peut demander un protocole écrit de résolution des questions, avec une table technique et une table de leadership. Un nouveau processus de règlement des différends prévoit un facilitateur dont le rapport est publié en ligne.</span><span class="en-txt">A tribe recognized by the United States federal government can no longer give notice to become a participating Indigenous nation in a British Columbia environmental assessment. Notices already given by these tribes have no effect and their ongoing facilitation processes are terminated. An Indigenous nation may ask for a written issue resolution protocol with a technical table and a leadership table. A new dispute resolution process relies on a facilitator whose report is published online.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since April 16, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/15-43-2"><span class="fr-txt" lang="fr">Projet de loi 15 →</span><span class="en-txt">Bill 15 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov15-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 13</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 13</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-13">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Lieux de culte : une zone d’accès protégée de 20 mètres</span><span class="en-txt">Places of worship: a 20-metre protected access zone</span></h3>
+        <p><span class="fr-txt" lang="fr">Dans la zone d’accès d’un lieu de culte, il est interdit de bloquer l’entrée ou la sortie, de perturber les activités, de tenter de dissuader une personne d’y participer ou d’intimider quelqu’un. La zone couvre le terrain du lieu de culte et 20 mètres autour, à condition que des affiches soient posées. Un policier peut arrêter sans mandat une personne qui, selon des motifs raisonnables, enfreint ces interdictions et la Cour suprême peut accorder une injonction. La loi sera abrogée 4 ans après son entrée en vigueur, ou plus tôt par règlement.</span><span class="en-txt">In the access zone of a place of public worship, no one may impede access or exit, disrupt activities, try to persuade a person not to take part or intimidate anyone. The zone covers the parcel of the place of worship and 20 metres around it, as long as signs are posted. A police officer may arrest without a warrant a person believed on reasonable grounds to be breaking these rules and the Supreme Court may grant an injunction. The Act will be repealed 4 years after it comes into force, or earlier by regulation.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since April 16, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/13-43-2"><span class="fr-txt" lang="fr">Projet de loi 13 →</span><span class="en-txt">Bill 13 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov13-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 9</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 9</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-12">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Écoles : les zones d’accès protégées prolongées jusqu’en 2028</span><span class="en-txt">Schools: protected access zones extended to 2028</span></h3>
+        <p><span class="fr-txt" lang="fr">La Safe Access to Schools Act, qui protège l’accès aux écoles, devait être abrogée le 1er juillet 2026. Cette date est reportée au 1er juillet 2028. Le gouvernement peut toujours fixer une date plus hâtive par règlement.</span><span class="en-txt">The Safe Access to Schools Act, which protects access to schools, was set to be repealed on July 1, 2026. That date is pushed back to July 1, 2028. The government can still set an earlier date by regulation.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since April 16, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/12-43-2"><span class="fr-txt" lang="fr">Projet de loi 12 →</span><span class="en-txt">Bill 12 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov12-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/42nd5th/3rd_read/gov22-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">La loi de 2024 qu’elle modifie ↗</span><span class="en-txt">The 2024 Act it amends ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 8</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 8</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-11">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Locataires : motifs de fin de bail élargis et règles à part pour le logement avec soutien</span><span class="en-txt">Tenants: broader grounds to end a tenancy and separate rules for supportive housing</span></h3>
+        <p><span class="fr-txt" lang="fr">Les motifs de fin de bail sont élargis : un propriétaire peut mettre fin à un bail pour motif si le locataire, ou une personne admise sur la propriété par lui ou par un occupant de son logement, dérange gravement une « personne autorisée » ou compromet sérieusement sa santé ou sa sécurité. Une personne autorisée est le propriétaire, un autre locataire ou occupant ou toute personne légalement présente sur la propriété. Plus tard, le logement avec soutien (supportive housing) aura ses propres règles sur l’entrée du propriétaire, l’accès à l’immeuble et les biens des locataires. Le propriétaire d’un tel logement pourra demander la fin du bail si le locataire ou son invité a eu une arme en sa possession sur la propriété.</span><span class="en-txt">The grounds for ending a tenancy are broadened: a landlord may end a tenancy for cause if the tenant or a person permitted on the property by the tenant or by an occupant of the rental unit significantly interferes with an “authorized person” or seriously jeopardizes their health or safety. An authorized person is the landlord, another tenant or occupant or anyone lawfully on the property. Later, supportive housing will have its own rules on landlord entry, access to the building and tenants’ belongings. A supportive housing landlord will be able to apply to end a tenancy if the tenant or their guest has had a weapon on the property.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Articles 2, 5, 6, 12, 14 à 16 et 19, dès la sanction (dont les motifs de fin de bail élargis)</span><span class="en-txt"><b>Since April 16, 2026</b>: Sections 2, 5, 6, 12, 14 to 16 and 19, on royal assent (including the broader grounds to end a tenancy)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Articles 1, 3, 4, 7 à 11, 13, 17 et 18 (logement avec soutien, fin de bail pour arme, indemnité minimale), à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: Sections 1, 3, 4, 7 to 11, 13, 17 and 18 (supportive housing, ending a tenancy over weapons, minimum compensation), on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/11-43-2"><span class="fr-txt" lang="fr">Projet de loi 11 →</span><span class="en-txt">Bill 11 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov11-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 12</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 12</span></p>
+      </article>
+      <article class="nl-carte nl-reglement" id="loi-10">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par règlement</span><span class="en-txt">Date set by regulation</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Normes du travail : un dépôt exigé pour contester une décision de paiement</span><span class="en-txt">Employment standards: a deposit to appeal an order to pay</span></h3>
+        <p><span class="fr-txt" lang="fr">Pour faire appel d’une décision qui l’oblige à verser de l’argent à des employés, une personne devra remettre au directeur un dépôt égal au montant dû ou à un montant moindre jugé suffisant par le tribunal. La même règle vaudra pour les appels sous la Temporary Foreign Worker Protection Act. Le directeur des normes d’emploi pourra obliger les parties à participer à un processus de résolution de la plainte pendant l’enquête. Il pourra aussi refuser une enquête, par exemple si la plainte est frivole, ou l’arrêter ou la reporter, par exemple si la preuve est insuffisante.</span><span class="en-txt">To appeal a determination requiring them to pay money to employees, a person will have to give the director a deposit equal to the amount owed or a smaller amount the tribunal considers adequate. The same rule will apply to appeals under the Temporary Foreign Worker Protection Act. The Director of Employment Standards will be able to require the parties to take part in a complaint resolution process during an investigation. The director will also be able to refuse an investigation, for example if the complaint is frivolous, or stop or postpone one, for example if there is not enough evidence.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Toute la loi, à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: The entire Act, on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/10-43-2"><span class="fr-txt" lang="fr">Projet de loi 10 →</span><span class="en-txt">Bill 10 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov10-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 10</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 10</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-8">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Confiscation civile : confiscation par défaut quand personne ne répond</span><span class="en-txt">Civil forfeiture: default forfeiture when no one responds</span></h3>
+        <p><span class="fr-txt" lang="fr">Quand personne ne répond à une poursuite en confiscation, la Cour peut ordonner la confiscation par défaut, sans préavis. Une personne qui répond doit détailler son intérêt dans le bien, dont comment et quand elle l’a acquis et si elle le détient pour quelqu’un d’autre. Dans une demande pour disposer d’un véhicule visé par une ordonnance de conservation provisoire, on présume qu’il perd de la valeur avec le temps, sauf preuve contraire. Les délais de 30 jours prévus aux articles 36 et 73 (4) de la loi passent à 60 jours.</span><span class="en-txt">When no one responds to forfeiture proceedings, the court may order forfeiture by default without notice. A person who files a response must give full particulars of their interest in the property, including how and when they acquired it and whether they hold it for someone else. In an application to dispose of a motor vehicle under an interim preservation order, the vehicle is presumed to lose value over time unless the contrary is proved. The 30-day periods in sections 36 and 73 (4) of the Act become 60 days.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 11 mai 2023</b> : Article 8 (échange de renseignements avec d’autres administrations), avec effet rétroactif</span><span class="en-txt"><b>Since May 11, 2023</b>: Section 8 (information sharing with other jurisdictions), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Le reste de la loi, dès la sanction</span><span class="en-txt"><b>Since April 16, 2026</b>: The rest of the Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/8-43-2"><span class="fr-txt" lang="fr">Projet de loi 8 →</span><span class="en-txt">Bill 8 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov08-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 7</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 7</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-6">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Permis de conduire : demandes en ligne et courriel à mettre à jour en 10 jours</span><span class="en-txt">Driver’s licences: online applications and email updates within 10 days</span></h3>
+        <p><span class="fr-txt" lang="fr">Une demande de permis de conduire ou de duplicata pourra se faire en ligne si la personne remplit les critères fixés par règlement. Sinon, elle se fera en personne. Le titulaire d’un permis devra aviser ICBC de tout changement d’adresse courriel dans les 10 jours. ICBC pourra demander en tout temps une preuve qu’une personne est admissible au permis qu’elle demande ou détient.</span><span class="en-txt">An application for a driver’s licence or a duplicate will be possible online if the person meets criteria set by regulation. Otherwise, it will be made in person. A licence holder will have to notify ICBC of any change of email address within 10 days. ICBC will be able to ask at any time for evidence that a person is eligible for the licence they are applying for or hold.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Articles 1, 4 et 8 à 10, dès la sanction</span><span class="en-txt"><b>Since April 16, 2026</b>: Sections 1, 4 and 8 to 10, on royal assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Articles 2, 3 et 5 à 7 (demandes en ligne, avis de changement de courriel, signatures et photos), à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: Sections 2, 3 and 5 to 7 (online applications, email change notices, signatures and photos), on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/6-43-2"><span class="fr-txt" lang="fr">Projet de loi 6 →</span><span class="en-txt">Bill 6 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov06-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 6</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 6</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Impôt : le premier taux passe à 5,6 % et la taxe de vente s’étend à de nouveaux services</span><span class="en-txt">Taxes: the lowest rate rises to 5.6% and sales tax reaches new services</span></h3>
+        <p><span class="fr-txt" lang="fr">Le taux d’impôt provincial le plus bas passe de 5,06 % à 5,6 % à compter de 2026 et le crédit de réduction d’impôt de la C.-B. est porté à 690 $. Depuis le 1er octobre 2026, la taxe de vente provinciale (PST) de 7 % s’applique aux services comptables, d’architecture, d’ingénierie, de sécurité et à certains services immobiliers non résidentiels, sur 30 % du prix seulement pour l’architecture et l’ingénierie. Le 1er janvier 2027, les taux de l’impôt scolaire additionnel passeront de 0,2 % à 0,3 % et de 0,4 % à 0,6 % et le taux de 3 % de la taxe sur la spéculation et l’inoccupation passera à 4 %. Les montants en dollars de l’impôt sur le revenu ne seront pas indexés de 2027 à 2030, sauf ceux du crédit pour locataires.</span><span class="en-txt">The lowest provincial income tax rate goes from 5.06% to 5.6% starting in 2026 and the BC tax reduction credit rises to $690. Since October 1, 2026, the 7% provincial sales tax (PST) applies to accounting, architectural, engineering and security services and to some non-residential real estate services, on only 30% of the price for architectural and engineering services. On January 1, 2027, the additional school tax rates will rise from 0.2% to 0.3% and from 0.4% to 0.6% and the 3% speculation and vacancy tax rate will rise to 4%. Dollar amounts in the income tax will not be indexed from 2027 to 2030, except those of the renter’s tax credit.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 4 août 2023</b> : Articles 42 et 47 (précisions sur les dépenses minières accréditives), avec effet rétroactif</span><span class="en-txt"><b>Since August 4, 2023</b>: Sections 42 and 47 (flow-through mining clarifications), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er janvier 2025</b> : Article 75 (exemption de taxe sur les transferts de biens pour les immeubles neufs dont des logements ont été loués), avec effet rétroactif</span><span class="en-txt"><b>Since January 1, 2025</b>: Section 75 (property transfer tax exemption for new buildings with rented units), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er janvier 2026</b> : Articles 37 à 40 (taux de 5,6 %, crédit de 690 $, montant de 6 000 $ pour les pompiers volontaires et bénévoles de recherche et sauvetage, indexation 2026), 68, 69 et 96 (intérêts sur le report de l’impôt foncier), avec effet rétroactif</span><span class="en-txt"><b>Since January 1, 2026</b>: Sections 37 to 40 (5.6% rate, $690 credit, $6,000 amount for volunteer firefighters and search and rescue volunteers, 2026 indexation), 68, 69 and 96 (interest on property tax deferment), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 18 février 2026</b> : Article 87 (Provincial Sales Tax Act, art. 158), avec effet rétroactif</span><span class="en-txt"><b>Since February 18, 2026</b>: Section 87 (Provincial Sales Tax Act, s. 158), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er mars 2026</b> : Articles 58 à 60 (frais de demande des crédits pour productions cinématographiques, dont 19 000 $ dans certains cas), avec effet rétroactif</span><span class="en-txt"><b>Since March 1, 2026</b>: Sections 58 to 60 (application fees for film production tax credits, including $19,000 in some cases), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 31 mars 2026</b> : Article 66, avec effet rétroactif</span><span class="en-txt"><b>Since March 31, 2026</b>: Section 66, retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er avril 2026</b> : Articles 45, 48 à 53, 64 et 65 (nouveau crédit d’impôt de 15 % pour l’investissement en fabrication et transformation), avec effet rétroactif</span><span class="en-txt"><b>Since April 1, 2026</b>: Sections 45, 48 to 53, 64 and 65 (new 15% manufacturing and processing investment tax credit), retroactively</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Le reste de la loi, dès la sanction (dont la pause de l’indexation de 2027 à 2030)</span><span class="en-txt"><b>Since April 16, 2026</b>: The rest of the Act, on royal assent (including the 2027 to 2030 indexation pause)</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 30 juin 2026</b> : Article 28 (Assessment Act)</span><span class="en-txt"><b>Since June 30, 2026</b>: Section 28 (Assessment Act)</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er octobre 2026</b> : Articles 82 à 86, 88, 89, 97 à 102, 105 et 106 (PST sur les nouveaux services)</span><span class="en-txt"><b>Since October 1, 2026</b>: Sections 82 to 86, 88, 89, 97 to 102, 105 and 106 (PST on the new services)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Articles 3 à 5, 7, 11, 12, 29 à 36, 90 et 92 (rapports financiers au 31 juillet, fin de la distinction entre le Nord et les régions rurales et le reste de la province dans la subvention aux propriétaires, impôt scolaire additionnel, taxe sur la spéculation et l’inoccupation à 4 %)</span><span class="en-txt"><b>On January 1, 2027</b>: Sections 3 to 5, 7, 11, 12, 29 to 36, 90 and 92 (July 31 financial reporting, end of the distinction between the northern and rural area and the rest of the province in the home owner grant, additional school tax, 4% speculation and vacancy tax)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Articles 8 à 10 et 13 à 27 (dissolution du bureau du commissaire au mérite), 43 et 44 (nouveau supplément pour enfants handicapés), 62, 63 et 95 (crédit de recherche scientifique et développement expérimental), à une date fixée par règlement du gouvernement. Pour les articles 62, 63 et 95, ce règlement peut viser le 1er janvier 2026 ou une date ultérieure.</span><span class="en-txt"><b>By regulation</b>: Sections 8 to 10 and 13 to 27 (dissolution of the Office of the Merit Commissioner), 43 and 44 (new disability supplement), 62, 63 and 95 (scientific research and experimental development credit), on a date set by regulation of the Lieutenant Governor in Council. For sections 62, 63 and 95, that regulation may take effect on or after January 1, 2026.</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/2-43-2"><span class="fr-txt" lang="fr">Projet de loi 2 →</span><span class="en-txt">Bill 2 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov02-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SBC 2026, c. 5</span><span class="en-txt">Royal Assent on April 16, 2026 · SBC 2026, c. 5</span></p>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="march-2026"><span class="fr-txt" lang="fr">Mars 2026</span><span class="en-txt">March 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-reglement" id="loi-7">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par règlement</span><span class="en-txt">Date set by regulation</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Étudiants étrangers : un établissement devra être désigné pour les recruter</span><span class="en-txt">International students: institutions will need a designation to recruit them</span></h3>
+        <p><span class="fr-txt" lang="fr">Sans certificat de désignation valide, un établissement ne pourra ni annoncer un programme auprès d’étrangers, ni offrir un programme, ni conclure un contrat, ni inscrire un étudiant qui a besoin d’un permis d’études. Pour obtenir ou renouveler ce certificat, il devra notamment offrir une expérience d’études sûre, des services de bien-être et une information claire aux étudiants. L’administrateur pourra annuler un certificat et interdire une nouvelle demande pendant au plus 3 ans. Les établissements qui détiennent déjà une désignation EQA seront réputés désignés jusqu’à son échéance.</span><span class="en-txt">Without a valid designation certificate, an institution will not be able to advertise a program to foreign nationals, offer a program, sign a contract or enrol a student who needs a study permit. To get or renew the certificate, it will have to provide a safe educational experience, well-being services and clear information to students, among other criteria. The administrator will be able to cancel a certificate and bar a new application for up to 3 years. Institutions that already hold an EQA designation will be deemed designated until it expires.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Toute la loi, à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: The entire Act, on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/7-43-2"><span class="fr-txt" lang="fr">Projet de loi 7 →</span><span class="en-txt">Bill 7 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov07-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 12 mars 2026 · SBC 2026, c. 4</span><span class="en-txt">Royal Assent on March 12, 2026 · SBC 2026, c. 4</span></p>
+      </article>
+      <article class="nl-carte nl-reglement" id="loi-5">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par règlement</span><span class="en-txt">Date set by regulation</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Commerce interprovincial : ce qui se vend ailleurs au Canada pourra se vendre en C.-B.</span><span class="en-txt">Interprovincial trade: what sells elsewhere in Canada will sell in BC</span></h3>
+        <p><span class="fr-txt" lang="fr">Un bien qui peut être vendu ou utilisé dans une autre province pourra être vendu ou utilisé en Colombie-Britannique, malgré les règles provinciales contraires. Il en ira de même pour un service qui peut être fourni dans une autre province. Cette reconnaissance ne touchera pas les règles sur la façon de vendre, d’utiliser ou de fournir, ni celles sur les peuples autochtones, les monopoles, la fiscalité ou la constitution en société. Un ministre pourra demander qu’une règle non conforme soit modifiée ou abrogée et le faire lui-même si rien n’est fait dans les 60 jours.</span><span class="en-txt">A good that may be sold or used in another province will be allowed to be sold or used in British Columbia, despite conflicting provincial rules. The same will apply to a service that may be supplied in another province. This recognition will not affect rules on how goods are sold or used or how services are supplied, nor rules on Indigenous peoples, monopolies, taxation or incorporation. A minister will be able to ask that a non-conforming rule be amended or repealed and do it directly if nothing is done within 60 days.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Par règlement</b> : Toute la loi, à une date fixée par règlement du gouvernement</span><span class="en-txt"><b>By regulation</b>: The entire Act, on a date set by regulation of the Lieutenant Governor in Council</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/5-43-2"><span class="fr-txt" lang="fr">Projet de loi 5 →</span><span class="en-txt">Bill 5 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov05-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 12 mars 2026 · SBC 2026, c. 3</span><span class="en-txt">Royal Assent on March 12, 2026 · SBC 2026, c. 3</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-4">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Crédits provisoires : le quart du budget voté pour commencer l’année</span><span class="en-txt">Interim supply: a quarter of the budget voted to start the year</span></h3>
+        <p><span class="fr-txt" lang="fr">Il s’agit de crédits votés en attendant le budget complet de l’exercice qui se termine le 31 mars 2027. La loi autorise 21 089 372 000 $ de dépenses, soit pour l’essentiel le quart des crédits du budget principal. Elle autorise aussi 483 804 000 $ pour des dépenses en capital, des prêts et des placements. Elle autorise enfin 1 847 907 000 $ de transferts de revenus.</span><span class="en-txt">These are voted appropriations until the full budget for the fiscal year ending March 31, 2027 is passed. The Act authorizes $21,089,372,000 in expenses, substantially one quarter of the votes in the main Estimates. It also authorizes $483,804,000 for capital expenditures, loans and investments. Finally, it authorizes $1,847,907,000 in revenue transfers.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 12 mars 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt"><b>Since March 12, 2026</b>: The entire Act, on royal assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/4-43-2"><span class="fr-txt" lang="fr">Projet de loi 4 →</span><span class="en-txt">Bill 4 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov04-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 12 mars 2026 · SBC 2026, c. 1</span><span class="en-txt">Royal Assent on March 12, 2026 · SBC 2026, c. 1</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-3">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Un fonds de 400 millions $ pour des investissements stratégiques</span><span class="en-txt">A $400-million fund for strategic investments</span></h3>
+        <p><span class="fr-txt" lang="fr">La loi crée le compte spécial British Columbia Strategic Investments, avec un solde initial de 400 millions $. Avec l’accord préalable du Conseil du Trésor, le ministre peut s’en servir pour accorder des subventions ou des prêts, acquérir des participations dans des bénéficiaires admissibles ou garantir leurs prêts. Les investissements visés sont ceux désignés par règlement. Les sommes versées du 1er avril 2018 au 31 mars 2026 en vertu d’ententes désignées par le Conseil du Trésor sont réputées venir de ce compte.</span><span class="en-txt">The Act creates the British Columbia Strategic Investments special account with an initial balance of $400 million. With prior Treasury Board approval, the minister may use it to provide grants or loans, acquire equity in eligible recipients or guarantee their loans. The eligible investments are those prescribed by regulation. Money paid from April 1, 2018 to March 31, 2026 under agreements designated by Treasury Board is deemed to have come from this account.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 12 mars 2026</b> : Article 2 (pouvoir de prendre des règlements rétroactifs), dès la sanction</span><span class="en-txt"><b>Since March 12, 2026</b>: Section 2 (retroactive regulation-making power), on royal assent</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er avril 2026</b> : Article 1 (création du compte spécial)</span><span class="en-txt"><b>Since April 1, 2026</b>: Section 1 (creation of the special account)</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/3-43-2"><span class="fr-txt" lang="fr">Projet de loi 3 →</span><span class="en-txt">Bill 3 →</span></a><a href="https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/3rd_read/gov03-3.htm" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte adopté ↗</span><span class="en-txt">The text as passed ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 12 mars 2026 · SBC 2026, c. 2</span><span class="en-txt">Royal Assent on March 12, 2026 · SBC 2026, c. 2</span></p>
+      </article>
+    </div>
+    <p class="regles-suite"><span class="fr-txt" lang="fr">Sources : le texte adopté en 3e lecture de chaque loi et, au besoin, la loi qu’elle modifie, publiés par l’Assemblée législative (leg.bc.ca), lus le 14 décembre 2026. « Par règlement » : la loi laisse au gouvernement le soin de fixer la date. Ces règlements paraissent sur BC Laws, que nous ne lisons pas. Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.</span><span class="en-txt">Sources: the text of each Act as passed at third reading and, where needed, the Act it amends, published by the Legislative Assembly (leg.bc.ca), read on December 14, 2026. “By regulation”: the Act lets the government set the date; those regulations are published on BC Laws, which we do not read. Summaries are written by an AI. The official text always prevails.</span></p>
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+  <!-- PAS de vue « Abonnement » : DossierBC est gratuit, sans abonnement. Celui de DossierQuébec est
+       sorti du dépôt le 9 nov. 2026, avec ses fonctions api/ et son code de navigateur. -->
+
+  <!-- ARCHIVES (Martin, 9 novembre 2026). La 43e législature est terminée depuis le 22 septembre.
+       Dès que la 44e aura publié ses député·e·s et son conseil des ministres, tout ce que le site
+       montre aujourd'hui — projets, votes, député·e·s, ministres — bascule ici. La liste est
+       remplie par renderArchives (commun/dq.js) à partir de data/archives/index.json : tant que
+       la 43e est celle qui vit, la page le dit plutôt que de montrer une liste vide. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  
+
+  
+
+  <!-- REPRÉSENTEZ VOTRE VILLE (Martin, 9 novembre 2026). Jusqu'ici la pastille « Villes » envoyait
+       vers le formulaire de DossierQuébec : quelqu'un de Kelowna atterrissait sur un site qui
+       parle du Québec, avec une liste de villes québécoises. DossierBC a maintenant la sienne,
+       avec les villes de la Colombie-Britannique et leurs prix. Le formulaire poste sur
+       /api/represente, qui envoie le tout par courriel — rien n'est promis, on mesure la demande.
+       Les textes vivent en double (.fr-txt / .en-txt) comme sur la page de DossierQuébec, pas en
+       clés data-i18n : c'est une page à part, qui ne sert qu'ici. -->
+  
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/" data-i18n="nav.apercu">Overview</a>
+    <a href="/ministres" data-i18n="nav.ministres">Ministers</a>
+    <a href="/projets-de-loi" data-i18n="nav.projets">Bills</a>
+    <a href="/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">New laws</a>
+    <a href="/lexique" data-i18n="nav.lexique">Glossary</a>
+    <a href="/sources" data-i18n="fil.bd">Site updates</a>
+    <a href="/mon-dossier" data-i18n="nav.mondossier">My file</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Cities:</span>
+      <a href="/vancouver/">Vancouver</a>
+      <a class="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques de l'Assemblée législative de la Colombie-Britannique ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/regles" data-i18n="footer.regles">The rules</a>
+    <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossierbc" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+    <!-- La langue aussi en pied de page, comme sur le cahier. Son texte est écrit par
+         applyLanguage() : « Français » quand on lit l'anglais, « English » quand on lit le
+         français. -->
+    <a class="footer-gh" id="langToggleFooter" href="#" role="button">Français</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
