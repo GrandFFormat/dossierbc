@@ -1,6 +1,6 @@
 {
   "source": "https://api.lims.leg.bc.ca/graphql",
-  "scrapedAt": "2026-12-14T05:31:18.042Z",
+  "scrapedAt": "2026-12-15T11:55:38.287Z",
   "note": "Nombre d'élections gagnées, compté sur le champ electionYears de l'API.",
   "count": 92,
   "mandats": {

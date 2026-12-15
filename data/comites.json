@@ -1,8 +1,19 @@
 {
   "source": "https://www.leg.bc.ca/parliamentary-business/committees/committee-meetings",
-  "lu": "2026-12-14T05:34:43.045Z",
+  "lu": "2026-12-15T11:59:06.125Z",
   "comites": 18,
   "seances": [
+    {
+      "id": 3970,
+      "comite": "Legislative Assembly Management Committee",
+      "comiteCourt": "Legislative Assembly Management Committee",
+      "debut": "2026-12-14T11:00:00",
+      "fin": "2026-12-14T12:00:00",
+      "lieu": "Virtual Meeting",
+      "page": "https://www.leg.bc.ca/parliamentary-business/committees/44thparliament-lamc",
+      "transcription": null,
+      "transcriptionTexte": null
+    },
     {
       "id": 3783,
       "comite": "Special Committee to Review Provisions of the Insurance (Vehicle) Act",
@@ -271,32 +282,6 @@
         "L'étude du projet de loi M232, Long Term Care Access and Transparency Act (soins de longue durée), se poursuivra à une réunion ultérieure. Le comité a ensuite levé la séance."
       ],
       "huisClos": true
-    },
-    {
-      "id": 3660,
-      "comite": "Select Standing Committee on Private Bills and Private Members' Bills",
-      "comiteCourt": "Private Bills and Private Members' Bills",
-      "debut": "2026-05-20T11:00:00",
-      "fin": "2026-05-20T12:00:00",
-      "lieu": "Douglas Fir Committee Room (Room 226), Parliament Buildings",
-      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-pbpmb",
-      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/pbpmb/20260520am-PrivateBills-Victoria-n24.html",
-      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/pbpmb/20260520am-PrivateBills-Victoria-n24.html",
-      "resumeEn": [
-        "The committee heard the Canadian Bar Association, B.C. Branch on Bill M226, the Motor Vehicle Amendment Act (No. 2), 2025, which would let police issue 30-day roadside driving prohibitions for reckless driving.",
-        "The association supports road safety but said the bill has no appeal or review, makes the officer's written report optional, and sets a low evidence standard based on \"reasonable grounds.\"",
-        "It recommended amendments: a right of appeal, documented sworn evidence and clear evidence safeguards. It suggested a quick written review by the Superintendent of Motor Vehicles while the prohibition stays in effect.",
-        "Members asked about a narrower definition of reckless driving, how other provinces handle this, and whether existing tools were used. The association said the Superintendent's existing powers are underused by police.",
-        "The committee then met in camera for about four minutes, returned to public session and adjourned. No decisions were reported."
-      ],
-      "resumeFr": [
-        "Le comité a entendu la Canadian Bar Association, section de la C.-B., sur le projet de loi M226, le Motor Vehicle Amendment Act (No. 2), 2025, qui permettrait à la police d'imposer des interdictions de conduire de 30 jours pour conduite imprudente.",
-        "L'association appuie la sécurité routière, mais note l'absence d'appel ou de révision, un rapport d'agent facultatif et une norme de preuve peu exigeante fondée sur des « motifs raisonnables ».",
-        "Elle recommande des modifications : un droit d'appel, une preuve documentée sous serment et des garanties claires. Elle propose une révision écrite rapide par le surintendant des véhicules automobiles pendant l'interdiction.",
-        "Les membres ont posé des questions sur une définition plus précise de la conduite imprudente, sur les autres provinces et sur les outils existants. L'association juge que la police sous-utilise les pouvoirs actuels du surintendant.",
-        "Le comité a ensuite siégé à huis clos environ quatre minutes, puis est revenu en séance publique et a levé la séance. Aucune décision n'a été rapportée."
-      ],
-      "huisClos": false
     }
   ]
 }
