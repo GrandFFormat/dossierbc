@@ -7,11 +7,11 @@
    "chapitre": "SBC 2026, c. 17",
    "fr": {
     "titre": "Camions lourds : une caméra de tableau de bord deviendra obligatoire",
-    "texte": "Le propriétaire d’un véhicule commercial dont le poids nominal brut dépasse 11 793 kg devra y installer et entretenir une caméra de tableau de bord. Si le véhicule est loué, cette obligation revient au locataire. La caméra doit conserver au moins 72 heures d’enregistrement, filmer en 1080p et avoir une vision de nuit. Le conducteur devra s’assurer qu’elle enregistre en tout temps quand le véhicule roule, sous réserve des règlements."
+    "texte": "Le propriétaire d’un véhicule commercial dont le poids nominal brut dépasse 11 793 kg devra y installer et entretenir une caméra de tableau de bord. Si le véhicule est loué, cette obligation revient au locataire. La caméra devra conserver au moins 72 heures d’enregistrement, filmer en 1080p ou mieux et avoir une vision de nuit. Le conducteur devra s’assurer qu’elle enregistre en tout temps quand le véhicule roule, sous réserve des règlements."
    },
    "en": {
     "titre": "Heavy trucks: dashboard cameras will become mandatory",
-    "texte": "The owner of a commercial vehicle with a gross vehicle weight rating over 11,793 kg will have to install and maintain a dashboard camera. If the vehicle is leased, the lessee carries that duty instead. The camera must keep at least 72 hours of recording, record in 1080p video and have night vision. The operator will have to make sure it records at all times while the vehicle is operated, subject to the regulations."
+    "texte": "The owner of a commercial vehicle with a gross vehicle weight rating over 11,793 kg will have to install and maintain a dashboard camera. If the vehicle is leased, the lessee carries that duty instead. The camera will have to keep at least 72 hours of recording, record in at least 1080p and have night vision. The operator will have to make sure it records at all times while the vehicle is operated, subject to the regulations."
    },
    "etapes": [
     {
@@ -76,12 +76,12 @@
    "sanction": "2026-05-28",
    "chapitre": "SBC 2026, c. 19",
    "fr": {
-    "titre": "Accès à l’information : une demande trop large ou abusive peut être écartée",
-    "texte": "Une demande d’accès peut désormais être écartée si le comportement du demandeur est abusif ou malveillant, en plus des motifs reformulés de demande excessivement large ou répétitive. Un organisme public peut refuser de révéler la teneur d’une communication d’un juge, d’un juge associé ou d’un juge de paix sur une politique, un programme ou une loi, existants ou projetés. Le ministre peut désigner un organisme public comme « fournisseur de services connectés » pour offrir une plateforme en ligne commune et échanger des renseignements personnels entre organismes. Plus tard, une demande devra être assez précise pour qu’un employé expérimenté trouve le document avec un effort raisonnable et dans un délai raisonnable."
+    "titre": "Accès à l’information : une demande peut être écartée si le demandeur est abusif",
+    "texte": "Le commissaire à l’information et à la protection de la vie privée peut désormais autoriser un organisme public à écarter une demande si le comportement du demandeur est abusif ou malveillant, en plus des motifs reformulés de demande excessivement large ou répétitive. Un organisme public peut refuser de révéler la teneur d’une communication d’un juge, d’un juge associé ou d’un juge de paix sur une politique, un programme ou une loi, existants ou projetés. Le ministre peut désigner un organisme public comme « fournisseur de services connectés » pour offrir une plateforme en ligne commune et échanger des renseignements personnels entre organismes. Plus tard, une demande devra être assez précise pour qu’un employé expérimenté trouve le document avec un effort raisonnable et dans un délai raisonnable."
    },
    "en": {
-    "titre": "Freedom of information: overly broad or abusive requests can be disregarded",
-    "texte": "An access request can now be disregarded if the applicant’s behaviour is abusive or malicious, in addition to the reworded grounds of excessively broad or repetitious requests. A public body may refuse to reveal the substance of a communication from a judge, associate judge or justice of the peace about a proposed or existing policy, program or enactment. The minister may designate a public body as a “connected services provider” to run a shared online platform and share personal information between public bodies. Later, a request will have to give enough detail for an experienced employee to find the record with a reasonable effort and in a reasonable amount of time."
+    "titre": "Freedom of information: requests from abusive applicants can be disregarded",
+    "texte": "The Information and Privacy Commissioner can now authorize a public body to disregard a request if the applicant’s behaviour is abusive or malicious, in addition to the reworded grounds of excessively broad or repetitious requests. A public body may refuse to reveal the substance of a communication from a judge, associate judge or justice of the peace about a proposed or existing policy, program or enactment. The minister may designate a public body as a “connected services provider” to run a shared online platform and share personal information between public bodies. Later, a request will have to give enough detail for an experienced employee to find the record with a reasonable effort and in a reasonable amount of time."
    },
    "etapes": [
     {
@@ -93,6 +93,13 @@
      "date": null,
      "fr": "Articles 2, 3, 5 et 25 (précision exigée dans une demande et prolongation des délais), à une date fixée par règlement du gouvernement",
      "en": "Sections 2, 3, 5 and 25 (detail required in a request and time extensions), on a date set by regulation of the Lieutenant Governor in Council"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/1st_read/gov09-1.htm",
+     "fr": "Les notes explicatives du projet",
+     "en": "The bill’s explanatory notes"
     }
    ]
   },
@@ -122,11 +129,11 @@
    "chapitre": "SBC 2026, c. 15",
    "fr": {
     "titre": "Véhicules zéro émission : l’interdiction de vente est abrogée et la cible passe à 75 %",
-    "texte": "L’interdiction de vendre à un consommateur un véhicule léger qui n’est pas zéro émission est abrogée. La cible provinciale de ventes de véhicules légers neufs zéro émission passe de 100 % à 75 % et les cibles intermédiaires sont abrogées. Un ministre ou le secrétaire du Cabinet peut certifier par écrit qu’une information est un secret du Conseil exécutif et nul ne peut alors être contraint de la divulguer dans une demande de contrôle judiciaire. Plus tard, les agents d’application des règlements des University Endowment Lands pourront remettre des contraventions et agir comme poursuivants."
+    "texte": "L’interdiction de vendre à un consommateur, à compter du 1er janvier 2035, un véhicule léger neuf qui n’est pas zéro émission est abrogée. La cible de 2035 pour les ventes de véhicules légers neufs zéro émission passe de 100 % à 75 % et les cibles intermédiaires de 2026 et de 2030 sont abrogées. Un ministre ou le secrétaire du Cabinet peut certifier par écrit qu’une information est un secret du Conseil exécutif et nul ne peut alors être contraint de la divulguer dans une demande de contrôle judiciaire. Plus tard, les agents d’application des règlements des University Endowment Lands pourront remettre des contraventions et agir comme poursuivants."
    },
    "en": {
     "titre": "Zero-emission vehicles: the sales ban is repealed and the target drops to 75%",
-    "texte": "The ban on consumer sales of light-duty vehicles that are not zero-emission is repealed. The provincial target for sales of new zero-emission light-duty vehicles drops from 100% to 75% and the interim targets are repealed. A minister or the cabinet secretary may certify in writing that information is a confidence of the Executive Council and no one can then be compelled to disclose it in an application for judicial review. Later, bylaw enforcement officers in the University Endowment Lands will be able to issue tickets and act as prosecutors."
+    "texte": "The ban on consumer sales, starting January 1, 2035, of new light-duty vehicles that are not zero-emission is repealed. The 2035 target for sales of new zero-emission light-duty vehicles drops from 100% to 75% and the 2026 and 2030 interim targets are repealed. A minister or the cabinet secretary may certify in writing that information is a confidence of the Executive Council and no one can then be compelled to disclose it in an application for judicial review. Later, bylaw enforcement officers in the University Endowment Lands will be able to issue tickets and act as prosecutors."
    },
    "etapes": [
     {
@@ -143,6 +150,18 @@
      "date": null,
      "fr": "Articles 17 à 24 (University Endowment Lands) et 28 à 32 (Correction Act), à une date fixée par règlement du gouvernement",
      "en": "Sections 17 to 24 (University Endowment Lands) and 28 to 32 (Correction Act), on a date set by regulation of the Lieutenant Governor in Council"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://api.lims.leg.bc.ca/pdms/ldp/41st4th/3rd_read/gov28-3.htm",
+     "fr": "La loi de 2019 sur les véhicules zéro émission",
+     "en": "The 2019 Zero-Emission Vehicles Act"
+    },
+    {
+     "url": "https://api.lims.leg.bc.ca/pdms/ldp/42nd4th/3rd_read/gov39-3.htm",
+     "fr": "Sa modification de 2023",
+     "en": "Its 2023 amendment"
     }
    ]
   },
@@ -171,12 +190,12 @@
    "sanction": "2026-04-16",
    "chapitre": "SBC 2026, c. 11",
    "fr": {
-    "titre": "Pompiers : la province doit préparer un plan de dépistage du cancer",
-    "texte": "Le ministre de la Santé doit, dans les 12 mois suivant l’entrée en vigueur de la loi, élaborer un plan de dépistage complet de la santé des pompiers et le déposer à l’Assemblée législative. Le plan doit prévoir le dépistage précoce du cancer, des examens physiques réguliers avec une évaluation de la santé mentale et des analyses de laboratoire. Sont visés les pompiers rémunérés à temps plein ou sur appel, les pompiers volontaires qui cumulent au moins 10 ans de service et les pompiers forestiers qui cumulent au moins 5 ans de service. Dans le même délai, le ministre doit revoir la liste des maladies présumées professionnelles chez les pompiers et déposer un rapport."
+    "titre": "Pompiers : la province doit préparer un plan de dépistage de santé",
+    "texte": "Le ministre de la Santé doit, dans les 12 mois suivant l’entrée en vigueur de la loi, élaborer un plan de dépistage complet de la santé des pompiers, puis le déposer à l’Assemblée législative dès que possible. Le plan doit prévoir le dépistage précoce du cancer, des examens physiques réguliers avec une évaluation de la santé mentale et des analyses de laboratoire. Sont visés les pompiers rémunérés à temps plein ou sur appel, les pompiers volontaires qui cumulent au moins 10 ans de service et les pompiers forestiers qui cumulent au moins 5 ans de service. Dans le même délai, le ministre doit revoir la liste des maladies présumées professionnelles chez les pompiers et préparer un rapport, à déposer dès que possible."
    },
    "en": {
-    "titre": "Firefighters: the province must prepare a cancer screening plan",
-    "texte": "Within 12 months after the Act comes into force, the Minister of Health must develop a plan for the comprehensive health screening of firefighters and table it in the Legislative Assembly. The plan must provide for early detection cancer screening, regular physical examinations including a mental health assessment and laboratory tests. It covers paid full-time and paid on-call firefighters, volunteer firefighters with at least 10 years of cumulative service and forest firefighters with at least 5 years of cumulative service. Within the same period, the minister must review the list of presumed occupational diseases for firefighters and table a report."
+    "titre": "Firefighters: the province must prepare a health screening plan",
+    "texte": "Within 12 months after the Act comes into force, the Minister of Health must develop a plan for the comprehensive health screening of firefighters, then table it in the Legislative Assembly as soon as practicable. The plan must provide for early detection cancer screening, regular physical examinations including a mental health assessment and laboratory tests. It covers paid full-time and paid on-call firefighters, volunteer firefighters with at least 10 years of cumulative service and forest firefighters with at least 5 years of cumulative service. Within the same period, the minister must review the list of presumed occupational diseases for firefighters and prepare a report, to be tabled as soon as practicable."
    },
    "etapes": [
     {
@@ -244,6 +263,13 @@
      "fr": "Toute la loi, dès la sanction",
      "en": "The entire Act, on royal assent"
     }
+   ],
+   "sources": [
+    {
+     "url": "https://api.lims.leg.bc.ca/pdms/ldp/42nd5th/3rd_read/gov22-3.htm",
+     "fr": "La loi de 2024 qu’elle modifie",
+     "en": "The 2024 Act it amends"
+    }
    ]
   },
   {
@@ -252,11 +278,11 @@
    "chapitre": "SBC 2026, c. 12",
    "fr": {
     "titre": "Locataires : motifs de fin de bail élargis et règles à part pour le logement avec soutien",
-    "texte": "Les motifs de fin de bail sont élargis : un propriétaire peut mettre fin à un bail pour motif si le locataire, un occupant ou un invité dérange gravement une « personne autorisée » ou compromet sérieusement sa santé ou sa sécurité. Une personne autorisée est le propriétaire, un autre locataire ou occupant ou toute personne légalement présente sur la propriété. Plus tard, le logement avec soutien (supportive housing) aura ses propres règles sur l’entrée du propriétaire, l’accès à l’immeuble et les biens des locataires. Le propriétaire d’un tel logement pourra demander la fin du bail si le locataire ou son invité a eu une arme en sa possession sur la propriété."
+    "texte": "Les motifs de fin de bail sont élargis : un propriétaire peut mettre fin à un bail pour motif si le locataire, ou une personne admise sur la propriété par lui ou par un occupant de son logement, dérange gravement une « personne autorisée » ou compromet sérieusement sa santé ou sa sécurité. Une personne autorisée est le propriétaire, un autre locataire ou occupant ou toute personne légalement présente sur la propriété. Plus tard, le logement avec soutien (supportive housing) aura ses propres règles sur l’entrée du propriétaire, l’accès à l’immeuble et les biens des locataires. Le propriétaire d’un tel logement pourra demander la fin du bail si le locataire ou son invité a eu une arme en sa possession sur la propriété."
    },
    "en": {
     "titre": "Tenants: broader grounds to end a tenancy and separate rules for supportive housing",
-    "texte": "The grounds for ending a tenancy are broadened: a landlord may end a tenancy for cause if the tenant, an occupant or a guest significantly interferes with an “authorized person” or seriously jeopardizes their health or safety. An authorized person is the landlord, another tenant or occupant or anyone lawfully on the property. Later, supportive housing will have its own rules on landlord entry, access to the building and tenants’ belongings. A supportive housing landlord will be able to apply to end a tenancy if the tenant or their guest has had a weapon on the property."
+    "texte": "The grounds for ending a tenancy are broadened: a landlord may end a tenancy for cause if the tenant or a person permitted on the property by the tenant or by an occupant of the rental unit significantly interferes with an “authorized person” or seriously jeopardizes their health or safety. An authorized person is the landlord, another tenant or occupant or anyone lawfully on the property. Later, supportive housing will have its own rules on landlord entry, access to the building and tenants’ belongings. A supportive housing landlord will be able to apply to end a tenancy if the tenant or their guest has had a weapon on the property."
    },
    "etapes": [
     {
@@ -277,11 +303,11 @@
    "chapitre": "SBC 2026, c. 10",
    "fr": {
     "titre": "Normes du travail : un dépôt exigé pour contester une décision de paiement",
-    "texte": "Pour faire appel d’une décision qui l’oblige à verser de l’argent à des employés, une personne devra remettre au directeur un dépôt égal au montant dû ou à un montant moindre jugé suffisant par le tribunal. La même règle vaudra pour les appels sous la Temporary Foreign Worker Protection Act. Le directeur des normes d’emploi pourra obliger les parties à participer à un processus de résolution de la plainte pendant l’enquête. Il pourra aussi refuser, arrêter ou reporter une enquête, par exemple si la plainte est frivole ou si la preuve est insuffisante."
+    "texte": "Pour faire appel d’une décision qui l’oblige à verser de l’argent à des employés, une personne devra remettre au directeur un dépôt égal au montant dû ou à un montant moindre jugé suffisant par le tribunal. La même règle vaudra pour les appels sous la Temporary Foreign Worker Protection Act. Le directeur des normes d’emploi pourra obliger les parties à participer à un processus de résolution de la plainte pendant l’enquête. Il pourra aussi refuser une enquête, par exemple si la plainte est frivole, ou l’arrêter ou la reporter, par exemple si la preuve est insuffisante."
    },
    "en": {
     "titre": "Employment standards: a deposit to appeal an order to pay",
-    "texte": "To appeal a determination requiring them to pay money to employees, a person will have to give the director a deposit equal to the amount owed or a smaller amount the tribunal considers adequate. The same rule will apply to appeals under the Temporary Foreign Worker Protection Act. The Director of Employment Standards will be able to require the parties to take part in a complaint resolution process during an investigation. The director will also be able to refuse, stop or postpone an investigation, for example if the complaint is frivolous or there is not enough evidence."
+    "texte": "To appeal a determination requiring them to pay money to employees, a person will have to give the director a deposit equal to the amount owed or a smaller amount the tribunal considers adequate. The same rule will apply to appeals under the Temporary Foreign Worker Protection Act. The Director of Employment Standards will be able to require the parties to take part in a complaint resolution process during an investigation. The director will also be able to refuse an investigation, for example if the complaint is frivolous, or stop or postpone one, for example if there is not enough evidence."
    },
    "etapes": [
     {
@@ -297,11 +323,11 @@
    "chapitre": "SBC 2026, c. 7",
    "fr": {
     "titre": "Confiscation civile : confiscation par défaut quand personne ne répond",
-    "texte": "Quand personne ne répond à une poursuite en confiscation, la Cour peut ordonner la confiscation par défaut, sans préavis. Une personne qui répond doit détailler son intérêt dans le bien, dont comment et quand elle l’a acquis et si elle le détient pour quelqu’un d’autre. On présume qu’un véhicule saisi perd de la valeur avec le temps, sauf preuve contraire. Un délai de 30 jours prévu à l’article 36 de la loi passe à 60 jours."
+    "texte": "Quand personne ne répond à une poursuite en confiscation, la Cour peut ordonner la confiscation par défaut, sans préavis. Une personne qui répond doit détailler son intérêt dans le bien, dont comment et quand elle l’a acquis et si elle le détient pour quelqu’un d’autre. Dans une demande pour disposer d’un véhicule visé par une ordonnance de conservation provisoire, on présume qu’il perd de la valeur avec le temps, sauf preuve contraire. Les délais de 30 jours prévus aux articles 36 et 73 (4) de la loi passent à 60 jours."
    },
    "en": {
     "titre": "Civil forfeiture: default forfeiture when no one responds",
-    "texte": "When no one responds to forfeiture proceedings, the court may order forfeiture by default without notice. A person who files a response must give full particulars of their interest in the property, including how and when they acquired it and whether they hold it for someone else. A seized motor vehicle is presumed to lose value over time unless the contrary is proved. A 30-day period in section 36 of the Act becomes 60 days."
+    "texte": "When no one responds to forfeiture proceedings, the court may order forfeiture by default without notice. A person who files a response must give full particulars of their interest in the property, including how and when they acquired it and whether they hold it for someone else. In an application to dispose of a motor vehicle under an interim preservation order, the vehicle is presumed to lose value over time unless the contrary is proved. The 30-day periods in sections 36 and 73 (4) of the Act become 60 days."
    },
    "etapes": [
     {
@@ -347,11 +373,11 @@
    "chapitre": "SBC 2026, c. 5",
    "fr": {
     "titre": "Impôt : le premier taux passe à 5,6 % et la taxe de vente s’étend à de nouveaux services",
-    "texte": "Le taux d’impôt provincial le plus bas passe de 5,06 % à 5,6 % pour 2026 et le crédit de réduction d’impôt de la C.-B. est porté à 690 $. Depuis le 1er octobre 2026, la taxe de vente provinciale (PST) de 7 % s’applique aux services comptables, d’architecture, d’ingénierie, de sécurité et à certains services immobiliers non résidentiels, sur 30 % du prix seulement pour l’architecture et l’ingénierie. Le 1er janvier 2027, les taux de l’impôt scolaire additionnel passent de 0,2 % à 0,3 % et de 0,4 % à 0,6 % et le taux de 3 % de la taxe sur la spéculation et l’inoccupation passe à 4 %. Les montants en dollars de l’impôt sur le revenu ne seront pas indexés de 2027 à 2030, sauf ceux du crédit pour locataires."
+    "texte": "Le taux d’impôt provincial le plus bas passe de 5,06 % à 5,6 % à compter de 2026 et le crédit de réduction d’impôt de la C.-B. est porté à 690 $. Depuis le 1er octobre 2026, la taxe de vente provinciale (PST) de 7 % s’applique aux services comptables, d’architecture, d’ingénierie, de sécurité et à certains services immobiliers non résidentiels, sur 30 % du prix seulement pour l’architecture et l’ingénierie. Le 1er janvier 2027, les taux de l’impôt scolaire additionnel passeront de 0,2 % à 0,3 % et de 0,4 % à 0,6 % et le taux de 3 % de la taxe sur la spéculation et l’inoccupation passera à 4 %. Les montants en dollars de l’impôt sur le revenu ne seront pas indexés de 2027 à 2030, sauf ceux du crédit pour locataires."
    },
    "en": {
     "titre": "Taxes: the lowest rate rises to 5.6% and sales tax reaches new services",
-    "texte": "The lowest provincial income tax rate goes from 5.06% to 5.6% for 2026 and the BC tax reduction credit rises to $690. Since October 1, 2026, the 7% provincial sales tax (PST) applies to accounting, architectural, engineering and security services and to some non-residential real estate services, on only 30% of the price for architectural and engineering services. On January 1, 2027, the additional school tax rates rise from 0.2% to 0.3% and from 0.4% to 0.6% and the 3% speculation and vacancy tax rate rises to 4%. Dollar amounts in the income tax will not be indexed from 2027 to 2030, except those of the renter’s tax credit."
+    "texte": "The lowest provincial income tax rate goes from 5.06% to 5.6% starting in 2026 and the BC tax reduction credit rises to $690. Since October 1, 2026, the 7% provincial sales tax (PST) applies to accounting, architectural, engineering and security services and to some non-residential real estate services, on only 30% of the price for architectural and engineering services. On January 1, 2027, the additional school tax rates will rise from 0.2% to 0.3% and from 0.4% to 0.6% and the 3% speculation and vacancy tax rate will rise to 4%. Dollar amounts in the income tax will not be indexed from 2027 to 2030, except those of the renter’s tax credit."
    },
    "etapes": [
     {
@@ -406,8 +432,8 @@
     },
     {
      "date": "2027-01-01",
-     "fr": "Articles 3 à 5, 7, 11, 12, 29 à 36, 90 et 92 (rapports financiers au 31 juillet, fin du supplément de la subvention aux propriétaires du Nord et des régions rurales, impôt scolaire additionnel, taxe sur la spéculation et l’inoccupation à 4 %)",
-     "en": "Sections 3 to 5, 7, 11, 12, 29 to 36, 90 and 92 (July 31 financial reporting, end of the northern and rural home owner benefit, additional school tax, 4% speculation and vacancy tax)"
+     "fr": "Articles 3 à 5, 7, 11, 12, 29 à 36, 90 et 92 (rapports financiers au 31 juillet, fin de la distinction entre le Nord et les régions rurales et le reste de la province dans la subvention aux propriétaires, impôt scolaire additionnel, taxe sur la spéculation et l’inoccupation à 4 %)",
+     "en": "Sections 3 to 5, 7, 11, 12, 29 to 36, 90 and 92 (July 31 financial reporting, end of the distinction between the northern and rural area and the rest of the province in the home owner grant, additional school tax, 4% speculation and vacancy tax)"
     },
     {
      "date": null,
@@ -482,7 +508,7 @@
    "chapitre": "SBC 2026, c. 2",
    "fr": {
     "titre": "Un fonds de 400 millions $ pour des investissements stratégiques",
-    "texte": "La loi crée le compte spécial British Columbia Strategic Investments, avec un solde initial de 400 millions $. Avec l’accord préalable du Conseil du Trésor, le ministre peut s’en servir pour accorder des subventions ou des prêts, acquérir des parts d’entreprises admissibles ou garantir leurs prêts. Les investissements visés sont ceux désignés par règlement. Les sommes versées du 1er avril 2018 au 31 mars 2026 en vertu d’ententes désignées par le Conseil du Trésor sont réputées venir de ce compte."
+    "texte": "La loi crée le compte spécial British Columbia Strategic Investments, avec un solde initial de 400 millions $. Avec l’accord préalable du Conseil du Trésor, le ministre peut s’en servir pour accorder des subventions ou des prêts, acquérir des participations dans des bénéficiaires admissibles ou garantir leurs prêts. Les investissements visés sont ceux désignés par règlement. Les sommes versées du 1er avril 2018 au 31 mars 2026 en vertu d’ententes désignées par le Conseil du Trésor sont réputées venir de ce compte."
    },
    "en": {
     "titre": "A $400-million fund for strategic investments",

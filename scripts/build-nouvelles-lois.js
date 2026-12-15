@@ -55,7 +55,7 @@ function carte(l, b, jour) {
         <h3>${deux(h(l.fr.titre), h(l.en.titre))}</h3>
         <p>${deux(h(l.fr.texte), h(l.en.texte))}</p>
         <ul class="nl-quand">${l.etapes.map((e) => quand(e, jour)).join('')}</ul>
-        <p class="nl-liens">${slug ? `<a class="nl-fiche" href="/projets-de-loi/${slug}">${deux(`Projet de loi ${l.num} →`, `Bill ${l.num} →`)}</a>` : ''}${adopte ? `<a href="${adopte}" target="_blank" rel="noopener">${deux('Le texte adopté ↗', 'The text as passed ↗')}</a>` : ''}</p>
+        <p class="nl-liens">${slug ? `<a class="nl-fiche" href="/projets-de-loi/${slug}">${deux(`Projet de loi ${l.num} →`, `Bill ${l.num} →`)}</a>` : ''}${adopte ? `<a href="${adopte}" target="_blank" rel="noopener">${deux('Le texte adopté ↗', 'The text as passed ↗')}</a>` : ''}${(l.sources || []).map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${deux(`${h(s.fr)} ↗`, `${h(s.en)} ↗`)}</a>`).join('')}</p>
         <p class="nl-sanction">${deux(`Sanctionnée le ${date(l.sanction, 'fr')} · ${h(l.chapitre)}`, `Royal Assent on ${date(l.sanction, 'en')} · ${h(l.chapitre)}`)}</p>
       </article>`;
 }
@@ -86,6 +86,6 @@ ${mois.map((m) => `    <h2 class="nl-titre" id="${ancre(m)}">${deux(`${maj(nom(m
 ${triees.filter((l) => l.sanction.startsWith(m)).map((l) => carte(l, parNum.get(String(l.num)), jour)).join('\n')}
     </div>`).join('\n')}
     <p class="regles-suite">${deux(
-    `Sources : le texte adopté en 3e lecture de chaque loi, publié par l’Assemblée législative (leg.bc.ca), lu le ${date(verifieLe, 'fr')}. « Par règlement » : la loi laisse au gouvernement le soin de fixer la date ; ces règlements paraissent sur BC Laws, que nous ne lisons pas. Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.`,
-    `Sources: the text of each Act as passed at third reading, published by the Legislative Assembly (leg.bc.ca), read on ${date(verifieLe, 'en')}. “By regulation”: the Act lets the government set the date; those regulations are published on BC Laws, which we do not read. Summaries are written by an AI. The official text always prevails.`)}</p>`;
+    `Sources : le texte adopté en 3e lecture de chaque loi et, au besoin, la loi qu’elle modifie, publiés par l’Assemblée législative (leg.bc.ca), lus le ${date(verifieLe, 'fr')}. « Par règlement » : la loi laisse au gouvernement le soin de fixer la date. Ces règlements paraissent sur BC Laws, que nous ne lisons pas. Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.`,
+    `Sources: the text of each Act as passed at third reading and, where needed, the Act it amends, published by the Legislative Assembly (leg.bc.ca), read on ${date(verifieLe, 'en')}. “By regulation”: the Act lets the government set the date; those regulations are published on BC Laws, which we do not read. Summaries are written by an AI. The official text always prevails.`)}</p>`;
 }
