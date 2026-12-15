@@ -13,7 +13,7 @@ const MOIS = { fr: ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juil
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] };
 const STATUTS = {
   vert: ['En vigueur', 'In force'], jaune: ['En vigueur en partie', 'Partly in force'],
-  gris: ['Pas encore en vigueur', 'Not yet in force'], reglement: ['En vigueur par règlement', 'In force by regulation'],
+  gris: ['Pas encore en vigueur', 'Not yet in force'], reglement: ['Date fixée par règlement', 'Date set by regulation'],
 };
 const h = (x) => String(x ?? '').replace(/(\d) (?=\d{3}(?!\d))/g, '$1 ').replace(/ (?=[:;»$?!])/g, ' ').replace(/« /g, '« ').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const deux = (fr, en) => `<span class="fr-txt" lang="fr">${fr}</span><span class="en-txt">${en}</span>`;
@@ -61,7 +61,7 @@ export function nouvellesLois(bills) {
   const { lois, verifieLe } = JSON.parse(readFileSync('data/nouvelles-lois.json', 'utf8'));
   const jour = aujourdhui();
   const triees = [...lois].sort((a, b) => (a.sanction < b.sanction ? 1 : a.sanction > b.sanction ? -1 : Number(b.num) - Number(a.num)));
-  const parNum = new Map(bills.filter((b) => b.status === 'sanctionne').map((b) => [String(b.num), b]));
+  const parNum = new Map(bills.filter((b) => (b.dates?.sanction || '') >= '2026').map((b) => [String(b.num), b]));
 
   // Une loi sanctionnée qui n'est pas dans le fichier : on avertit, sans arrêter la chaîne du jour.
   const connues = new Set(lois.map((l) => String(l.num)));
