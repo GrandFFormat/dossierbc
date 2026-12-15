@@ -478,6 +478,12 @@ const translations = {
     "sujet.archives": "Législatures terminées",
     "archhero.l1": "Ce qu'il y a eu",
     "archhero.l2": "avant.",
+    "fil.nouvelleslois": "Nouvelles lois",
+    "nav.nouvelleslois": "Loi +",
+    "sujet.nouvelleslois": "Les nouvelles lois de la Colombie-Britannique",
+    "nlhero.l1": "Ce qui a changé,",
+    "nlhero.l2": "mois par mois.",
+    "nlhero.sub": "<b>Chaque loi de la Colombie-Britannique sanctionnée depuis janvier 2026, en quelques phrases.</b> Une loi sanctionnée n’est pas toujours en vigueur : chaque boîte dit ce qui s’applique déjà et ce qui reste à venir.",
     "archhero.sub": "Une législature se termine et tout ce qu'elle avait commencé meurt avec elle. Ici, rien n'est effacé : les projets de loi, les votes nominatifs et les gens de chaque législature finie gardent leur page, telle qu'elle était le dernier jour.",
     "sujet.lexique": "Lexique de l'Assemblée législative",
     "sujet.ministres": "Ministres et député·e·s de la Colombie-Britannique",
@@ -755,6 +761,7 @@ const translations = {
     'abcode.ph':"Enter your code here",
     'abcode.btn':"Use the code",
     'fil.regles':"The rules",
+    'fil.nouvelleslois':"New laws",'nav.nouvelleslois':"Law +",'sujet.nouvelleslois':"British Columbia's new laws",'nlhero.l1':"What changed,",'nlhero.l2':"month by month.",'nlhero.sub':"<b>Every British Columbia law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.",
     'fil.archives':"Archives",
     'fil.rtv':"Represent your city",
     'sujet.archives':"Past legislatures",
@@ -5138,8 +5145,8 @@ async function rtvEnvoyer(f){
   }
 }
 
-const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', represente:'/represente-ta-ville', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles' };
-const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'represente-ta-ville':'represente', 'deputes/':'ministre', 'lexique':'lexique', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles' };
+const VIEW_SLUGS = { apercu:'/', ministres:'/ministres', ministre:'/ministres', projets:'/projets-de-loi', votes:'/votes', archives:'/archives', ancien:'/archives', lexique:'/lexique', 'nouvelles-lois':'/nouvelles-lois', represente:'/represente-ta-ville', promesses:'/promesses', bd:'/sources', mondossier:'/mon-dossier', regles:'/regles' };
+const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministre', 'projets-de-loi':'projets', 'votes':'votes', 'archives':'archives', 'archives/':'ancien', 'represente-ta-ville':'represente', 'deputes/':'ministre', 'lexique':'lexique', 'nouvelles-lois':'nouvelles-lois', 'promesses':'promesses', 'sources':'bd', 'mon-dossier':'mondossier', 'regles':'regles' };
 // Titres FRANÇAIS seulement — l'inverse de DossierQuébec, et pour la même raison : ici le <title>
 // du HTML est l'ANGLAIS. C'est lui que Google lit, c'est lui que le build écrit page par page et
 // qu'il vérifie (unicité, 65 caractères, « Sujet — DossierBC »). Le français n'existe nulle part
@@ -5165,6 +5172,7 @@ const PAGE_META = {
   lexique:   { fr:"Lexique de l'Assemblée législative — DossierBC" },
   represente:{ fr:"Représentez votre ville — DossierBC" },
   archives:  { fr:"Législatures passées de la Colombie-Britannique — DossierBC" },
+  'nouvelles-lois': { fr:"Nouvelles lois de la Colombie-Britannique, mois par mois — DossierBC" },
   mondossier:{ fr:"Mon dossier — DossierBC" },
   introuvable:{ fr:"Page introuvable (404) — DossierBC" },
   regles:    { fr:"Les règles de sources du site — DossierBC" },

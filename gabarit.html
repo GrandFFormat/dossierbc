@@ -178,8 +178,9 @@
     <!-- Archives : remis dans la barre le 9 novembre 2026 (Martin). La 43e législature est
          terminée ; ses ministres et ses député·e·s basculeront ici dès que la 44e aura publié les
          siens. Pas de page Promesses tant que la Colombie-Britannique n'en a pas. -->
-    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
-    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Law +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Glossary</span></a>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">My file</span></a>
     <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
@@ -645,6 +646,19 @@ function goToFederal(evt){
        montre aujourd'hui — projets, votes, député·e·s, ministres — bascule ici. La liste est
        remplie par renderArchives (commun/dq.js) à partir de data/archives/index.json : tant que
        la 43e est celle qui vit, la page le dit plutôt que de montrer une liste vide. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  <section class="view" id="view-nouvelles-lois">
+    <div class="view-hero">
+      <h2 class="hero-h1 hero-h1-md">
+        <span class="hero-sujet" data-i18n="sujet.nouvelleslois">British Columbia's new laws</span>
+        <span data-i18n="nlhero.l1">What changed,</span>
+        <span class="hero-outline" data-i18n="nlhero.l2">month by month.</span>
+      </h2>
+      <p class="view-hero-sub" data-i18n="nlhero.sub"><b>Every British Columbia law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.</p>
+    </div>
+    <!--PRERENDU:nouvellesLois-->
+  </section>
+
   <section class="view" id="view-archives">
     <div class="view-hero">
       <h2 class="hero-h1 hero-h1-md">
@@ -1127,6 +1141,7 @@ function goToFederal(evt){
     <a href="/ministres" data-i18n="nav.ministres">Ministers</a>
     <a href="/projets-de-loi" data-i18n="nav.projets">Bills</a>
     <a href="/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">New laws</a>
     <a href="/lexique" data-i18n="nav.lexique">Glossary</a>
     <a href="/sources" data-i18n="fil.bd">Site updates</a>
     <a href="/mon-dossier" data-i18n="nav.mondossier">My file</a>

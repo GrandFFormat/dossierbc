@@ -17,6 +17,7 @@
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { slugMinistre } from './build-minister-pages.js';
+import { nouvellesLois } from './build-nouvelles-lois.js';
 
 const BASE = 'https://dossierbc.ca';
 const SRC = 'gabarit.html';
@@ -251,6 +252,15 @@ const PAGES = [
     fil: 'Represent your city', cle: 'fil.rtv', frequence: 'monthly', priorite: '0.6',
   },
   {
+    // Les lois sanctionnées depuis janvier 2026, mois par mois (14 déc. 2026, repris de DossierQuébec) :
+    // scripts/build-nouvelles-lois.js et data/nouvelles-lois.json. Onglet « Law + ».
+    fichier: 'nouvelles-lois.html', vue: 'nouvelles-lois', onglet: 'nouvelles-lois', url: '/nouvelles-lois',
+    donnees: [],
+    title: 'New laws in British Columbia, month by month — DossierBC',
+    desc: "Every British Columbia law given Royal Assent since January 2026, month by month: what it changes, what is already in force and what is still to come.",
+    fil: 'New laws', cle: 'fil.nouvelleslois', frequence: 'weekly', priorite: '0.8',
+  },
+  {
     // Archives : remis dans la barre le 9 nov. 2026 (Martin). La page vit de
     // data/archives/index.json ; tant que la 43e est la législature en direct, elle dit quand
     // elle sera archivée plutôt que de montrer une liste vide.
@@ -406,6 +416,7 @@ function prerendus(valeurs) {
   if (!Array.isArray(journal)) journal = [];
   const journalTrie = [...journal].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   return {
+    nouvellesLois: nouvellesLois(bills),
     apercuBills: bloc('apercuBills', 'Recently active bills', bills.slice(0, 4).map(projet),
       `Official source: ${ASSNAT}.`),
     newsList: bloc('newsItems', 'What’s new at the Legislative Assembly',
