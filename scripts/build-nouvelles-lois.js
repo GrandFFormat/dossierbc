@@ -45,7 +45,11 @@ function statut(l, jour) {
 function carte(l, b, jour) {
   const s = statut(l, jour);
   const slug = b ? `${b.num}-${b.legislature}-${b.introSession}` : null;
-  const adopte = b?.textes?.find((t) => t.lecture === '3rd Reading')?.page || b?.url;
+  // Le texte de 3e lecture : les pages /file/ de leg.bc.ca sont des coquilles vides pour un robot comme pour un lien
+  // partagé ; l'API de l'Assemblée sert le texte lui-même (gov14-1.htm → 3rd_read/gov14-3.htm).
+  const fichier = (b?.url || '').match(/\/(\d+)(?:st|nd|rd|th)-parliament\/(\d+)(?:st|nd|rd|th)-session\/file\/([a-z]+\d+)-1\.htm/);
+  const ordinal = (n) => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || 'th');
+  const adopte = fichier ? `https://api.lims.leg.bc.ca/pdms/ldp/${ordinal(Number(fichier[1]))}${ordinal(Number(fichier[2]))}/3rd_read/${fichier[3]}-3.htm` : b?.url;
   return `      <article class="nl-carte nl-${s}" id="loi-${l.num}">
         <p class="nl-meta"><span class="nl-statut">${deux(...STATUTS[s])}</span></p>
         <h3>${deux(h(l.fr.titre), h(l.en.titre))}</h3>
@@ -61,12 +65,12 @@ export function nouvellesLois(bills) {
   const { lois, verifieLe } = JSON.parse(readFileSync('data/nouvelles-lois.json', 'utf8'));
   const jour = aujourdhui();
   const triees = [...lois].sort((a, b) => (a.sanction < b.sanction ? 1 : a.sanction > b.sanction ? -1 : Number(b.num) - Number(a.num)));
-  const parNum = new Map(bills.filter((b) => (b.dates?.sanction || '') >= '2026').map((b) => [String(b.num), b]));
+  const parNum = new Map(bills.filter((b) => b.status === 'sanctionne' && /Sanctionné le 2026/.test(b.note || '')).map((b) => [String(b.num), b]));
 
   // Une loi sanctionnée qui n'est pas dans le fichier : on avertit, sans arrêter la chaîne du jour.
   const connues = new Set(lois.map((l) => String(l.num)));
   for (const b of bills) {
-    if ((b.dates?.sanction || '') >= '2026' && !connues.has(String(b.num))) console.warn(`⚠ nouvelles lois : le projet de loi ${b.num} (${b.note}) manque dans data/nouvelles-lois.json`);
+    if (/Sanctionné le 2026/.test(b.note || '') && !connues.has(String(b.num))) console.warn(`⚠ nouvelles lois : le projet de loi ${b.num} (${b.note}) manque dans data/nouvelles-lois.json`);
   }
 
   const mois = [...new Set(triees.map((l) => l.sanction.slice(0, 7)))];
