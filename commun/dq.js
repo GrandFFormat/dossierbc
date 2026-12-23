@@ -4099,7 +4099,7 @@ function ligneProjetAccueil(b){
   const etapes = isEn ? ['1st reading', '2nd reading · committee', '3rd reading'] : ['1re lecture', '2e lecture · comité', '3e lecture'];
   const etiquette = b.status === 'sanctionne' || b.status === 'laisse_de_cote'
     ? statusLabel(b.status, b.step)
-    : etapes[Math.min(Math.max(Number(b.step) || 1, 1), 3) - 1];
+    : etapes[Math.min(Math.max(displayStep(b.step) || 1, 1), 3) - 1];
   const jour = (iso) => {
     if(!iso) return '—';
     const [a, m, j] = String(iso).split('-').map(Number);
