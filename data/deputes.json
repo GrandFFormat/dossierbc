@@ -1,7 +1,7 @@
 {
   "source": "https://api.lims.leg.bc.ca/graphql",
   "repertoire": "https://www.leg.bc.ca/members/find-mla-by-constituency",
-  "scrapedAt": "2026-12-22T20:44:58.709Z",
+  "scrapedAt": "2026-12-23T20:30:26.816Z",
   "legislature": 44,
   "legislatureEnCours": 44,
   "legislatureEnCoursDebut": "2026-10-26",

@@ -1,8 +1,19 @@
 {
   "source": "https://www.leg.bc.ca/parliamentary-business/committees/committee-meetings",
-  "lu": "2026-12-22T20:48:25.023Z",
+  "lu": "2026-12-23T20:33:52.142Z",
   "comites": 18,
   "seances": [
+    {
+      "id": 4004,
+      "comite": "Legislative Assembly Management Committee",
+      "comiteCourt": "Legislative Assembly Management Committee",
+      "debut": "2026-12-23T10:00:00",
+      "fin": "2026-12-23T10:30:00",
+      "lieu": "Virtual Meeting",
+      "page": "https://www.leg.bc.ca/parliamentary-business/committees/44thparliament-lamc",
+      "transcription": null,
+      "transcriptionTexte": null
+    },
     {
       "id": 3970,
       "comite": "Legislative Assembly Management Committee",
@@ -254,32 +265,6 @@
         "La vice-présidente a proposé que le comité demande à la Representative for Children and Youth (la représentante des enfants et des jeunes) une réponse écrite sur les changements aux aides financières et aux services pour les enfants et les jeunes autistes, y compris la santé mentale.",
         "Une députée a annoncé qu'elle voterait contre. Selon elle, les recherches et les rapports existent déjà et le comité doit bien protéger les limites de son rôle. Elle a suggéré aux critiques d'écrire directement à la représentante.",
         "La motion a été rejetée. Le comité a ensuite levé la séance."
-      ],
-      "huisClos": true
-    },
-    {
-      "id": 3745,
-      "comite": "Select Standing Committee on Private Bills and Private Members' Bills",
-      "comiteCourt": "Private Bills and Private Members' Bills",
-      "debut": "2026-05-27T09:00:00",
-      "fin": "2026-05-27T11:30:00",
-      "lieu": "Douglas Fir Committee Room (Room 226), Parliament Buildings",
-      "page": "https://www.leg.bc.ca/parliamentary-business/committees/43rdparliament-pbpmb",
-      "transcription": "https://www.leg.bc.ca/hansard-content/Committees/43rd2nd/pbpmb/20260527am-PrivateBills-Victoria-n25.html",
-      "transcriptionTexte": "https://api.lims.leg.bc.ca/hdms/file/Committees/43rd2nd/pbpmb/20260527am-PrivateBills-Victoria-n25.html",
-      "resumeEn": [
-        "The committee was to start clause-by-clause review of Bill M226, Motor Vehicle Amendment Act, 2025.",
-        "It went in camera (closed to the public) from 9:09 to 9:40 a.m. to discuss items before starting. That was most of the sitting.",
-        "After returning, the committee agreed to move clause-by-clause consideration of Bill M226 to its next scheduled meeting.",
-        "The Deputy Chair thanked MLA Rotchford for preparing potential amendments and said he would review them with his caucus.",
-        "Bill M232, Long Term Care Access and Transparency Act, will continue at a future meeting. The committee then adjourned."
-      ],
-      "resumeFr": [
-        "Le comité devait commencer l'étude article par article du projet de loi M226, Motor Vehicle Amendment Act, 2025 (loi sur les véhicules automobiles).",
-        "Il a siégé à huis clos de 9 h 09 à 9 h 40 pour discuter de points préalables. Cela a couvert presque toute la séance.",
-        "Au retour, le comité a convenu de reporter l'étude article par article du projet de loi M226 à sa prochaine réunion prévue.",
-        "Le vice-président a remercié la députée Rotchford d'avoir préparé des amendements possibles et dit qu'il les examinerait avec son caucus.",
-        "L'étude du projet de loi M232, Long Term Care Access and Transparency Act (soins de longue durée), se poursuivra à une réunion ultérieure. Le comité a ensuite levé la séance."
       ],
       "huisClos": true
     }
