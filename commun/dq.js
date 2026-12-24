@@ -1173,7 +1173,7 @@ function etatLegislature(){
   const nouveauxMembres = Boolean(e.membres && e.membres === e.enCours);
   const nbMembres = typeof deputesRaw !== 'undefined' ? deputesRaw.length : '';
   const texte = isEn
-    ? '<b>This is the record of the ' + rang(e.montree) + ' Parliament.</b> A general election has been held since'
+    ? '<b>We are waiting for the first bills of the ' + rang(e.enCours) + ' Parliament before updating the site.</b> A general election has been held since'
       + (ouverture ? ', and the ' + rang(e.enCours) + ' Parliament has been open since ' + ouverture : '')
       + (certifie
         ? '. The Assembly is waiting for the certified results, which it expects on ' + date(certifie)
@@ -1183,7 +1183,7 @@ function etatLegislature(){
           : ', but the Legislative Assembly has not yet published its Members, its cabinet or a sitting date — so there is nothing yet to show for it. ')
       + 'Every bill that had not received Royal Assent died when the ' + rang(e.montree) + ' ended; they would have to start over.'
       + (resultat ? '' : ' For the election results, see <a href="https://elections.bc.ca" target="_blank" rel="noopener">Elections BC</a>: we do not reproduce them, because its robots.txt does not allow us to read them.')
-    : '<b>Ce que vous voyez est le bilan de la ' + rang(e.montree) + ' législature.</b> Une élection générale a eu lieu depuis'
+    : '<b>Nous attendons les premiers projets de loi de la ' + rang(e.enCours) + ' législature avant de mettre le site à jour.</b> Une élection générale a eu lieu depuis'
       + (ouverture ? ', et la ' + rang(e.enCours) + ' législature est ouverte depuis le ' + ouverture : '')
       + (certifie
         ? '. L\'Assemblée attend les résultats certifiés, qu\'elle annonce pour le ' + date(certifie)
