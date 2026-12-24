@@ -1169,6 +1169,9 @@ function etatLegislature(){
   if(typeof renderTicker === 'function') renderTicker();   // il lit cal.status
 
   const resultat = blocResultat(isEn);
+  // Prochaine séance lue au calendrier de leg.bc.ca (scrapers/calendrier.js) ; une date passée ne compte plus.
+  const seance = stats && stats.prochaineSeance && stats.prochaineSeance.date >= new Date().toLocaleDateString('en-CA')
+    ? date(stats.prochaineSeance.date) : null;
   // 4 déc. 2026 : la liste des député·e·s peut déjà être celle de la nouvelle législature.
   const nouveauxMembres = Boolean(e.membres && e.membres === e.enCours);
   const nbMembres = typeof deputesRaw !== 'undefined' ? deputesRaw.length : '';
@@ -1179,7 +1182,7 @@ function etatLegislature(){
         ? '. The Assembly is waiting for the certified results, which it expects on ' + date(certifie)
           + ', before publishing the Members of the ' + rang(e.enCours) + ' — and it has announced no sitting date. '
         : nouveauxMembres
-          ? '. The Legislative Assembly has published its ' + nbMembres + ' Members, shown in the list of MLAs. It has not yet published a new cabinet or a sitting date. Bills, recorded divisions and attendance on this site are from the ' + rang(e.montree) + ' Parliament. '
+          ? '. The Legislative Assembly has published its ' + nbMembres + ' Members, shown in the list of MLAs. ' + (seance ? 'It has not yet published a new cabinet. Its next sitting is set for ' + seance + '.' : 'It has not yet published a new cabinet or a sitting date.') + ' Bills, recorded divisions and attendance on this site are from the ' + rang(e.montree) + ' Parliament. '
           : ', but the Legislative Assembly has not yet published its Members, its cabinet or a sitting date — so there is nothing yet to show for it. ')
       + 'Every bill that had not received Royal Assent died when the ' + rang(e.montree) + ' ended; they would have to start over.'
       + (resultat ? '' : ' For the election results, see <a href="https://elections.bc.ca" target="_blank" rel="noopener">Elections BC</a>: we do not reproduce them, because its robots.txt does not allow us to read them.')
@@ -1189,7 +1192,7 @@ function etatLegislature(){
         ? '. L\'Assemblée attend les résultats certifiés, qu\'elle annonce pour le ' + date(certifie)
           + ', avant de publier les député·e·s de la ' + rang(e.enCours) + ' — et elle n\'annonce aucune date de séance. '
         : nouveauxMembres
-          ? '. L\'Assemblée législative a publié ses ' + nbMembres + ' député·e·s, affiché·e·s dans la liste des député·e·s. Elle n\'a encore publié ni nouveau conseil des ministres ni date de séance. Les projets de loi, les votes et la présence du site sont ceux de la ' + rang(e.montree) + ' législature. '
+          ? '. L\'Assemblée législative a publié ses ' + nbMembres + ' député·e·s, affiché·e·s dans la liste des député·e·s. ' + (seance ? 'Elle n\'a pas encore publié de nouveau conseil des ministres. Sa prochaine séance est fixée au ' + seance + '.' : 'Elle n\'a encore publié ni nouveau conseil des ministres ni date de séance.') + ' Les projets de loi, les votes et la présence du site sont ceux de la ' + rang(e.montree) + ' législature. '
           : ', mais l\'Assemblée législative n\'a encore publié ni ses député·e·s, ni son conseil des ministres, ni de date de séance — il n\'y a donc rien à en montrer. ')
       + 'Tout projet de loi qui n\'avait pas reçu la sanction royale est mort avec la ' + rang(e.montree) + ' : il faudrait le redéposer.'
       + (resultat ? '' : ' Pour les résultats du scrutin, voir <a href="https://elections.bc.ca" target="_blank" rel="noopener">Elections BC</a> : nous ne les reproduisons pas, son robots.txt nous interdisant de les lire.');
