@@ -38,6 +38,10 @@
 //   5. LA PRÉSIDENCE NE VOTE PAS. Son absence des listes est normale, pas une absence au travail.
 //   6. UN VOTE PEUT NE VISER AUCUN PROJET DE LOI (motion d'ajournement, motion de l'opposition) :
 //      billNum vaut alors null, et le sujet dit de quoi il s'agissait.
+//   7. LE TITRE D'UN PROJET N'EST PAS UNE ÉTAPE (29 déc. 2026). « … Amendment Act » faisait classer
+//      des 2e et 3e lectures comme des amendements. L'étape se lit donc sans les titres (sansTitres),
+//      et l'étape comme le projet viennent de la question mise aux voix (questionDe), pas de la
+//      mention la plus proche : celle-ci pouvait appartenir à une autre affaire de la séance.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { lire, lireJson, graphql, legislatures, cleSession, plierNom, rang, API, HOTE, deputesDe } from './bc-commun.js';
@@ -194,6 +198,62 @@ function etapeDe(phrase) {
   return t ? { fr: t.fr, en: t.en } : { fr: null, en: null };
 }
 
+/** Le HTML d'un paragraphe sans les titres de projets de loi (piège n° 7). */
+const sansTitres = (html) => html.replace(/(\bintituled\s*)<em>[\s\S]*?<\/em>/gi, '$1');
+
+const NOMME_UN_OBJET = /Bill\s*\(No\.|\bMotion\s+(M\s*)?\d+/i;
+const LECTURE_D_UN_PROJET = /motion for (?:second|third) reading of Bill\s*\(No\.[^)]*\)/i;
+
+/**
+ * La question que la Chambre a tranchée, lue en remontant depuis le tableau : { texte, procedure }.
+ * `texte` est sans titres de projets ; `procedure` dit que c'est une motion présentée (« moved — »)
+ * ou de mise à l'ordre du jour : elle peut CITER une lecture ou un amendement sans en être un.
+ *
+ * `suite` est le procès-verbal en blocs, `i` l'indice du tableau de division.
+ */
+function questionDe(suite, i) {
+  const lu = (k) => propre(sansTitres(suite[k].html)).replace(/\s+/g, ' ');
+  let k = i - 1;
+  while (k >= 0 && suite[k].type === 'p' && !/on the following (deferred )?division/i.test(lu(k))) k--;
+  if (k < 0 || suite[k].type !== 'p') return { texte: '', procedure: false };
+  const resultat = lu(k);
+  // « Clause 75 of Bill (No. 13) passed on the following division » : la phrase se suffit.
+  if (NOMME_UN_OBJET.test(resultat)) return { texte: resultat, procedure: false };
+
+  const rendre = (question, procedure = false) => ({ texte: `${resultat} ${question}`, procedure });
+  let principale = false;   // « The debate resumed on the main motion » : on revient à la motion amendée
+  for (let j = k - 1; j >= Math.max(0, k - 40); j--) {
+    if (suite[j].type !== 'p') {
+      if (principale) continue;
+      break;                // le vote d'avant : au-delà, c'est une autre question
+    }
+    const p = lu(j);
+    if (/resumed on the main motion/i.test(p)) { principale = true; continue; }
+    if (principale) {
+      // La motion principale se lit dans la phrase de l'amendement : on n'en garde que la motion.
+      const m = p.match(LECTURE_D_UN_PROJET) ?? p.match(/\bMotion\s+(?:M\s*)?\d+/i);
+      if (m) return rendre(m[0]);
+      continue;
+    }
+    if (/\bmoved\b[^.]*—\s*$/i.test(p)) {
+      const corps = suite.slice(j, k).map((b, n) => lu(j + n)).join(' ');
+      return rendre(corps, !/\bmoved the following (sub-?)?amendment\b/i.test(p));
+    }
+    if (/^(The (House|Committee) divided|A debate arose|The debate continued)\b/i.test(p)) continue;
+    if (/\bthe (House|Committee) divided\b/i.test(p)) {
+      if (/\bthat a bill intituled\b/i.test(p)) return rendre('', true);   // dépôt refusé : pas encore de numéro
+      // « On the motion that the Bill be placed on the Orders of the Day… » : le numéro est plus haut.
+      const avant = /\bthe Bill\b(?!\s*\(No)/i.test(p) && !NOMME_UN_OBJET.test(p)
+        ? suite.slice(0, j).reverse().find((b) => b.type === 'p' && /Bill\s*\(No\./i.test(b.html)) : null;
+      const numero = avant ? propre(avant.html).match(/Bill\s*\(No\.[^)]*\)/i)?.[0] ?? '' : '';
+      return rendre(`${p} ${numero}`, /\bplaced on the Orders of the Day\b/i.test(p));
+    }
+    // Seulement l'ouverture d'un débat : le texte d'une motion (« That… ») peut citer une lecture.
+    if (/^(On the motion for|The House resumed)\b/i.test(p) && LECTURE_D_UN_PROJET.test(p)) return rendre(p);
+  }
+  return rendre('');        // rien de sûr : une motion sans projet, plutôt que le projet d'à côté
+}
+
 /** Le numéro de projet de loi nommé dans la phrase : « Bill (No. 2) », « Bill (No. M 231) ». */
 function billDe(phrase) {
   const m = phrase.match(/Bill\s*\(No\.\s*(M|Pr)?\s*(\d+)\)/i);
@@ -210,10 +270,12 @@ function billDe(phrase) {
  * À quoi il sert : à rattacher le vote au bon projet de loi. Le numéro seul n'y suffit pas, il
  * repart à 1 à chaque session (voir bills.js) ; le titre lève l'ambiguïté.
  */
-function titreDe(htmlBruts) {
+function titreDe(htmlBruts, { billNum, billPrefixe }) {
   for (const h of htmlBruts) {
-    const m = h.match(/Bill\s*\(No\.[^)]*\)\s*intituled\s*<em>([\s\S]*?)<\/em>/i);
-    if (m) return propre(m[1]).replace(/[.,;]\s*$/, '');
+    for (const m of h.matchAll(/(Bill\s*\(No\.[^)]*\))\s*intituled\s*<em>([\s\S]*?)<\/em>/gi)) {
+      const b = billDe(propre(m[1]));
+      if (b.billNum === billNum && b.billPrefixe === billPrefixe) return propre(m[2]).replace(/[.,;]\s*$/, '');
+    }
   }
   return null;
 }
@@ -286,18 +348,16 @@ async function main() {
         //   « Clause 75 of Bill (No. 13) passed on the following division: »
         //   « … which was defeated on the following division: »
         //   « Motion agreed to nemine contradicente on the following division: » (sujet plus haut)
-        // Quand elle ne nomme pas de projet de loi, on remonte jusqu'à la plus proche qui le fait.
-        const avantBruts = suite.slice(Math.max(0, i - 12), i).filter((b) => b.type === 'p').map((b) => b.html).reverse();
+        // Quand elle ne nomme pas son objet, questionDe remonte jusqu'à la question mise aux voix.
+        const avantBruts = suite.slice(Math.max(0, i - 40), i).filter((b) => b.type === 'p').map((b) => b.html).reverse();
         const avant = suite.slice(Math.max(0, i - 12), i).filter((b) => b.type === 'p').map((b) => propre(b.html));
         // « on the following division » — ou « on the following deferred division » quand la
         // Chambre a reporté le vote à plus tard (article 16 (4) du Règlement).
         const resultatPhrase = [...avant].reverse().find((p) => /on the following (deferred )?division/i.test(p)) ?? '';
         // Une motion de dépôt refusée (« that a bill intituled X be introduced ») vise un projet qui n'a pas
-        // encore de numéro : on s'arrête là. Sinon on prenait le projet déposé juste avant (26 févr. 2026 :
-        // le refus du Human Rights Code Repeal Act était attribué au projet de loi 9 ; corrigé le 28 déc.).
-        const proche = [...avant].reverse().find((p) => /Bill\s*\(No\.|\bthat a bill intituled\b/i.test(p)) ?? '';
-        const depotSansNumero = !/Bill\s*\(No\./i.test(resultatPhrase) && !/Bill\s*\(No\./i.test(proche);
-        const sujetPhrase = /Bill\s*\(No\./i.test(resultatPhrase) ? resultatPhrase : depotSansNumero ? '' : proche;
+        // encore de numéro : questionDe ne rend alors aucun projet. Sinon on prenait le projet déposé juste
+        // avant (26 févr. 2026 : le refus du Human Rights Code Repeal Act était attribué au projet de loi 9).
+        const question = questionDe(suite, i);
         const apres = suite.slice(i + 1).find((b) => b.type === 'p');
         const phraseApres = apres ? propre(apres.html) : '';
 
@@ -340,9 +400,15 @@ async function main() {
         }
         if (erreurNom) { problemes.push(erreurNom); continue; }
 
-        const phrase = `${resultatPhrase} ${sujetPhrase}`.trim();
+        const phrase = question.texte;
         const { billNum, billPrefixe } = billDe(phrase);
-        const etape = etapeDe(phrase);
+        const etape = question.procedure ? { fr: 'Motion', en: 'Motion' } : etapeDe(phrase);
+        // Contrôle 4 : la phrase qui suit une lecture adoptée la nomme (« Bill (No. 9) read a second time »).
+        const lue = phraseApres.replace(/\s+/g, ' ').match(/^Bill \(No\.[^)]*\) read a (second|third) time/i);
+        if (lue && (etape.en !== `${lue[1][0].toUpperCase()}${lue[1].slice(1).toLowerCase()} reading`
+          || billDe(lue[0]).billNum !== billNum || billDe(lue[0]).billPrefixe !== billPrefixe)) {
+          console.warn(`  ⚠ ${f.fileName} #${rang_} : lu « ${etape.fr} », projet ${billNum}, mais la suite du procès-verbal dit autre chose`);
+        }
 
         votes.push({
           legislature: leg.numero,
@@ -357,7 +423,7 @@ async function main() {
           stageEn: etape.en,
           billNum,
           billPrefixe,
-          billTitre: billNum ? titreDe(avantBruts) : null,
+          billTitre: billNum ? titreDe(avantBruts, { billNum, billPrefixe }) : null,
           billId: null,        // rattaché plus bas, sur data/bills.json
           adoptee: resultatDe(resultatPhrase),
           unanime: /nemine contradicente/i.test(resultatPhrase),
