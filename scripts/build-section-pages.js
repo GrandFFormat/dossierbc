@@ -108,6 +108,7 @@ function extraireDonnees() {
   //   billsTitres  ce que la carte d'un vote prend dans un projet de loi : le titre dans les
   //                deux langues et le parrain. 143 projets complets pour ça, c'était 113 ko.
   const derives = {
+    journalMotions: journalMotions(),
     stats: {
       // Le cahier de design montre quatre compteurs : député·e·s, ministres, projets, votes.
       deputes: valeurs.deputesRaw.length,
@@ -223,7 +224,7 @@ function extraireDonnees() {
 const PAGES = [
   {
     fichier: 'index.html', vue: 'apercu', onglet: 'apercu', url: '/',
-    donnees: ['newsItems', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
+    donnees: ['newsItems', 'journalMotions', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
     title: "The Legislative Assembly in plain language — DossierBC",
     desc: "Follow British Columbia's Legislative Assembly in plain language: bills and the stage each has really reached, recorded votes name by name, and the cabinet.",
     frequence: 'daily', priorite: '1.0',
@@ -389,6 +390,22 @@ const SANS_JS = '<noscript> Filters, search and the details of each card need Ja
 // `jeu` : le fichier de data/site/ dont dépend la liste. commun/dq.js ne retire une liste que si
 // CE fichier est arrivé : si le JSON manque, la version écrite ici reste, et c'est justement le
 // cas où elle sert.
+// LE JOURNAL DE L'ACCUEIL (28 déc. 2026) : les motions, amendements et sous-amendements mis aux voix par
+// vote nominatif, comme DossierNBrunswick. Les dépôts et sanctions qu'il montrait répétaient « Récemment
+// actifs » ; ils restent dans le flux RSS (newsItems). Une motion sans phrase s'affiche quand même.
+function journalMotions() {
+  const phrases = existsSync('data/motions-enbref.json') ? JSON.parse(readFileSync('data/motions-enbref.json', 'utf8')).votes : {};
+  const NOMS = { Motion: ['Motion', 'Motion'], Amendement: ['Amendement', 'Amendment'], 'Sous-amendement': ['Sous-amendement', 'Subamendment'] };
+  return JSON.parse(readFileSync('data/votes.json', 'utf8')).votes
+    .filter((v) => !v.billNum && !v.billId && NOMS[v.stage] && v.date)
+    .map((v) => {
+      const e = phrases[`${v.date}|${v.num}`];
+      const ok = e && e.pour === v.totals?.pour && e.contre === v.totals?.contre ? e : null;
+      return { date: v.date, num: v.num, adoptee: Boolean(v.adoptee), pour: v.totals?.pour ?? 0, contre: v.totals?.contre ?? 0, url: v.url,
+        nom: ok?.nom ?? NOMS[v.stage][0], nomEn: ok?.nomEn ?? NOMS[v.stage][1], ...(ok ? { fr: ok.fr, en: ok.en } : {}) };
+    })
+    .sort((a, b) => (a.date === b.date ? b.num - a.num : a.date < b.date ? 1 : -1)).slice(0, 40);
+}
 const bloc = (jeu, etiquette, items, note, filtres = false) =>
   `<div class="prerendu" data-prerendu="${jeu}">\n      <ul aria-label="${esc(etiquette)}">\n${items.map((i) => `        <li>${i}</li>`).join('\n')}\n      </ul>\n      <p class="pr-note">${note}${filtres ? SANS_JS : ''}</p>\n    </div>`;
 // Le site est anglophone : le HTML pré-rendu, celui que les moteurs lisent, porte des dates
@@ -419,9 +436,9 @@ function prerendus(valeurs) {
     nouvellesLois: nouvellesLois(bills),
     apercuBills: bloc('apercuBills', 'Recently active bills', bills.slice(0, 4).map(projet),
       `Official source: ${ASSNAT}.`),
-    newsList: bloc('newsItems', 'What’s new at the Legislative Assembly',
-      [...valeurs.newsItems].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 8)
-        .map((n) => `<span class="pr-meta">${ht(n.label || dateFr(n.date))} —</span> ${ht(n.text)}`),
+    newsList: bloc('newsItems', 'Journal of the Legislative Assembly',
+      journalMotions().slice(0, 8)
+        .map((n) => `<span class="pr-meta">${ht(dateFr(n.date))} —</span> ${ht(`${n.nomEn}, ${n.adoptee ? 'carried' : 'defeated'} (${n.pour} for, ${n.contre} against)${n.en ? `: ${n.en}` : ''}`)}`),
       `Official source: ${ASSNAT}.`),
     ministresGrid: bloc('ministers', 'The cabinet',
       valeurs.ministers.map((m) => `<b><a href="/ministres/${slugMinistre(m.name)}">${ht(m.name)}</a></b> — ${ht(m.role)} <span class="pr-meta">(${ht(m.party)})</span>`),

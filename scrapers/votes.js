@@ -292,9 +292,12 @@ async function main() {
         // « on the following division » — ou « on the following deferred division » quand la
         // Chambre a reporté le vote à plus tard (article 16 (4) du Règlement).
         const resultatPhrase = [...avant].reverse().find((p) => /on the following (deferred )?division/i.test(p)) ?? '';
-        const sujetPhrase = /Bill\s*\(No\./i.test(resultatPhrase)
-          ? resultatPhrase
-          : ([...avant].reverse().find((p) => /Bill\s*\(No\./i.test(p)) ?? '');
+        // Une motion de dépôt refusée (« that a bill intituled X be introduced ») vise un projet qui n'a pas
+        // encore de numéro : on s'arrête là. Sinon on prenait le projet déposé juste avant (26 févr. 2026 :
+        // le refus du Human Rights Code Repeal Act était attribué au projet de loi 9 ; corrigé le 28 déc.).
+        const proche = [...avant].reverse().find((p) => /Bill\s*\(No\.|\bthat a bill intituled\b/i.test(p)) ?? '';
+        const depotSansNumero = !/Bill\s*\(No\./i.test(resultatPhrase) && !/Bill\s*\(No\./i.test(proche);
+        const sujetPhrase = /Bill\s*\(No\./i.test(resultatPhrase) ? resultatPhrase : depotSansNumero ? '' : proche;
         const apres = suite.slice(i + 1).find((b) => b.type === 'p');
         const phraseApres = apres ? propre(apres.html) : '';
 
@@ -354,7 +357,7 @@ async function main() {
           stageEn: etape.en,
           billNum,
           billPrefixe,
-          billTitre: titreDe(avantBruts),
+          billTitre: billNum ? titreDe(avantBruts) : null,
           billId: null,        // rattaché plus bas, sur data/bills.json
           adoptee: resultatDe(resultatPhrase),
           unanime: /nemine contradicente/i.test(resultatPhrase),

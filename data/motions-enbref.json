@@ -1,0 +1,101 @@
+{
+ "note": "Écrit à la main à partir des procès-verbaux (Votes and Proceedings), relu avant publication. Clé : date|numéro du vote. Le texte officiel n’est pas recopié ici : on y renvoie. Une phrase ne s’affiche que si le décompte concorde.",
+ "votes": {
+  "2025-10-23|27": {
+   "pour": 5,
+   "contre": 85,
+   "nom": "Motion de Dallas Brodie",
+   "nomEn": "Motion by Dallas Brodie",
+   "fr": "Déposer un projet de loi pour interdire les reconnaissances de territoire (« Land Acknowledgement Prohibition Act »).",
+   "en": "Introduce a bill to prohibit land acknowledgements (Land Acknowledgement Prohibition Act)."
+  },
+  "2025-10-29|33": {
+   "pour": 40,
+   "contre": 48,
+   "nom": "Motion de Dallas Brodie",
+   "nomEn": "Motion by Dallas Brodie",
+   "fr": "Déposer un projet de loi sur la protection du droit de propriété (« Property Rights Protection Act »).",
+   "en": "Introduce a bill on the protection of property rights (Property Rights Protection Act)."
+  },
+  "2025-10-30|35": {
+   "pour": 37,
+   "contre": 48,
+   "nom": "Motion de Tara Armstrong",
+   "nomEn": "Motion by Tara Armstrong",
+   "fr": "Déposer un projet de loi sur le recouvrement des coûts de santé des nouvelles personnes résidentes (« New Resident Health Cost Recovery Act »).",
+   "en": "Introduce a bill on recovering the health costs of new residents (New Resident Health Cost Recovery Act)."
+  },
+  "2025-11-20|47": {
+   "pour": 3,
+   "contre": 86,
+   "nom": "Motion de Dallas Brodie",
+   "nomEn": "Motion by Dallas Brodie",
+   "fr": "Déposer un projet de loi pour abroger la loi sur la Journée nationale de la vérité et de la réconciliation (« National Day for Truth and Reconciliation Statute Repeal Act »).",
+   "en": "Introduce a bill to repeal the law on the National Day for Truth and Reconciliation (National Day for Truth and Reconciliation Statute Repeal Act)."
+  },
+  "2025-11-25|54": {
+   "pour": 15,
+   "contre": 73,
+   "nom": "Motion de Dallas Brodie",
+   "nomEn": "Motion by Dallas Brodie",
+   "fr": "Déposer un projet de loi sur l’affichage des drapeaux publics (« Public Flags Display Act »).",
+   "en": "Introduce a bill on the display of public flags (Public Flags Display Act)."
+  },
+  "2026-02-26|79": {
+   "pour": 37,
+   "contre": 50,
+   "nom": "Motion de Tara Armstrong",
+   "nomEn": "Motion by Tara Armstrong",
+   "fr": "Déposer un projet de loi pour abroger le code des droits de la personne (« Human Rights Code Repeal Act »).",
+   "en": "Introduce a bill to repeal the Human Rights Code (Human Rights Code Repeal Act)."
+  },
+  "2026-02-26|80": {
+   "pour": 46,
+   "contre": 46,
+   "nom": "Motion de procédure",
+   "nomEn": "Procedural motion",
+   "fr": "Passer à l’étude des crédits du gouvernement en comité plénier. À égalité, la présidence a tranché en faveur.",
+   "en": "Move into Committee of Supply to study government spending. With a tie, the Speaker cast the deciding vote in favour."
+  },
+  "2026-03-12|88": {
+   "pour": 38,
+   "contre": 49,
+   "nom": "Motion de Tara Armstrong",
+   "nomEn": "Motion by Tara Armstrong",
+   "fr": "Déposer un projet de loi pour ne plus financer les revendications de titre ancestral qui touchent des propriétés privées (« Defunding Aboriginal Title Claims Affecting Private Property Act »).",
+   "en": "Introduce a bill to defund Aboriginal title claims affecting private property (Defunding Aboriginal Title Claims Affecting Private Property Act)."
+  },
+  "2026-03-12|89": {
+   "pour": 36,
+   "contre": 50,
+   "nom": "Amendement à la motion 13 (Á’a:líya Warbus)",
+   "nomEn": "Amendment to Motion 13 (Á’a:líya Warbus)",
+   "fr": "Retirer de la motion 13 l’appui au pouvoir du tribunal et la liste des motifs de discrimination, pour les remplacer par la protection de « toutes les personnes » contre la haine et la discrimination.",
+   "en": "Remove from Motion 13 the support for the Tribunal’s powers and the list of grounds of discrimination and replace them with protecting “all people” from hate and discrimination."
+  },
+  "2026-03-12|90": {
+   "pour": 83,
+   "contre": 3,
+   "nom": "Motion 13 (Mike Farnworth)",
+   "nomEn": "Motion 13 (Mike Farnworth)",
+   "fr": "Affirmer l’appui de la Chambre au code des droits de la personne de la province et au tribunal qui l’applique.",
+   "en": "Affirm the House’s support for the B.C. Human Rights Code and the tribunal that enforces it."
+  },
+  "2026-04-22|102": {
+   "pour": 44,
+   "contre": 47,
+   "nom": "Motion de Trevor Halford",
+   "nomEn": "Motion by Trevor Halford",
+   "fr": "Déposer un projet de loi pour abroger la loi sur la Déclaration sur les droits des peuples autochtones (« Declaration on the Rights of Indigenous Peoples Repeal Act »).",
+   "en": "Introduce a bill to repeal the Declaration on the Rights of Indigenous Peoples Act (Declaration on the Rights of Indigenous Peoples Repeal Act)."
+  },
+  "2026-04-27|104": {
+   "pour": 45,
+   "contre": 45,
+   "nom": "Sous-amendement à la motion M 205 (Kiel Giddens)",
+   "nomEn": "Subamendment to Motion M 205 (Kiel Giddens)",
+   "fr": "Retirer d’un amendement la mention de la science fondée sur des preuves, de la vérité et réconciliation et des droits de la personne. La motion demande un cours obligatoire d’économie et de finances publiques pour les personnes nouvellement élues. À égalité, la présidence a tranché contre.",
+   "en": "Remove from an amendment the mention of evidence-based science, truth and reconciliation and human rights. The motion calls for a mandatory course on economics and public finance for newly elected members. With a tie, the Speaker cast the deciding vote against."
+  }
+ }
+}

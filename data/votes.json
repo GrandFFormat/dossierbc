@@ -9,7 +9,7 @@
   "seancesLues": 109,
   "membresDeLaLegislature": 93,
   "count": 130,
-  "rattachesAuProjet": 119,
+  "rattachesAuProjet": 118,
   "votesSansRattachement": [],
   "votesNonPublies": [],
   "votes": [
@@ -29158,12 +29158,12 @@
       "date": "2026-02-26",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260226.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260226.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
-      "billNum": 9,
+      "stage": "Motion",
+      "stageEn": "Motion",
+      "billNum": null,
       "billPrefixe": null,
-      "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
-      "billId": 4302009,
+      "billTitre": null,
+      "billId": null,
       "adoptee": false,
       "unanime": false,
       "differe": false,
@@ -29789,10 +29789,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 9",
-      "subjectEn": "Amendment — Bill 9",
-      "title": "Amendement — projet de loi 9"
+      "subject": "Motion",
+      "subjectEn": "Motion",
+      "title": "Motion"
     },
     {
       "legislature": 43,

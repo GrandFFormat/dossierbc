@@ -19,7 +19,7 @@
 // fonction de rendu tourne APRÈS chargerDonnees(), et celles dont la vue n'est pas sur la page
 // sortent immédiatement (voir les gardes en tête de chacune).
 let ministers = [], bills = [], votes = [], presences = {}, historiqueLeg = {}, deputesRaw = [],
-    deputeEmails = {}, newsItems = [], petitions = [], promises = [], stats = null, journal = [];
+    deputeEmails = {}, newsItems = [], journalMotions = [], petitions = [], promises = [], stats = null, journal = [];
 
 // Dérivés des précédents, recalculés une fois les fichiers arrivés.
 let deputes = [], deputeById = new Map(), voteById = new Map();
@@ -44,6 +44,7 @@ const _remplir = {
   deputesRaw: (v) => { deputesRaw = v; },
   deputeEmails: (v) => { deputeEmails = v; },
   newsItems: (v) => { newsItems = v; },
+  journalMotions: (v) => { journalMotions = v; },
   petitions: (v) => { petitions = v; },
   promises: (v) => { promises = v; },
   stats: (v) => { stats = v; },
@@ -261,7 +262,7 @@ const translations = {
     "h.quoideneuf": "Ce qui s'est vraiment passé",
     "kicker.journal": "Journal",
     "kicker.projets": "Projets de loi",
-    "h.quoideneuf.sub": "Du plus récent au plus ancien. Uniquement des événements du compte rendu officiel.",
+    "h.quoideneuf.sub": "Les motions mises aux voix par vote nominatif, de la plus récente à la plus ancienne. « En bref » est notre résumé. Le texte officiel est au procès-verbal.",
     "h.trouve": "Trouvez votre député",
     "h.votes": "Registre des votes",
     "hero.cta": "Explorer →",
@@ -532,7 +533,7 @@ const translations = {
     'h.compte':"Account",
     'h.trouve':"Find your MLA",
     'h.quoideneuf':"What actually happened",
-    'h.quoideneuf.sub':"Newest first. Only events from the official record.",
+    'h.quoideneuf.sub':"Motions put to a recorded vote, newest first. “In short” is our summary. The official text is in the minutes.",
     'h.lexique':"Parliamentary glossary",
     'h.lexique.sub':"To understand the rest of the site without a political science degree",
     'h.personnes':"Who's involved around the Assembly",
@@ -2837,10 +2838,17 @@ function renderNews(){
   // Pagination par JOURNÉES, pas par fenêtres de 7 jours : une seule semaine de
   // fin de session peut contenir 20 événements et remplir tout l'écran. On
   // affiche un nombre fixe de journées, comme les pétitions affichent 3 cartes.
-  const visible = newsItems.slice(0, newsShown);
-  const hasMore = newsItems.length > visible.length;
+  // Le Journal montre les motions mises aux voix (28 déc. 2026, comme DossierNBrunswick), pas les dépôts de
+  // projets de loi, déjà sous « Récemment actifs ». Sans motions, on retombe sur les événements.
+  const enJournal = journalMotions.length > 0;
+  const fil = enJournal ? journalMotions : newsItems;
+  const visible = fil.slice(0, newsShown);
+  const hasMore = fil.length > visible.length;
+  const ech = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const jourDe = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, isEn ? '1 ' : '1er ');
+  const ligneMotion = (n) => `<div class="bc-motion"><p class="bc-motion-tete">${ech(isEn ? n.nomEn : n.nom)} <span class="bc-resultat bc-resultat-${n.adoptee ? 'oui' : 'non'}">${isEn ? (n.adoptee ? 'carried' : 'defeated') : `${n.adoptee ? 'adopté' : 'rejeté'}${/amendement/i.test(n.nom.split(' ')[0]) ? '' : 'e'}`}</span> · ${n.pour} ${isEn ? 'for' : 'pour'}, ${n.contre} ${isEn ? 'against' : 'contre'}</p>${n.fr ? `<p class="bc-motion-texte"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${ech(isEn ? n.en : n.fr)}</p>` : ''}<p class="bc-motion-source"><a href="${ech(n.url)}" target="_blank" rel="noopener">${isEn ? 'Official minutes' : 'Procès-verbal officiel (en anglais)'} ↗</a></p></div>`;
   const moreBtn = isEn ? "+ Show more" : "+ Voir plus";
-  const noMore = isEn ? 'Data not yet confirmed beyond this — to be added later.' : 'Donnée manquante au-delà de cette date — à confirmer plus tard.';
+  const noMore = enJournal ? (isEn ? `The ${fil.length} most recent are shown.` : `Les ${fil.length} plus récentes sont affichées.`) : isEn ? 'Data not yet confirmed beyond this — to be added later.' : 'Donnée manquante au-delà de cette date — à confirmer plus tard.';
 
   // DISSOLUTION : sans explication, « Quoi de neuf » affichant des entrées de
   // juin donne l'impression d'un site à l'abandon. La vraie raison, c'est qu'il
@@ -2859,13 +2867,13 @@ function renderNews(){
   for(const n of visible){
     const dernier = parJour[parJour.length - 1];
     if(dernier && dernier.date === n.date) dernier.items.push(n);
-    else parJour.push({ date: n.date, label: isEn ? (n.labelEn||n.label) : n.label, items: [n] });
+    else parJour.push({ date: n.date, label: enJournal ? jourDe(n.date) : isEn ? (n.labelEn||n.label) : n.label, items: [n] });
   }
 
   document.getElementById('newsList').innerHTML = avisDissolution + parJour.map(j => `
     <div class="news-item">
       <div class="news-date">${j.label}</div>
-      <div class="news-body">${j.items.map(n => `<p>${isEn ? (n.textEn||n.text) : n.text}</p>`).join('')}</div>
+      <div class="news-body">${j.items.map(n => enJournal ? ligneMotion(n) : `<p>${isEn ? (n.textEn||n.text) : n.text}</p>`).join('')}</div>
     </div>
   `).join('') + (hasMore ? `<button class="bill-more" style="margin-top:14px; border:none; cursor:pointer;" onclick="loadMoreNews()">${moreBtn}</button>` : `<div class="no-results">${noMore}</div>`);
 }
