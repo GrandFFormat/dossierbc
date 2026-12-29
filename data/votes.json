@@ -2,14 +2,14 @@
   "legislature": 43,
   "source": "https://api.lims.leg.bc.ca/pdms/votes-and-proceedings/43rd2nd",
   "pageOfficielle": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament",
-  "scrapedAt": "2026-12-29T00:10:58.184Z",
+  "scrapedAt": "2026-12-29T02:39:12.308Z",
   "note": "Votes nominatifs (divisions) lus dans les procès-verbaux de l'Assemblée législative de la Colombie-Britannique. La plupart des décisions se prennent de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ». La présidence ne vote pas, sauf pour départager une égalité.",
   "noteControle": "L'Assemblée ne publie pas de compte des divisions d'une session. Trois contrôles tiennent sur ce qu'elle publie : le total annoncé par chaque tableau, le rattachement de chaque nom à une seule personne, et le nombre de votants comparé au nombre de sièges. Les écarts sont listés dans votesNonPublies.",
   "seancesPubliees": 109,
   "seancesLues": 109,
   "membresDeLaLegislature": 93,
   "count": 130,
-  "rattachesAuProjet": 118,
+  "rattachesAuProjet": 111,
   "votesSansRattachement": [],
   "votesNonPublies": [],
   "votes": [
@@ -1414,8 +1414,8 @@
       "date": "2025-05-12",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v250512.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v250512.htm",
-      "stage": "Deuxième lecture",
-      "stageEn": "Second reading",
+      "stage": "Motion",
+      "stageEn": "Motion",
       "billNum": 214,
       "billPrefixe": "M",
       "billTitre": "Firefighters’ Health Act",
@@ -2073,9 +2073,9 @@
       "contre": [],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Deuxième lecture — projet de loi M 214",
-      "subjectEn": "Second reading — Bill M 214",
-      "title": "Deuxième lecture — projet de loi M 214"
+      "subject": "Motion — projet de loi M 214",
+      "subjectEn": "Motion — Bill M 214",
+      "title": "Motion — projet de loi M 214"
     },
     {
       "legislature": 43,
@@ -6596,10 +6596,10 @@
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251008.htm",
       "stage": "Motion",
       "stageEn": "Motion",
-      "billNum": 24,
+      "billNum": null,
       "billPrefixe": null,
-      "billTitre": "Vaping Product Damages and Health Care Costs Recovery Act",
-      "billId": 4301024,
+      "billTitre": null,
+      "billId": null,
       "adoptee": false,
       "unanime": false,
       "differe": false,
@@ -7232,10 +7232,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Motion — projet de loi 24",
-      "subjectEn": "Motion — Bill 24",
-      "title": "Motion — projet de loi 24"
+      "subject": "Motion",
+      "subjectEn": "Motion",
+      "title": "Motion"
     },
     {
       "legislature": 43,
@@ -7246,8 +7245,8 @@
       "date": "2025-10-09",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251009.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251009.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 17,
       "billPrefixe": null,
       "billTitre": "Intimate Images Protection Statutes Amendment Act, 2025",
@@ -7877,9 +7876,9 @@
       "contre": [],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 17",
-      "subjectEn": "Amendment — Bill 17",
-      "title": "Amendement — projet de loi 17"
+      "subject": "Deuxième lecture — projet de loi 17",
+      "subjectEn": "Second reading — Bill 17",
+      "title": "Deuxième lecture — projet de loi 17"
     },
     {
       "legislature": 43,
@@ -7890,8 +7889,8 @@
       "date": "2025-10-09",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251009.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251009.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 12,
       "billPrefixe": null,
       "billTitre": "Motor Vehicle Amendment Act, 2025",
@@ -8507,9 +8506,9 @@
       "contre": [],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 12",
-      "subjectEn": "Amendment — Bill 12",
-      "title": "Amendement — projet de loi 12"
+      "subject": "Deuxième lecture — projet de loi 12",
+      "subjectEn": "Second reading — Bill 12",
+      "title": "Deuxième lecture — projet de loi 12"
     },
     {
       "legislature": 43,
@@ -12569,8 +12568,8 @@
       "date": "2025-10-29",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251029.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251029.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 31,
       "billPrefixe": null,
       "billTitre": "Energy Statutes Amendment Act, 2025",
@@ -13222,9 +13221,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 31",
-      "subjectEn": "Amendment — Bill 31",
-      "title": "Amendement — projet de loi 31"
+      "subject": "Deuxième lecture — projet de loi 31",
+      "subjectEn": "Second reading — Bill 31",
+      "title": "Deuxième lecture — projet de loi 31"
     },
     {
       "legislature": 43,
@@ -13865,8 +13864,8 @@
       "date": "2025-10-30",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251030.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251030.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 30,
       "billPrefixe": null,
       "billTitre": "Employment Standards (Serious Illness or Injury Leave) Amendment Act, 2025",
@@ -14469,9 +14468,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 30",
-      "subjectEn": "Amendment — Bill 30",
-      "title": "Amendement — projet de loi 30"
+      "subject": "Deuxième lecture — projet de loi 30",
+      "subjectEn": "Second reading — Bill 30",
+      "title": "Deuxième lecture — projet de loi 30"
     },
     {
       "legislature": 43,
@@ -15452,8 +15451,8 @@
       "date": "2025-11-18",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251118.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251118.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 25,
       "billPrefixe": null,
       "billTitre": "Housing and Municipal Affairs Statutes Amendment Act, 2025",
@@ -16119,9 +16118,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 25",
-      "subjectEn": "Amendment — Bill 25",
-      "title": "Amendement — projet de loi 25"
+      "subject": "Deuxième lecture — projet de loi 25",
+      "subjectEn": "Second reading — Bill 25",
+      "title": "Deuxième lecture — projet de loi 25"
     },
     {
       "legislature": 43,
@@ -19075,8 +19074,8 @@
       "date": "2025-11-25",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251125.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251125.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 32,
       "billPrefixe": null,
       "billTitre": "Mental Health Amendment Act (No. 2), 2025",
@@ -19742,9 +19741,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 32",
-      "subjectEn": "Amendment — Bill 32",
-      "title": "Amendement — projet de loi 32"
+      "subject": "Deuxième lecture — projet de loi 32",
+      "subjectEn": "Second reading — Bill 32",
+      "title": "Deuxième lecture — projet de loi 32"
     },
     {
       "legislature": 43,
@@ -22150,8 +22149,8 @@
       "date": "2025-12-01",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251201.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251201.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Motion",
+      "stageEn": "Motion",
       "billNum": 219,
       "billPrefixe": "M",
       "billTitre": "Health Authorities Amendment Act, 2025",
@@ -22789,9 +22788,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi M 219",
-      "subjectEn": "Amendment — Bill M 219",
-      "title": "Amendement — projet de loi M 219"
+      "subject": "Motion — projet de loi M 219",
+      "subjectEn": "Motion — Bill M 219",
+      "title": "Motion — projet de loi M 219"
     },
     {
       "legislature": 43,
@@ -23004,7 +23003,7 @@
       "stageEn": "Amendment",
       "billNum": 32,
       "billPrefixe": null,
-      "billTitre": null,
+      "billTitre": "Mental Health Amendment Act (No. 2), 2025",
       "billId": 4301032,
       "adoptee": false,
       "unanime": false,
@@ -23758,8 +23757,8 @@
       "date": "2025-12-02",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/1st-session/file/v251202.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd1st/votes/v251202.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 219,
       "billPrefixe": "M",
       "billTitre": "Health Authorities Amendment Act, 2025",
@@ -24418,9 +24417,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi M 219",
-      "subjectEn": "Amendment — Bill M 219",
-      "title": "Amendement — projet de loi M 219"
+      "subject": "Deuxième lecture — projet de loi M 219",
+      "subjectEn": "Second reading — Bill M 219",
+      "title": "Deuxième lecture — projet de loi M 219"
     },
     {
       "legislature": 43,
@@ -27882,12 +27881,12 @@
       "date": "2026-02-19",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260219.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260219.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
-      "billNum": 6,
+      "stage": "Motion",
+      "stageEn": "Motion",
+      "billNum": null,
       "billPrefixe": null,
-      "billTitre": "Motor Vehicle Amendment Act, 2026",
-      "billId": 4302006,
+      "billTitre": null,
+      "billId": null,
       "adoptee": false,
       "unanime": false,
       "differe": false,
@@ -28513,10 +28512,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 6",
-      "subjectEn": "Amendment — Bill 6",
-      "title": "Amendement — projet de loi 6"
+      "subject": "Motion",
+      "subjectEn": "Motion",
+      "title": "Motion"
     },
     {
       "legislature": 43,
@@ -28527,8 +28525,8 @@
       "date": "2026-02-23",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260223.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260223.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 226,
       "billPrefixe": "M",
       "billTitre": "Motor Vehicle Amendment Act (No. 2), 2025",
@@ -29145,9 +29143,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi M 226",
-      "subjectEn": "Amendment — Bill M 226",
-      "title": "Amendement — projet de loi M 226"
+      "subject": "Deuxième lecture — projet de loi M 226",
+      "subjectEn": "Second reading — Bill M 226",
+      "title": "Deuxième lecture — projet de loi M 226"
     },
     {
       "legislature": 43,
@@ -35353,12 +35351,12 @@
       "date": "2026-03-30",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260330.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260330.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
-      "billNum": 214,
-      "billPrefixe": "M",
-      "billTitre": "Firefighters’ Health Act",
-      "billId": 4302214,
+      "stage": "Motion",
+      "stageEn": "Motion",
+      "billNum": null,
+      "billPrefixe": null,
+      "billTitre": null,
+      "billId": null,
       "adoptee": true,
       "unanime": false,
       "differe": false,
@@ -35998,10 +35996,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi M 214",
-      "subjectEn": "Amendment — Bill M 214",
-      "title": "Amendement — projet de loi M 214"
+      "subject": "Motion",
+      "subjectEn": "Motion",
+      "title": "Motion"
     },
     {
       "legislature": 43,
@@ -36012,16 +36009,16 @@
       "date": "2026-03-31",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260331.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260331.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
-      "billNum": 15,
+      "stage": "Motion",
+      "stageEn": "Motion",
+      "billNum": null,
       "billPrefixe": null,
-      "billTitre": "Environmental Assessment Amendment Act, 2026",
-      "billId": 4302015,
+      "billTitre": null,
+      "billId": null,
       "adoptee": false,
       "unanime": false,
       "differe": false,
-      "motion": null,
+      "motion": "M 203",
       "tranchePresidence": false,
       "section": null,
       "totals": {
@@ -36671,10 +36668,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 15",
-      "subjectEn": "Amendment — Bill 15",
-      "title": "Amendement — projet de loi 15"
+      "subject": "Motion — motion M 203",
+      "subjectEn": "Motion — Motion M 203",
+      "title": "Motion — motion M 203"
     },
     {
       "legislature": 43,
@@ -37365,8 +37361,8 @@
       "date": "2026-04-01",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260401.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260401.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Troisième lecture",
+      "stageEn": "Third reading",
       "billNum": 6,
       "billPrefixe": null,
       "billTitre": "Motor Vehicle Amendment Act, 2026",
@@ -38031,9 +38027,9 @@
       "contre": [],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 6",
-      "subjectEn": "Amendment — Bill 6",
-      "title": "Amendement — projet de loi 6"
+      "subject": "Troisième lecture — projet de loi 6",
+      "subjectEn": "Third reading — Bill 6",
+      "title": "Troisième lecture — projet de loi 6"
     },
     {
       "legislature": 43,
@@ -38809,8 +38805,8 @@
       "date": "2026-04-13",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260413.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260413.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Présentation",
+      "stageEn": "Introduction",
       "billNum": 241,
       "billPrefixe": "M",
       "billTitre": "Interpretation Amendment Act, 2026",
@@ -39475,9 +39471,9 @@
       "contre": [],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi M 241",
-      "subjectEn": "Amendment — Bill M 241",
-      "title": "Amendement — projet de loi M 241"
+      "subject": "Présentation — projet de loi M 241",
+      "subjectEn": "Introduction — Bill M 241",
+      "title": "Présentation — projet de loi M 241"
     },
     {
       "legislature": 43,
@@ -42371,7 +42367,7 @@
       "adoptee": false,
       "unanime": false,
       "differe": false,
-      "motion": null,
+      "motion": "M 205",
       "tranchePresidence": true,
       "section": null,
       "totals": {
@@ -43014,9 +43010,9 @@
         }
       ],
       "abstentions": [],
-      "subject": "Sous-amendement",
-      "subjectEn": "Subamendment",
-      "title": "Sous-amendement"
+      "subject": "Sous-amendement — motion M 205",
+      "subjectEn": "Subamendment — Motion M 205",
+      "title": "Sous-amendement — motion M 205"
     },
     {
       "legislature": 43,
@@ -43899,14 +43895,14 @@
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260504.htm",
       "stage": "Amendement",
       "stageEn": "Amendment",
-      "billNum": 217,
-      "billPrefixe": "M",
-      "billTitre": "Dashboard Cameras in Commercial Vehicles Act",
-      "billId": 4302217,
+      "billNum": null,
+      "billPrefixe": null,
+      "billTitre": null,
+      "billId": null,
       "adoptee": true,
       "unanime": false,
       "differe": false,
-      "motion": null,
+      "motion": "M 205",
       "tranchePresidence": false,
       "section": null,
       "totals": {
@@ -44556,10 +44552,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi M 217",
-      "subjectEn": "Amendment — Bill M 217",
-      "title": "Amendement — projet de loi M 217"
+      "subject": "Amendement — motion M 205",
+      "subjectEn": "Amendment — Motion M 205",
+      "title": "Amendement — motion M 205"
     },
     {
       "legislature": 43,
@@ -44570,8 +44565,8 @@
       "date": "2026-05-06",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260506.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260506.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Motion",
+      "stageEn": "Motion",
       "billNum": 9,
       "billPrefixe": null,
       "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
@@ -45216,9 +45211,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 9",
-      "subjectEn": "Amendment — Bill 9",
-      "title": "Amendement — projet de loi 9"
+      "subject": "Motion — projet de loi 9",
+      "subjectEn": "Motion — Bill 9",
+      "title": "Motion — projet de loi 9"
     },
     {
       "legislature": 43,
@@ -45895,672 +45890,6 @@
       "date": "2026-05-06",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260506.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260506.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
-      "billNum": 9,
-      "billPrefixe": null,
-      "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
-      "billId": 4302009,
-      "adoptee": true,
-      "unanime": false,
-      "differe": false,
-      "motion": null,
-      "tranchePresidence": false,
-      "section": null,
-      "totals": {
-        "pour": 48,
-        "contre": 42,
-        "abstentions": null
-      },
-      "pour": [
-        {
-          "assnatId": 47,
-          "lastName": "Lore",
-          "riding": "Victoria-Beacon Hill",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 366,
-          "lastName": "Blatherwick",
-          "riding": "Coquitlam-Maillardville",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 405,
-          "lastName": "Dhir",
-          "riding": "Vancouver-Langara",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 67,
-          "lastName": "Routledge",
-          "riding": "Burnaby North",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 14,
-          "lastName": "Chant",
-          "riding": "North Vancouver-Seymour",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 368,
-          "lastName": "Toporowski",
-          "riding": "Cowichan Valley",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 2,
-          "lastName": "Anderson",
-          "riding": "Kootenay Central",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 390,
-          "lastName": "Neill",
-          "riding": "Powell River-Sunshine Coast",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 56,
-          "lastName": "Osborne",
-          "riding": "Mid Island-Pacific Rim",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 12,
-          "lastName": "Brar",
-          "riding": "Surrey-Fleetwood",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 409,
-          "lastName": "Krieger",
-          "riding": "Victoria-Swan Lake",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 384,
-          "lastName": "Davidson",
-          "riding": "North Coast-Haida Gwaii",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 58,
-          "lastName": "Parmar",
-          "riding": "Langford-Highlands",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 402,
-          "lastName": "Sunner",
-          "riding": "Surrey-Newton",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 8,
-          "lastName": "Beare",
-          "riding": "Maple Ridge-Pitt Meadows",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 37,
-          "lastName": "Greene",
-          "riding": "Richmond-Steveston",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 147,
-          "lastName": "Wickens",
-          "riding": "Coquitlam-Burke Mountain",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 41,
-          "lastName": "Kang",
-          "riding": "Burnaby Centre",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 9,
-          "lastName": "Begg",
-          "riding": "Surrey-Guildford",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 360,
-          "lastName": "Arora",
-          "riding": "Burnaby East",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 378,
-          "lastName": "Higginson",
-          "riding": "Ladysmith-Oceanside",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 71,
-          "lastName": "Sandhu",
-          "riding": "Vernon-Lumby",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 372,
-          "lastName": "Lajeunesse",
-          "riding": "Juan de Fuca-Malahat",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 361,
-          "lastName": "Choi",
-          "riding": "Burnaby South-Metrotown",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 370,
-          "lastName": "Rotchford",
-          "riding": "Esquimalt-Colwood",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 31,
-          "lastName": "Elmore",
-          "riding": "Vancouver-Kensington",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 60,
-          "lastName": "Phillip",
-          "riding": "Vancouver-Strathcona",
-          "party": "BC NDP",
-          "ancien": true
-        },
-        {
-          "assnatId": 61,
-          "lastName": "Popham",
-          "riding": "Saanich South",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 26,
-          "lastName": "Dix",
-          "riding": "Vancouver-Renfrew",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 72,
-          "lastName": "Sharma",
-          "riding": "Vancouver-Hastings",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 33,
-          "lastName": "Farnworth",
-          "riding": "Port Coquitlam",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 30,
-          "lastName": "Eby",
-          "riding": "Vancouver-Point Grey",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 5,
-          "lastName": "Bailey",
-          "riding": "Vancouver-South Granville",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 40,
-          "lastName": "Kahlon",
-          "riding": "Delta North",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 13,
-          "lastName": "Chandra Herbert",
-          "riding": "Vancouver-West End",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 86,
-          "lastName": "Whiteside",
-          "riding": "New Westminster-Coquitlam",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 406,
-          "lastName": "Boyle",
-          "riding": "Vancouver-Little Mountain",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 48,
-          "lastName": "Ma",
-          "riding": "North Vancouver-Lonsdale",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 408,
-          "lastName": "Yung",
-          "riding": "Vancouver-Yaletown",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 49,
-          "lastName": "Malcolmson",
-          "riding": "Nanaimo-Gabriola Island",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 386,
-          "lastName": "Gibson",
-          "riding": "Oak Bay-Gordon Head",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 36,
-          "lastName": "Glumac",
-          "riding": "Port Moody-Burquitlam",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 399,
-          "lastName": "Shah",
-          "riding": "Surrey City Centre",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 383,
-          "lastName": "Anderson",
-          "riding": "Nanaimo-Lantzville",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 17,
-          "lastName": "Chow",
-          "riding": "Vancouver-Fraserview",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 376,
-          "lastName": "Morissette",
-          "riding": "Kootenay-Monashee",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 389,
-          "lastName": "Boultbee",
-          "riding": "Penticton-Summerland",
-          "party": "NDP",
-          "ancien": false
-        },
-        {
-          "assnatId": 82,
-          "lastName": "Sturko",
-          "riding": "Surrey-Cloverdale",
-          "party": "IND",
-          "ancien": false
-        }
-      ],
-      "contre": [
-        {
-          "assnatId": 412,
-          "lastName": "Loewen",
-          "riding": "Kelowna Centre",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 385,
-          "lastName": "Kindy",
-          "riding": "North Island",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 52,
-          "lastName": "Milobar",
-          "riding": "Kamloops Centre",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 363,
-          "lastName": "Warbus",
-          "riding": "Chilliwack-Cultus Lake",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 38,
-          "lastName": "Halford",
-          "riding": "Surrey-White Rock",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 398,
-          "lastName": "Rattée",
-          "riding": "Skeena",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 85,
-          "lastName": "Wat",
-          "riding": "Richmond-Bridgeport",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 395,
-          "lastName": "Kooner",
-          "riding": "Richmond-Queensborough",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 7,
-          "lastName": "Banman",
-          "riding": "Abbotsford South",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 359,
-          "lastName": "Hartwell",
-          "riding": "Bulkley Valley-Stikine",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 388,
-          "lastName": "Neufeld",
-          "riding": "Peace River South",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 380,
-          "lastName": "Van Popta",
-          "riding": "Langley-Walnut Grove",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 375,
-          "lastName": "Dew",
-          "riding": "Kelowna-Mission",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 392,
-          "lastName": "Clare",
-          "riding": "Prince George-North Cariboo",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 357,
-          "lastName": "Neufeld",
-          "riding": "Abbotsford West",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 358,
-          "lastName": "Wilson",
-          "riding": "Boundary-Similkameen",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 364,
-          "lastName": "McInnis",
-          "riding": "Columbia River-Revelstoke",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 59,
-          "lastName": "Paton",
-          "riding": "Delta South",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 367,
-          "lastName": "Day",
-          "riding": "Courtenay-Comox",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 379,
-          "lastName": "Bhangu",
-          "riding": "Langley-Abbotsford",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 381,
-          "lastName": "Toor",
-          "riding": "Langley-Willowbrook",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 404,
-          "lastName": "Hepner",
-          "riding": "Surrey-Serpentine River",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 391,
-          "lastName": "Giddens",
-          "riding": "Prince George-Mackenzie",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 400,
-          "lastName": "Dhaliwal",
-          "riding": "Surrey North",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 410,
-          "lastName": "McCall",
-          "riding": "West Kelowna-Peachland",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 362,
-          "lastName": "Maahs",
-          "riding": "Chilliwack North",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 411,
-          "lastName": "Block",
-          "riding": "West Vancouver-Capilano",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 373,
-          "lastName": "Stamer",
-          "riding": "Kamloops-North Thompson",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 356,
-          "lastName": "Gasper",
-          "riding": "Abbotsford-Mission",
-          "party": "Conservative Party of British Columbia",
-          "ancien": true
-        },
-        {
-          "assnatId": 382,
-          "lastName": "Mok",
-          "riding": "Maple Ridge East",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 377,
-          "lastName": "Davis",
-          "riding": "Kootenay-Rockies",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 397,
-          "lastName": "Williams",
-          "riding": "Salmon Arm-Shuswap",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 401,
-          "lastName": "Chapman",
-          "riding": "Surrey South",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 393,
-          "lastName": "Bird",
-          "riding": "Prince George-Valemount",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 27,
-          "lastName": "Doerkson",
-          "riding": "Cariboo-Chilcotin",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 371,
-          "lastName": "Luck",
-          "riding": "Fraser-Nicola",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 403,
-          "lastName": "Tepper",
-          "riding": "Surrey-Panorama",
-          "party": "CON",
-          "ancien": false
-        },
-        {
-          "assnatId": 355,
-          "lastName": "Valeriote",
-          "riding": "West Vancouver-Sea to Sky",
-          "party": "VERT",
-          "ancien": false
-        },
-        {
-          "assnatId": 396,
-          "lastName": "Botterell",
-          "riding": "Saanich North and the Islands",
-          "party": "VERT",
-          "ancien": false
-        },
-        {
-          "assnatId": 394,
-          "lastName": "Chan",
-          "riding": "Richmond Centre",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 374,
-          "lastName": "Armstrong",
-          "riding": "Kelowna-Lake Country-Coldstream",
-          "party": "IND",
-          "ancien": false
-        },
-        {
-          "assnatId": 387,
-          "lastName": "Kealy",
-          "riding": "Peace River North",
-          "party": "IND",
-          "ancien": false
-        }
-      ],
-      "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 9",
-      "subjectEn": "Amendment — Bill 9",
-      "title": "Amendement — projet de loi 9"
-    },
-    {
-      "legislature": 43,
-      "session": 2,
-      "num": 112,
-      "seance": "v260506.htm",
-      "rangDansLaSeance": 4,
-      "date": "2026-05-06",
-      "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260506.htm",
-      "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260506.htm",
       "stage": "Deuxième lecture",
       "stageEn": "Second reading",
       "billNum": 9,
@@ -47221,9 +46550,9 @@
     {
       "legislature": 43,
       "session": 2,
-      "num": 113,
+      "num": 112,
       "seance": "v260506.htm",
-      "rangDansLaSeance": 5,
+      "rangDansLaSeance": 4,
       "date": "2026-05-06",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260506.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260506.htm",
@@ -47231,8 +46560,674 @@
       "stageEn": "Motion",
       "billNum": 9,
       "billPrefixe": null,
-      "billTitre": null,
+      "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
       "billId": 4302009,
+      "adoptee": true,
+      "unanime": false,
+      "differe": false,
+      "motion": null,
+      "tranchePresidence": false,
+      "section": null,
+      "totals": {
+        "pour": 48,
+        "contre": 42,
+        "abstentions": null
+      },
+      "pour": [
+        {
+          "assnatId": 47,
+          "lastName": "Lore",
+          "riding": "Victoria-Beacon Hill",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 366,
+          "lastName": "Blatherwick",
+          "riding": "Coquitlam-Maillardville",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 405,
+          "lastName": "Dhir",
+          "riding": "Vancouver-Langara",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 67,
+          "lastName": "Routledge",
+          "riding": "Burnaby North",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 14,
+          "lastName": "Chant",
+          "riding": "North Vancouver-Seymour",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 368,
+          "lastName": "Toporowski",
+          "riding": "Cowichan Valley",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 2,
+          "lastName": "Anderson",
+          "riding": "Kootenay Central",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 390,
+          "lastName": "Neill",
+          "riding": "Powell River-Sunshine Coast",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 56,
+          "lastName": "Osborne",
+          "riding": "Mid Island-Pacific Rim",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 12,
+          "lastName": "Brar",
+          "riding": "Surrey-Fleetwood",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 409,
+          "lastName": "Krieger",
+          "riding": "Victoria-Swan Lake",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 384,
+          "lastName": "Davidson",
+          "riding": "North Coast-Haida Gwaii",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 58,
+          "lastName": "Parmar",
+          "riding": "Langford-Highlands",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 402,
+          "lastName": "Sunner",
+          "riding": "Surrey-Newton",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 8,
+          "lastName": "Beare",
+          "riding": "Maple Ridge-Pitt Meadows",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 37,
+          "lastName": "Greene",
+          "riding": "Richmond-Steveston",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 147,
+          "lastName": "Wickens",
+          "riding": "Coquitlam-Burke Mountain",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 41,
+          "lastName": "Kang",
+          "riding": "Burnaby Centre",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 9,
+          "lastName": "Begg",
+          "riding": "Surrey-Guildford",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 360,
+          "lastName": "Arora",
+          "riding": "Burnaby East",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 378,
+          "lastName": "Higginson",
+          "riding": "Ladysmith-Oceanside",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 71,
+          "lastName": "Sandhu",
+          "riding": "Vernon-Lumby",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 372,
+          "lastName": "Lajeunesse",
+          "riding": "Juan de Fuca-Malahat",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 361,
+          "lastName": "Choi",
+          "riding": "Burnaby South-Metrotown",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 370,
+          "lastName": "Rotchford",
+          "riding": "Esquimalt-Colwood",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 31,
+          "lastName": "Elmore",
+          "riding": "Vancouver-Kensington",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 60,
+          "lastName": "Phillip",
+          "riding": "Vancouver-Strathcona",
+          "party": "BC NDP",
+          "ancien": true
+        },
+        {
+          "assnatId": 61,
+          "lastName": "Popham",
+          "riding": "Saanich South",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 26,
+          "lastName": "Dix",
+          "riding": "Vancouver-Renfrew",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 72,
+          "lastName": "Sharma",
+          "riding": "Vancouver-Hastings",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 33,
+          "lastName": "Farnworth",
+          "riding": "Port Coquitlam",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 30,
+          "lastName": "Eby",
+          "riding": "Vancouver-Point Grey",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 5,
+          "lastName": "Bailey",
+          "riding": "Vancouver-South Granville",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 40,
+          "lastName": "Kahlon",
+          "riding": "Delta North",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 13,
+          "lastName": "Chandra Herbert",
+          "riding": "Vancouver-West End",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 86,
+          "lastName": "Whiteside",
+          "riding": "New Westminster-Coquitlam",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 406,
+          "lastName": "Boyle",
+          "riding": "Vancouver-Little Mountain",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 48,
+          "lastName": "Ma",
+          "riding": "North Vancouver-Lonsdale",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 408,
+          "lastName": "Yung",
+          "riding": "Vancouver-Yaletown",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 49,
+          "lastName": "Malcolmson",
+          "riding": "Nanaimo-Gabriola Island",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 386,
+          "lastName": "Gibson",
+          "riding": "Oak Bay-Gordon Head",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 36,
+          "lastName": "Glumac",
+          "riding": "Port Moody-Burquitlam",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 399,
+          "lastName": "Shah",
+          "riding": "Surrey City Centre",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 383,
+          "lastName": "Anderson",
+          "riding": "Nanaimo-Lantzville",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 17,
+          "lastName": "Chow",
+          "riding": "Vancouver-Fraserview",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 376,
+          "lastName": "Morissette",
+          "riding": "Kootenay-Monashee",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 389,
+          "lastName": "Boultbee",
+          "riding": "Penticton-Summerland",
+          "party": "NDP",
+          "ancien": false
+        },
+        {
+          "assnatId": 82,
+          "lastName": "Sturko",
+          "riding": "Surrey-Cloverdale",
+          "party": "IND",
+          "ancien": false
+        }
+      ],
+      "contre": [
+        {
+          "assnatId": 412,
+          "lastName": "Loewen",
+          "riding": "Kelowna Centre",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 385,
+          "lastName": "Kindy",
+          "riding": "North Island",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 52,
+          "lastName": "Milobar",
+          "riding": "Kamloops Centre",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 363,
+          "lastName": "Warbus",
+          "riding": "Chilliwack-Cultus Lake",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 38,
+          "lastName": "Halford",
+          "riding": "Surrey-White Rock",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 398,
+          "lastName": "Rattée",
+          "riding": "Skeena",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 85,
+          "lastName": "Wat",
+          "riding": "Richmond-Bridgeport",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 395,
+          "lastName": "Kooner",
+          "riding": "Richmond-Queensborough",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 7,
+          "lastName": "Banman",
+          "riding": "Abbotsford South",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 359,
+          "lastName": "Hartwell",
+          "riding": "Bulkley Valley-Stikine",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 388,
+          "lastName": "Neufeld",
+          "riding": "Peace River South",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 380,
+          "lastName": "Van Popta",
+          "riding": "Langley-Walnut Grove",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 375,
+          "lastName": "Dew",
+          "riding": "Kelowna-Mission",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 392,
+          "lastName": "Clare",
+          "riding": "Prince George-North Cariboo",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 357,
+          "lastName": "Neufeld",
+          "riding": "Abbotsford West",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 358,
+          "lastName": "Wilson",
+          "riding": "Boundary-Similkameen",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 364,
+          "lastName": "McInnis",
+          "riding": "Columbia River-Revelstoke",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 59,
+          "lastName": "Paton",
+          "riding": "Delta South",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 367,
+          "lastName": "Day",
+          "riding": "Courtenay-Comox",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 379,
+          "lastName": "Bhangu",
+          "riding": "Langley-Abbotsford",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 381,
+          "lastName": "Toor",
+          "riding": "Langley-Willowbrook",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 404,
+          "lastName": "Hepner",
+          "riding": "Surrey-Serpentine River",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 391,
+          "lastName": "Giddens",
+          "riding": "Prince George-Mackenzie",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 400,
+          "lastName": "Dhaliwal",
+          "riding": "Surrey North",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 410,
+          "lastName": "McCall",
+          "riding": "West Kelowna-Peachland",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 362,
+          "lastName": "Maahs",
+          "riding": "Chilliwack North",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 411,
+          "lastName": "Block",
+          "riding": "West Vancouver-Capilano",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 373,
+          "lastName": "Stamer",
+          "riding": "Kamloops-North Thompson",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 356,
+          "lastName": "Gasper",
+          "riding": "Abbotsford-Mission",
+          "party": "Conservative Party of British Columbia",
+          "ancien": true
+        },
+        {
+          "assnatId": 382,
+          "lastName": "Mok",
+          "riding": "Maple Ridge East",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 377,
+          "lastName": "Davis",
+          "riding": "Kootenay-Rockies",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 397,
+          "lastName": "Williams",
+          "riding": "Salmon Arm-Shuswap",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 401,
+          "lastName": "Chapman",
+          "riding": "Surrey South",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 393,
+          "lastName": "Bird",
+          "riding": "Prince George-Valemount",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 27,
+          "lastName": "Doerkson",
+          "riding": "Cariboo-Chilcotin",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 371,
+          "lastName": "Luck",
+          "riding": "Fraser-Nicola",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 403,
+          "lastName": "Tepper",
+          "riding": "Surrey-Panorama",
+          "party": "CON",
+          "ancien": false
+        },
+        {
+          "assnatId": 355,
+          "lastName": "Valeriote",
+          "riding": "West Vancouver-Sea to Sky",
+          "party": "VERT",
+          "ancien": false
+        },
+        {
+          "assnatId": 396,
+          "lastName": "Botterell",
+          "riding": "Saanich North and the Islands",
+          "party": "VERT",
+          "ancien": false
+        },
+        {
+          "assnatId": 394,
+          "lastName": "Chan",
+          "riding": "Richmond Centre",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 374,
+          "lastName": "Armstrong",
+          "riding": "Kelowna-Lake Country-Coldstream",
+          "party": "IND",
+          "ancien": false
+        },
+        {
+          "assnatId": 387,
+          "lastName": "Kealy",
+          "riding": "Peace River North",
+          "party": "IND",
+          "ancien": false
+        }
+      ],
+      "abstentions": [],
+      "billRattachementDeduit": false,
+      "subject": "Motion — projet de loi 9",
+      "subjectEn": "Motion — Bill 9",
+      "title": "Motion — projet de loi 9"
+    },
+    {
+      "legislature": 43,
+      "session": 2,
+      "num": 113,
+      "seance": "v260506.htm",
+      "rangDansLaSeance": 5,
+      "date": "2026-05-06",
+      "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260506.htm",
+      "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260506.htm",
+      "stage": "Ajournement",
+      "stageEn": "Adjournment",
+      "billNum": null,
+      "billPrefixe": null,
+      "billTitre": null,
+      "billId": null,
       "adoptee": true,
       "unanime": false,
       "differe": false,
@@ -47879,10 +47874,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": true,
-      "subject": "Motion — projet de loi 9",
-      "subjectEn": "Motion — Bill 9",
-      "title": "Motion — projet de loi 9"
+      "subject": "Ajournement",
+      "subjectEn": "Adjournment",
+      "title": "Ajournement"
     },
     {
       "legislature": 43,
@@ -47893,8 +47887,8 @@
       "date": "2026-05-19",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260519.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260519.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Motion",
+      "stageEn": "Motion",
       "billNum": 9,
       "billPrefixe": null,
       "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
@@ -48546,9 +48540,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 9",
-      "subjectEn": "Amendment — Bill 9",
-      "title": "Amendement — projet de loi 9"
+      "subject": "Motion — projet de loi 9",
+      "subjectEn": "Motion — Bill 9",
+      "title": "Motion — projet de loi 9"
     },
     {
       "legislature": 43,
@@ -49345,8 +49339,8 @@
       "date": "2026-05-20",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260520.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260520.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Deuxième lecture",
+      "stageEn": "Second reading",
       "billNum": 20,
       "billPrefixe": null,
       "billTitre": "K’ómoks Treaty Act",
@@ -49998,9 +49992,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 20",
-      "subjectEn": "Amendment — Bill 20",
-      "title": "Amendement — projet de loi 20"
+      "subject": "Deuxième lecture — projet de loi 20",
+      "subjectEn": "Second reading — Bill 20",
+      "title": "Deuxième lecture — projet de loi 20"
     },
     {
       "legislature": 43,
@@ -51108,12 +51102,12 @@
       "date": "2026-05-25",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260525.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260525.htm",
-      "stage": "Comité",
-      "stageEn": "Committee",
-      "billNum": 20,
+      "stage": "Motion",
+      "stageEn": "Motion",
+      "billNum": null,
       "billPrefixe": null,
-      "billTitre": "K’ómoks Treaty Act",
-      "billId": 4302020,
+      "billTitre": null,
+      "billId": null,
       "adoptee": true,
       "unanime": false,
       "differe": false,
@@ -51746,10 +51740,9 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": false,
-      "subject": "Comité — projet de loi 20",
-      "subjectEn": "Committee — Bill 20",
-      "title": "Comité — projet de loi 20"
+      "subject": "Motion — motion M 205",
+      "subjectEn": "Motion — Motion M 205",
+      "title": "Motion — motion M 205"
     },
     {
       "legislature": 43,
@@ -53417,8 +53410,8 @@
       "date": "2026-05-28",
       "url": "https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/file/v260528.htm",
       "sourceApi": "https://api.lims.leg.bc.ca/pdms/ldp/43rd2nd/votes/v260528.htm",
-      "stage": "Amendement",
-      "stageEn": "Amendment",
+      "stage": "Troisième lecture",
+      "stageEn": "Third reading",
       "billNum": 9,
       "billPrefixe": null,
       "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
@@ -54084,9 +54077,9 @@
       ],
       "abstentions": [],
       "billRattachementDeduit": false,
-      "subject": "Amendement — projet de loi 9",
-      "subjectEn": "Amendment — Bill 9",
-      "title": "Amendement — projet de loi 9"
+      "subject": "Troisième lecture — projet de loi 9",
+      "subjectEn": "Third reading — Bill 9",
+      "title": "Troisième lecture — projet de loi 9"
     },
     {
       "legislature": 43,
@@ -54101,7 +54094,7 @@
       "stageEn": "Third reading",
       "billNum": 22,
       "billPrefixe": null,
-      "billTitre": null,
+      "billTitre": "Supply Act, 2026–2027",
       "billId": 4302022,
       "adoptee": true,
       "unanime": false,
@@ -54756,7 +54749,7 @@
         }
       ],
       "abstentions": [],
-      "billRattachementDeduit": true,
+      "billRattachementDeduit": false,
       "subject": "Troisième lecture — projet de loi 22",
       "subjectEn": "Third reading — Bill 22",
       "title": "Troisième lecture — projet de loi 22"
