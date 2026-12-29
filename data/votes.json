@@ -52630,7 +52630,7 @@
       "billPrefixe": null,
       "billTitre": "Freedom of Information and Protection of Privacy Amendment Act, 2026",
       "billId": 4302009,
-      "adoptee": null,
+      "adoptee": true,
       "unanime": false,
       "differe": false,
       "motion": null,
