@@ -235,6 +235,8 @@ function questionDe(suite, i) {
       if (m) return rendre(m[0]);
       continue;
     }
+    // Une affaire déjà réglée sans division : au-delà, c'est une autre question.
+    if (/^(Motion|Amendment) (agreed to|negatived|defeated)\b|^Bill\b.*\b(introduced|read a (first|second|third) time|Ordered)\b|\bdebate (on .*)?was adjourned\b/i.test(p)) break;
     if (/\bmoved\b[^.]*—\s*$/i.test(p)) {
       const corps = suite.slice(j, k).map((b, n) => lu(j + n)).join(' ');
       return rendre(corps, !/\bmoved the following (sub-?)?amendment\b/i.test(p));
