@@ -225,6 +225,8 @@ function main() {
       billId: bill ? bill.id : null,
       url: v.url,
       totals: v.totals,
+      adoptee: v.adoptee ?? null,                 // lu au procès-verbal : ne jamais le recalculer
+      presidence: Boolean(v.tranchePresidence),   // égalité tranchée par la présidence
       section: v.section ?? null,   // « A », « B », « C » : une division de comité, pas de la Chambre
       nominal: {
         pour: toPairs(v.pour),

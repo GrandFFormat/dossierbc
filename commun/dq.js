@@ -4988,15 +4988,18 @@ function renderVotes(keyword){
     const sponsorParty_ = bill && bill.sponsor ? sponsorParty(bill.sponsor) : null;
     const sponsorBadge = sponsorParty_ ? `<span class="depute-party" style="background:${partyColors[sponsorParty_]}; color:${partyText(sponsorParty_)}">${sponsorParty_}</span>` : '';
     const sponsorLine = bill && bill.sponsor ? `<div class="meta">${sponsorLabel} : ${bill.sponsor} ${sponsorBadge}</div>` : '';
-    const isAdopted = v.totals.pour > v.totals.contre;
+    // Le résultat vient du procès-verbal (resultatFinal, scrapers/votes.js), jamais de « pour > contre » :
+    // à égalité, la présidence tranche.
+    const badge = v.adoptee === true ? ['adopte', isEn ? 'Passed' : 'Adopté'] : v.adoptee === false ? ['rejete', isEn ? 'Rejected' : 'Rejeté'] : ['', isEn ? 'Tie' : 'Égalité'];
+    const tranche = v.presidence ? (isEn ? ' · Tie broken by the Chair' : ' · Égalité tranchée par la présidence') : '';
     const headTitle = (v.stage ? v.stage + ' — ' : '') + (v.billNum ? `${isEn ? 'Bill' : 'PL'} ${v.billNum}, ` : '') + title;
-    const metaLine = `${v.date} · ${isEn ? 'Recorded division' : 'Vote nominal'}${v.stage ? ' · ' + v.stage : ''}`;
+    const metaLine = `${v.date} · ${isEn ? 'Recorded division' : 'Vote nominal'}${v.stage ? ' · ' + v.stage : ''}${tranche}`;
     const seg = (g) => total ? (v.totals[g]/total*100).toFixed(1) : 0;
 
     return `
       <div class="vote-card">
         <div class="vc-head" onclick="toggleVoteCard('vc-${v.id}', event)">
-          <span class="result-badge ${isAdopted ? 'adopte' : 'rejete'}">${isAdopted ? (isEn ? 'Passed' : 'Adopté') : (isEn ? 'Rejected' : 'Rejeté')}</span>
+          <span class="result-badge ${badge[0]}">${badge[1]}</span>
           <div class="vc-head-main">
             <h3>${headTitle}</h3>
             <div class="vc-meta">${metaLine}</div>

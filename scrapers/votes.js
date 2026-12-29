@@ -73,8 +73,26 @@ const ETAPES = [
  */
 function resultatDe(phrase) {
   if (/\b(negatived|defeated|rejected|resolved in the negative|lost)\b/i.test(phrase)) return false;
-  if (/\b(agreed to|passed|carried|adopted|resolved in the affirmative)\b/i.test(phrase)) return true;
+  if (/\b(agreed to|passed|carried|adopted|stood down|resolved in the affirmative)\b/i.test(phrase)) return true;
   return null;
+}
+
+/**
+ * LA RÈGLE DU RÉSULTAT (29 déc. 2026). Le site affiche « Adopté » ou « Rejeté » d'après ce champ, et
+ * jamais d'après « pour > contre » : à 46-46, c'est la voix de la présidence qui décide. Dans l'ordre :
+ *   1. ce que le procès-verbal dit (lu sans les titres de projets : « Lost … Act » n'est pas un rejet) ;
+ *   2. à égalité, le côté où la présidence a voté ;
+ *   3. sinon le décompte. Une égalité que rien ne tranche reste à null : la page écrit « Égalité ».
+ */
+function resultatFinal(resultat, phraseApres, pour, contre) {
+  const dit = resultatDe(resultat);
+  if (dit !== null) return dit;
+  if (pour === contre) {
+    if (/cast (?:his|her|their) vote in favour/i.test(phraseApres)) return true;
+    if (/cast (?:his|her|their) vote (?:in opposition|against)/i.test(phraseApres)) return false;
+    return null;
+  }
+  return pour > contre;
 }
 
 /**
@@ -205,7 +223,7 @@ const NOMME_UN_OBJET = /Bill\s*\(No\.|\bMotion\s+(M\s*)?\d+/i;
 const LECTURE_D_UN_PROJET = /motion for (?:second|third) reading of Bill\s*\(No\.[^)]*\)/i;
 
 /**
- * La question que la Chambre a tranchée, lue en remontant depuis le tableau : { texte, procedure }.
+ * La question que la Chambre a tranchée, lue en remontant depuis le tableau : { resultat, texte, procedure }.
  * `texte` est sans titres de projets ; `procedure` dit que c'est une motion présentée (« moved — »)
  * ou de mise à l'ordre du jour : elle peut CITER une lecture ou un amendement sans en être un.
  *
@@ -215,12 +233,12 @@ function questionDe(suite, i) {
   const lu = (k) => propre(sansTitres(suite[k].html)).replace(/\s+/g, ' ');
   let k = i - 1;
   while (k >= 0 && suite[k].type === 'p' && !/on the following (deferred )?division/i.test(lu(k))) k--;
-  if (k < 0 || suite[k].type !== 'p') return { texte: '', procedure: false };
+  if (k < 0 || suite[k].type !== 'p') return { resultat: '', texte: '', procedure: false };
   const resultat = lu(k);
   // « Clause 75 of Bill (No. 13) passed on the following division » : la phrase se suffit.
-  if (NOMME_UN_OBJET.test(resultat)) return { texte: resultat, procedure: false };
+  if (NOMME_UN_OBJET.test(resultat)) return { resultat, texte: resultat, procedure: false };
 
-  const rendre = (question, procedure = false) => ({ texte: `${resultat} ${question}`, procedure });
+  const rendre = (question, procedure = false) => ({ resultat, texte: `${resultat} ${question}`, procedure });
   let principale = false;   // « The debate resumed on the main motion » : on revient à la motion amendée
   for (let j = k - 1; j >= Math.max(0, k - 40); j--) {
     if (suite[j].type !== 'p') {
@@ -427,7 +445,8 @@ async function main() {
           billPrefixe,
           billTitre: billNum ? titreDe(avantBruts, { billNum, billPrefixe }) : null,
           billId: null,        // rattaché plus bas, sur data/bills.json
-          adoptee: resultatDe(resultatPhrase),
+          adoptee: resultatFinal(question.resultat, phraseApres.replace(/\s+/g, ' '),
+            groupes.find((g) => g.libelle === 'yeas')?.compte ?? 0, groupes.find((g) => g.libelle === 'nays')?.compte ?? 0),
           unanime: /nemine contradicente/i.test(resultatPhrase),
           differe: /deferred division/i.test(resultatPhrase),
           motion: (phrase.match(/\bMotion\s+(M\s*\d+)/i) ?? [])[1]?.replace(/\s+/, ' ') ?? null,
